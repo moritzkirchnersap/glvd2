@@ -2782,7 +2782,9 @@
             "cpe:2.3:a:cherrytree_project:cherrytree:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/giuspen/cherrytree"
+        ]
     },
     "pkg:deb/debian/chicken": {
         "VendorProductIDs": [
@@ -5584,6 +5586,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/ezdxf": {
+        "VendorProductIDs": [
+            "\"mozman\":\"ezdxf\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/ezdxf"
+        ]
+    },
     "pkg:deb/debian/f2fs-tools": {
         "VendorProductIDs": [
             "\"n/a\":\"f2fs-tools\""
@@ -5991,7 +6003,9 @@
             "cpe:2.3:a:dpgaspar:flask-appbuilder:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/flask-appbuilder"
+        ]
     },
     "pkg:deb/debian/flask-caching": {
         "VendorProductIDs": [
@@ -11268,6 +11282,7 @@
             "cpe:2.3:a:linuxcontainers:incus:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": [
+            "\"https://canonical.com/lxd\":\"lxd\"",
             "\"https://github.com/canonical\":\"lxd\"",
             "\"https://github.com/canonical/lxd\":\"lxd\""
         ],
@@ -23766,9 +23781,13 @@
             "\"opencv\":\"opencv\"",
             "\"opencv\":\"wechat_qrcode module\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:opencv:opencv:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/opencv/opencv"
+        ]
     },
     "pkg:deb/debian/opendkim": {
         "VendorProductIDs": [
@@ -28655,6 +28674,14 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/python-pylxd": {
+        "VendorProductIDs": [
+            "\"canonical\":\"pylxd\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/python-pyramid": {
         "VendorProductIDs": [
             "\"pylons\":\"pyramid\""
@@ -33394,9 +33421,12 @@
     },
     "pkg:deb/debian/smb4k": {
         "VendorProductIDs": [
-            "\"https://github.com/kde/\":\"smb4k\""
+            "\"https://github.com/kde/\":\"smb4k\"",
+            "\"smb4k project\":\"smb4k\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:smb4k_project:smb4k:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": null
     },
