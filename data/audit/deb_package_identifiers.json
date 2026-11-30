@@ -14385,6 +14385,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/libemail-address-xs-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"Email-Address-XS\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/Email-Address-XS"
+        ]
+    },
     "pkg:deb/debian/libemail-mime-perl": {
         "VendorProductIDs": [
             "\"rjbs\":\"email-mime\"",
@@ -14531,6 +14541,16 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/libfindbin-libs-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"FindBin-libs\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/FindBin-libs"
+        ]
+    },
     "pkg:deb/debian/libfontenc": {
         "VendorProductIDs": [
             "\"x.org\":\"libfontenc\""
@@ -14648,6 +14668,16 @@
             "\"php group\":\"php\""
         ],
         "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/libgeotiff": {
+        "VendorProductIDs": [
+            "\"osgeo\":\"libgeotiff\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:osgeo:libgeotiff:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -15298,6 +15328,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/libmediainfo": {
+        "VendorProductIDs": [
+            "\"mediaarea\":\"mediainfolib\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/mediaarea/mediainfolib"
+        ]
+    },
     "pkg:deb/debian/libmemcached": {
         "VendorProductIDs": [
             "\"awesomized\":\"libmemcached\""
@@ -15501,6 +15541,7 @@
             "\"libmspack\":\"libmspack\""
         ],
         "CPEs": [
+            "cpe:2.3:a:kyz:libmspack:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:libmspack_project:libmspack:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
@@ -15617,6 +15658,16 @@
         ],
         "PackageURLs": [
             "pkg:cpan/Net-OAuth"
+        ]
+    },
+    "pkg:deb/debian/libnet-server-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"Net-Server\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/Net-Server"
         ]
     },
     "pkg:deb/debian/libnet-statsd-perl": {
@@ -18252,6 +18303,16 @@
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"m2crypto\"",
             "\"https://gitlab.com/m2crypto/m2crypto\":\"m2crypto\""
         ],
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/m4": {
+        "VendorProductIDs": [
+            "\"gnu\":\"m4\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:gnu:m4:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
         "PackageURLs": null
     },
     "pkg:deb/debian/mahara": {
@@ -25379,11 +25440,13 @@
             "\"https://cpan.org/modules\":\"Module-Load\"",
             "\"https://cpan.org/modules\":\"Socket\"",
             "\"https://cpan.org/modules\":\"Storable\"",
+            "\"https://cpan.org/modules\":\"libnet\"",
             "\"https://cpan.org/modules\":\"perl\"",
             "\"https://cpan.org/modules\":\"podlators\"",
             "\"https://github.com/Perl/perl5\":\"perl\""
         ],
         "PackageURLs": [
+            "pkg:cpan/libnet",
             "pkg:cpan/perl",
             "pkg:cpan/podlators"
         ]
@@ -25828,16 +25891,37 @@
     },
     "pkg:deb/debian/php-web-token-jwt-framework": {
         "VendorProductIDs": [
+            "\"web-token\":\"jwt-core\"",
+            "\"web-token\":\"jwt-encryption\"",
+            "\"web-token\":\"jwt-encryption-algorithm-aesgcmkw\"",
+            "\"web-token\":\"jwt-encryption-algorithm-aeskw\"",
             "\"web-token\":\"jwt-encryption-algorithm-ecdh-es\"",
+            "\"web-token\":\"jwt-encryption-algorithm-experimental\"",
+            "\"web-token\":\"jwt-encryption-algorithm-rsa\"",
             "\"web-token\":\"jwt-experimental\"",
             "\"web-token\":\"jwt-framework\"",
-            "\"web-token\":\"jwt-library\""
+            "\"web-token\":\"jwt-library\"",
+            "\"web-token\":\"jwt-signature\"",
+            "\"web-token\":\"jwt-signature-algorithm-rsa\""
         ],
         "CPEs": [
             "cpe:2.3:a:nats:jwt_library:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:composer/web-token/jwt-core",
+            "pkg:composer/web-token/jwt-encryption",
+            "pkg:composer/web-token/jwt-encryption-algorithm-aesgcmkw",
+            "pkg:composer/web-token/jwt-encryption-algorithm-aeskw",
+            "pkg:composer/web-token/jwt-encryption-algorithm-ecdh-es",
+            "pkg:composer/web-token/jwt-encryption-algorithm-experimental",
+            "pkg:composer/web-token/jwt-encryption-algorithm-rsa",
+            "pkg:composer/web-token/jwt-experimental",
+            "pkg:composer/web-token/jwt-framework",
+            "pkg:composer/web-token/jwt-library",
+            "pkg:composer/web-token/jwt-signature",
+            "pkg:composer/web-token/jwt-signature-algorithm-rsa"
+        ]
     },
     "pkg:deb/debian/php-zend-db": {
         "VendorProductIDs": [
@@ -27865,9 +27949,13 @@
         "VendorProductIDs": [
             "\"ronf\":\"asyncssh\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:asyncssh_project:asyncssh:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/asyncssh"
+        ]
     },
     "pkg:deb/debian/python-authlib": {
         "VendorProductIDs": [
@@ -29244,7 +29332,9 @@
         "VendorProductIDs": [
             "\"pytorch\":\"vision\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:linuxfoundation:torchvision:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:pypi/torchvision"
@@ -29441,11 +29531,13 @@
     "pkg:deb/debian/qt6-base": {
         "VendorProductIDs": [
             "\"qt\":\"qt framework\"",
+            "\"qt\":\"qt insight tracker\"",
             "\"qt\":\"qt\"",
             "\"qt\":\"qtbase\""
         ],
         "CPEs": [
             "cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:qt:qt_insight_tracker:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:qt:qtbase:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
@@ -29467,7 +29559,8 @@
             "\"qt\":\"qt\""
         ],
         "CPEs": [
-            "cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:qt:qtdeclarative:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": [
             "\"https://www.qt.io/\":\"qtdeclarative\""
@@ -29491,6 +29584,17 @@
         ],
         "CPEs": [
             "cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/qt6-multimedia": {
+        "VendorProductIDs": [
+            "\"qt\":\"qt framework\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:qt:qtmultimedia:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": null
@@ -37926,6 +38030,7 @@
             "\"otrs ag\":\"otrsstorm\"",
             "\"otrs ag\":\"systemmonitoring\"",
             "\"otrs gmbh (former otrs ag)\":\"otrs\"",
+            "\"timlegge\":\"net::saml2\"",
             "\"znuny\":\"lts\"",
             "\"znuny\":\"znuny\""
         ],
@@ -37933,7 +38038,9 @@
             "cpe:2.3:a:znuny:lts:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:znuny:znuny:*:*:*:*:*:*:*:*"
         ],
-        "PackageIDs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"Net-SAML2\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/zoneminder": {
