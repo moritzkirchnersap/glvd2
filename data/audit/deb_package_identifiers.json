@@ -876,12 +876,14 @@
             "cpe:2.3:a:apache:karaf_cave:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": [
+            "\"https://repo.maven.apache.org/maven2\":\"org.apache.karaf.config:org.apache.karaf.config.core\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.karaf.decanter.collector:org.apache.karaf.decanter.collector.log.socket\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.karaf.shell:org.apache.karaf.shell.ssh\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.karaf:apache-karaf\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.karaf:cave\""
         ],
         "PackageURLs": [
+            "pkg:maven/org.apache.karaf.config/org.apache.karaf.config.core",
             "pkg:maven/org.apache.karaf.shell/org.apache.karaf.shell.ssh",
             "pkg:maven/org.apache.karaf/apache-karaf"
         ]
@@ -2618,7 +2620,9 @@
             "\"n/a\":\"ccextractor\"",
             "\"n/a\":\"gpac\\\"\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:ccextractor:ccextractor:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -6319,11 +6323,16 @@
     },
     "pkg:deb/debian/freediameter": {
         "VendorProductIDs": [
+            "\"freediameter\":\"freediameter\"",
             "\"n/a\":\"freediameter\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:freediameter:freediameter:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/freeDiameter/freeDiameter"
+        ]
     },
     "pkg:deb/debian/freedombox": {
         "VendorProductIDs": [
@@ -15332,7 +15341,9 @@
         "VendorProductIDs": [
             "\"mediaarea\":\"mediainfolib\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:mediaarea:mediainfolib:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:github/mediaarea/mediainfolib"
@@ -20384,6 +20395,7 @@
     "pkg:deb/debian/network-manager": {
         "VendorProductIDs": [
             "\"[red hat]\":\"networkmanager\"",
+            "\"gnome\":\"networkmanager\"",
             "\"n/a\":\"networkmanager\"",
             "\"network-manager\":\"network-manager\"",
             "\"systemd\":\"systemd\""
@@ -22438,7 +22450,6 @@
             "\"debian\":\"trixie\"",
             "\"go programming language\":\"golang\"",
             "\"google\":\"brotli\"",
-            "\"haskell programming language\":\"haskel\"",
             "\"haskell\":\"process_library\"",
             "\"n/a\":\"https://github.com/nodejs/node\"",
             "\"nghttp2\":\"nghttp2\"",
@@ -23455,7 +23466,9 @@
             "cpe:2.3:a:octoprint:octoprint:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/octoprint"
+        ]
     },
     "pkg:deb/debian/oddjob": {
         "VendorProductIDs": [
@@ -23771,7 +23784,9 @@
             "cpe:2.3:a:openbabel:open_babel:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/openbabel/openbabel"
+        ]
     },
     "pkg:deb/debian/openbao": {
         "VendorProductIDs": [
@@ -25067,6 +25082,7 @@
         "CPEs": null,
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"pam\"",
+            "\"https://catalog.redhat.com/software/containers/\":\"pam-main\"",
             "\"https://github.com/linux-pam/linux-pam\":\"linux-pam\"",
             "\"https://github.com/linux-pam/linux-pam\":\"pam\"",
             "\"https://github.com/linux-pam/linux-pam/\":\"pam\"",
@@ -31739,6 +31755,18 @@
             "pkg:cargo/actix-web"
         ]
     },
+    "pkg:deb/debian/rust-actix-multipart": {
+        "VendorProductIDs": [
+            "\"actix\":\"actix-web\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:actix:actix-web:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:cargo/actix-multipart"
+        ]
+    },
     "pkg:deb/debian/rust-actix-web": {
         "VendorProductIDs": [
             "\"actix\":\"actix-http\"",
@@ -32584,6 +32612,14 @@
             "pkg:cargo/sequoia-openpgp"
         ]
     },
+    "pkg:deb/debian/rust-sequoia-sq": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"rust-sequoia-sq\""
+        ],
+        "PackageURLs": null
+    },
     "pkg:deb/debian/rust-sevenz-rust2": {
         "VendorProductIDs": [
             "\"hasenbanck\":\"sevenz-rust2\""
@@ -32853,6 +32889,7 @@
             "\"n/a\":\"samba\"",
             "\"red hat\":\"samba\"",
             "\"redhat\":\"storage\"",
+            "\"samba\":\"libldb\"",
             "\"samba\":\"samba\"",
             "\"the samba project\":\"samba\"",
             "\"the samba team\":\"samba\""
@@ -32866,6 +32903,7 @@
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"samba4\"",
             "\"https://git.samba.org/samba.git\":\"samba\"",
             "\"https://github.com/samba-team/samba\":\"samba\"",
+            "\"https://gitlab.com/samba-team/samba\":\"libldb\"",
             "\"https://gitlab.com/samba-team/samba\":\"samba\"",
             "\"https://packages.fedoraproject.org/\":\"samba\"",
             "\"https://www.samba.org/\":\"samba\""
@@ -34083,6 +34121,16 @@
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"sssd\"",
             "\"https://sssd.io/\":\"sssd\""
+        ],
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/sstp-client": {
+        "VendorProductIDs": [
+            "\"sstp project\":\"sstp-client\""
+        ],
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://gitlab.com/sstp-project/sstp-client\":\"sstp-client\""
         ],
         "PackageURLs": null
     },
