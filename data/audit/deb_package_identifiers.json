@@ -1674,7 +1674,8 @@
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.bcel:bcel\""
         ],
         "PackageURLs": [
-            "pkg:maven/org.apache.bcel/bcel"
+            "pkg:maven/org.apache.bcel/bcel",
+            "pkg:software-id/apache.org/commons-bcel"
         ]
     },
     "pkg:deb/debian/beep": {
@@ -3191,6 +3192,7 @@
     "pkg:deb/debian/codeigniter": {
         "VendorProductIDs": [
             "\"bcit-ci\":\"codeigniter\"",
+            "\"codeigniter foundation\":\"codeigniter4\"",
             "\"codeigniter\":\"codeigniter\"",
             "\"codeigniter4\":\"codeigniter4\"",
             "\"codeigniter4\":\"shield\""
@@ -3200,7 +3202,10 @@
             "cpe:2.3:a:codeigniter:codeigniter:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:composer/codeigniter4/codeigniter4",
+            "pkg:composer/codeigniter4/framework"
+        ]
     },
     "pkg:deb/debian/codemirror-js": {
         "VendorProductIDs": [
@@ -3908,6 +3913,7 @@
         "VendorProductIDs": [
             "\"dcmtk\":\"dcmtk\"",
             "\"n/a\":\"dcmtk\"",
+            "\"offis dcmtk\":\"offis dcmtk toolkit\"",
             "\"offis dicom\":\"dcmtk toolkit\"",
             "\"offis\":\"dcmtk\"",
             "\"offis.de\":\"dcmtk\""
@@ -11902,6 +11908,14 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/jackson3-core": {
+        "VendorProductIDs": [
+            "\"fasterxml\":\"jackson-core\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/jad": {
         "VendorProductIDs": [
             "\"varaneckas\":\"jad java decompiler\""
@@ -12215,7 +12229,8 @@
             "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty.ee9:jetty-ee9-security\"",
             "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty:jetty-proxy\"",
             "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty:jetty-security\"",
-            "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty:jetty-server\""
+            "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty:jetty-server\"",
+            "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty:jetty-util-ajax\""
         ],
         "PackageURLs": null
     },
@@ -12263,7 +12278,8 @@
             "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty:jetty-proxy\"",
             "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty:jetty-security\"",
             "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty:jetty-server\"",
-            "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty:jetty-servlets\""
+            "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty:jetty-servlets\"",
+            "\"https://repo.maven.apache.org/maven2/\":\"org.eclipse.jetty:jetty-util-ajax\""
         ],
         "PackageURLs": null
     },
@@ -14825,7 +14841,9 @@
             "cpe:2.3:a:struktur:libheif:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/strukturag/libheif"
+        ]
     },
     "pkg:deb/debian/libhibernate-validator-java": {
         "VendorProductIDs": [
@@ -22206,7 +22224,8 @@
     },
     "pkg:deb/debian/node-terser": {
         "VendorProductIDs": [
-            "\"n/a\":\"terser\""
+            "\"n/a\":\"terser\"",
+            "\"terser\":\"terser\""
         ],
         "CPEs": null,
         "PackageIDs": null,
@@ -22361,6 +22380,7 @@
             "\"faye\":\"permessage-deflate\"",
             "\"faye\":\"websocket-driver\"",
             "\"faye\":\"websocket-driver-node\"",
+            "\"faye\":\"websocket-driver-ruby\"",
             "\"faye\":\"websocket-extensions\""
         ],
         "CPEs": [
@@ -27322,6 +27342,7 @@
     },
     "pkg:deb/debian/proftpd-dfsg": {
         "VendorProductIDs": [
+            "\"n/a\":\"proftpd\"",
             "\"proftpd project\":\"proftpd\"",
             "\"proftpd\":\"proftpd\""
         ],
@@ -31515,7 +31536,11 @@
     },
     "pkg:deb/debian/ruby-websocket-driver": {
         "VendorProductIDs": [
-            "\"faye\":\"websocket-driver-ruby\""
+            "\"faye\":\"permessage-deflate-ruby\"",
+            "\"faye\":\"permessage_deflate\"",
+            "\"faye\":\"websocket-driver\"",
+            "\"faye\":\"websocket-driver-ruby\"",
+            "\"faye\":\"websocket-extensions\""
         ],
         "CPEs": null,
         "PackageIDs": null,
@@ -31523,6 +31548,10 @@
     },
     "pkg:deb/debian/ruby-websocket-extensions": {
         "VendorProductIDs": [
+            "\"faye\":\"permessage-deflate-ruby\"",
+            "\"faye\":\"permessage_deflate\"",
+            "\"faye\":\"websocket-driver\"",
+            "\"faye\":\"websocket-extensions\"",
             "\"n/a\":\"websocket-extensions (ruby)\""
         ],
         "CPEs": null,
@@ -31955,6 +31984,14 @@
     "pkg:deb/debian/rust-cmov": {
         "VendorProductIDs": [
             "\"rustcrypto\":\"utils\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/rust-cookie": {
+        "VendorProductIDs": [
+            "\"rwf2\":\"cookie-rs\""
         ],
         "CPEs": null,
         "PackageIDs": null,
@@ -36674,6 +36711,7 @@
     },
     "pkg:deb/debian/weborf": {
         "VendorProductIDs": [
+            "\"ltworf\":\"weborf\"",
             "\"weborf\":\"weborf\"",
             "\"weborf_project\":\"weborf\""
         ],
@@ -36681,7 +36719,9 @@
             "cpe:2.3:a:weborf_project:weborf:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:generic/weborf"
+        ]
     },
     "pkg:deb/debian/webpy": {
         "VendorProductIDs": [
