@@ -4561,7 +4561,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "\"ffmpeg\":\"ffmpeg\"": {
-            "pkg:deb/debian/ffmpeg": 258
+            "pkg:deb/debian/ffmpeg": 259
         },
         "\"ffuf\":\"ffuf\"": {
             "pkg:deb/debian/ffuf": 1
@@ -7069,16 +7069,20 @@
         },
         "\"imagemagick\":\"imagemagick\"": {
             "pkg:deb/debian/graphicsmagick": 5,
-            "pkg:deb/debian/imagemagick": 309
+            "pkg:deb/debian/imagemagick": 310
         },
         "\"immutable-js\":\"immutable-js\"": {
             "pkg:deb/debian/node-immutable": 3
         },
         "\"in-toto\":\"go-witness\"": {
-            "pkg:deb/debian/golang-github-in-toto-go-witness": 1
+            "pkg:deb/debian/golang-github-in-toto-go-witness": 1,
+            "pkg:deb/debian/witness": 4
         },
         "\"in-toto\":\"in-toto\"": {
             "pkg:deb/debian/in-toto": 1
+        },
+        "\"in-toto\":\"witness\"": {
+            "pkg:deb/debian/witness": 1
         },
         "\"incinga\":\"incinga web\"": {
             "pkg:deb/debian/icingaweb2": 1
@@ -8684,7 +8688,7 @@
             "pkg:deb/debian/node-tar-fs": 2
         },
         "\"mahara\":\"mahara\"": {
-            "pkg:deb/debian/mahara": 2
+            "pkg:deb/debian/mahara": 3
         },
         "\"mailscanner\":\"mailscanner\"": {
             "pkg:deb/debian/mailscanner": 2
@@ -8716,6 +8720,9 @@
         },
         "\"mariadb foundation\":\"mariadb server\"": {
             "pkg:deb/debian/mariadb": 1
+        },
+        "\"mariadb\":\"mariadb server\"": {
+            "pkg:deb/debian/mariadb": 3
         },
         "\"mariadb\":\"mariadb\"": {
             "pkg:deb/debian/mariadb": 6,
@@ -12423,7 +12430,7 @@
             "pkg:deb/debian/less": 1
         },
         "\"netatalk\":\"netatalk\"": {
-            "pkg:deb/debian/netatalk": 69
+            "pkg:deb/debian/netatalk": 72
         },
         "\"netbox labs\":\"netbox\"": {
             "pkg:deb/debian/netbox": 1
@@ -13799,7 +13806,7 @@
             "pkg:deb/debian/neutron": 4
         },
         "\"openstack\":\"nova\"": {
-            "pkg:deb/debian/nova": 2
+            "pkg:deb/debian/nova": 3
         },
         "\"openstack\":\"octavia\"": {
             "pkg:deb/debian/octavia": 3
@@ -14717,7 +14724,7 @@
             "pkg:deb/debian/address-standardizer": 1
         },
         "\"postgis\":\"postgis\"": {
-            "pkg:deb/debian/postgis": 1
+            "pkg:deb/debian/postgis": 4
         },
         "\"postgresql global development group\":\"postgresql\"": {
             "pkg:deb/debian/postgresql-10": 2,
@@ -16021,7 +16028,7 @@
             "pkg:deb/debian/node-rollup": 2
         },
         "\"ronf\":\"asyncssh\"": {
-            "pkg:deb/debian/python-asyncssh": 9
+            "pkg:deb/debian/python-asyncssh": 10
         },
         "\"rordenlab\":\"dcm2niix\"": {
             "pkg:deb/debian/dcm2niix": 1
@@ -18538,7 +18545,7 @@
             "pkg:deb/debian/tarantool": 1
         },
         "\"tasemulators\":\"fceux\"": {
-            "pkg:deb/debian/fceux": 3
+            "pkg:deb/debian/fceux": 4
         },
         "\"tbeu\":\"matio\"": {
             "pkg:deb/debian/libmatio": 2
@@ -19221,7 +19228,7 @@
             "pkg:deb/debian/yasm": 2
         },
         "\"tox-dev\":\"filelock\"": {
-            "pkg:deb/debian/python-filelock": 35
+            "pkg:deb/debian/python-filelock": 51
         },
         "\"tpm 2.0 tools\":\"tpm2-tools\"": {
             "pkg:deb/debian/tpm2-tools": 1
@@ -19793,7 +19800,7 @@
             "pkg:deb/debian/salt": 2
         },
         "\"vmware\":\"salt\"": {
-            "pkg:deb/debian/salt": 29
+            "pkg:deb/debian/salt": 33
         },
         "\"vmware\":\"spring framework\"": {
             "pkg:deb/debian/libspring-java": 7
@@ -21071,7 +21078,7 @@
             "pkg:deb/debian/async-http-client": 1
         },
         "cpe:2.3:a:asyncssh_project:asyncssh:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/python-asyncssh": 4
+            "pkg:deb/debian/python-asyncssh": 5
         },
         "cpe:2.3:a:atheme:atheme:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/atheme-services": 1
@@ -22305,7 +22312,7 @@
         },
         "cpe:2.3:a:imagemagick:imagemagick:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/graphicsmagick": 4,
-            "pkg:deb/debian/imagemagick": 153
+            "pkg:deb/debian/imagemagick": 154
         },
         "cpe:2.3:a:influxdata:influxdb:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/influxdb": 1
@@ -22786,6 +22793,9 @@
         },
         "cpe:2.3:a:mackron:miniaudio:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/miniaudio": 1
+        },
+        "cpe:2.3:a:mahara:mahara:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/mahara": 1
         },
         "cpe:2.3:a:mantisbt:mantisbt:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/mantis": 2
@@ -23553,7 +23563,7 @@
             "pkg:deb/debian/neutron": 4
         },
         "cpe:2.3:a:openstack:nova:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/nova": 2
+            "pkg:deb/debian/nova": 3
         },
         "cpe:2.3:a:openstack:octavia:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/octavia": 3
@@ -23879,7 +23889,7 @@
             "pkg:deb/debian/postfixadmin": 1
         },
         "cpe:2.3:a:postgis:postgis:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/postgis": 1
+            "pkg:deb/debian/postgis": 4
         },
         "cpe:2.3:a:postgresql:pgadmin:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/pgadmin4": 2
@@ -25454,6 +25464,9 @@
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"corosync\"": {
             "pkg:deb/debian/corosync": 5
         },
+        "\"https://access.redhat.com/downloads/content/package-browser/\":\"corosync-qdevice\"": {
+            "pkg:deb/debian/corosync-qdevice": 1
+        },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"cpio\"": {
             "pkg:deb/debian/cpio": 1
         },
@@ -26129,7 +26142,7 @@
             "pkg:deb/debian/netty": 3
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-http\"": {
-            "pkg:deb/debian/netty": 12
+            "pkg:deb/debian/netty": 13
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-http-4.1.100.Final.jar\"": {
             "pkg:deb/debian/netty": 1
@@ -27110,7 +27123,7 @@
             "pkg:deb/debian/netty": 1
         },
         "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec-http\"": {
-            "pkg:deb/debian/netty": 7
+            "pkg:deb/debian/netty": 8
         },
         "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec-http2\"": {
             "pkg:deb/debian/netty": 5
@@ -31414,7 +31427,7 @@
             "pkg:deb/debian/rsync": 35
         },
         "pkg:github/TASEmulators/fceux": {
-            "pkg:deb/debian/fceux": 2
+            "pkg:deb/debian/fceux": 3
         },
         "pkg:github/Unidata/netcdf-c": {
             "pkg:deb/debian/netcdf": 1,
@@ -31872,7 +31885,7 @@
             "pkg:deb/debian/address-standardizer": 1
         },
         "pkg:github/postgis/postgis": {
-            "pkg:deb/debian/postgis": 1
+            "pkg:deb/debian/postgis": 4
         },
         "pkg:github/potatosalad/erlang-jose": {
             "pkg:deb/debian/erlang-jose": 8
@@ -32764,7 +32777,7 @@
             "pkg:deb/debian/airflow": 1
         },
         "pkg:pypi/asyncssh": {
-            "pkg:deb/debian/python-asyncssh": 4
+            "pkg:deb/debian/python-asyncssh": 5
         },
         "pkg:pypi/biopython": {
             "pkg:deb/debian/python-biopython": 1

@@ -3482,6 +3482,14 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/corosync-qdevice": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"corosync-qdevice\""
+        ],
+        "PackageURLs": null
+    },
     "pkg:deb/debian/cosign": {
         "VendorProductIDs": [
             "\"sigstore\":\"cosign\""
@@ -18370,7 +18378,9 @@
         "VendorProductIDs": [
             "\"mahara\":\"mahara\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:mahara:mahara:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -18487,6 +18497,7 @@
             "\"amazon\":\"rds for mariadb\"",
             "\"amazon\":\"rds for mysql\"",
             "\"mariadb foundation\":\"mariadb server\"",
+            "\"mariadb\":\"mariadb server\"",
             "\"mariadb\":\"mariadb\"",
             "\"mariadb\":\"server\"",
             "\"oracle corporation\":\"mysql client\"",
@@ -37031,6 +37042,15 @@
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"wireshark\""
         ],
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/witness": {
+        "VendorProductIDs": [
+            "\"in-toto\":\"go-witness\"",
+            "\"in-toto\":\"witness\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
         "PackageURLs": null
     },
     "pkg:deb/debian/wlc": {
