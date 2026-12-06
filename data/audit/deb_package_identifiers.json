@@ -5061,7 +5061,9 @@
             "cpe:2.3:a:electrum:electrum:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/spesmilo/electrum"
+        ]
     },
     "pkg:deb/debian/element-web": {
         "VendorProductIDs": [
@@ -5742,6 +5744,16 @@
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:github/TASEmulators/fceux"
+        ]
+    },
+    "pkg:deb/debian/feedparser": {
+        "VendorProductIDs": [
+            "\"kurtmckee\":\"feedparser\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/feedparser"
         ]
     },
     "pkg:deb/debian/fence-agents": {
@@ -8975,7 +8987,9 @@
         ],
         "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:golang/github.com/getkin/kin-openapi"
+        ]
     },
     "pkg:deb/debian/golang-github-gin-contrib-cors": {
         "VendorProductIDs": [
@@ -10462,6 +10476,14 @@
         "CPEs": null,
         "PackageIDs": [
             "\"https://www.gtk.org/\":\"gtk\""
+        ],
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/gtk-vnc": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"gtk-vnc\""
         ],
         "PackageURLs": null
     },
@@ -17058,6 +17080,18 @@
             "pkg:github/LibVNC/libvncserver"
         ]
     },
+    "pkg:deb/debian/libvorbis": {
+        "VendorProductIDs": [
+            "\"xiph.org\":\"libvorbis\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:xiph.org:libvorbis:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/xiph/vorbis"
+        ]
+    },
     "pkg:deb/debian/libvpx": {
         "VendorProductIDs": [
             "\"chromium\":\"libvpx\"",
@@ -21145,6 +21179,16 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/node-es-toolkit": {
+        "VendorProductIDs": [
+            "\"toss\":\"es-toolkit\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:toss:es-toolkit:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/node-es5-ext": {
         "VendorProductIDs": [
             "\"medikoo\":\"es5-ext\""
@@ -23718,16 +23762,6 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
-    "pkg:deb/debian/onefetch": {
-        "VendorProductIDs": [
-            "\"o2sh\":\"onefetch\""
-        ],
-        "CPEs": null,
-        "PackageIDs": null,
-        "PackageURLs": [
-            "pkg:cargo/onefetch"
-        ]
-    },
     "pkg:deb/debian/onevpl-intel-gpu": {
         "VendorProductIDs": [
             "\"intel\":\"media_sdk\"",
@@ -25647,6 +25681,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/pgrouting": {
+        "VendorProductIDs": [
+            "\"pgrouting\":\"pgrouting\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/pgRouting/pgrouting"
+        ]
+    },
     "pkg:deb/debian/pgvector": {
         "VendorProductIDs": [
             "\"n/a\":\"pgvector\""
@@ -26965,6 +27009,16 @@
             "pkg:npm/pnpm"
         ]
     },
+    "pkg:deb/debian/pocketsphinx": {
+        "VendorProductIDs": [
+            "\"cmusphinx\":\"pocketsphinx\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/pocketsphinx"
+        ]
+    },
     "pkg:deb/debian/poco": {
         "VendorProductIDs": [
             "\"n/a\":\"poco\""
@@ -27861,7 +27915,9 @@
             "cpe:2.3:a:pyload:pyload:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/pyload-ng"
+        ]
     },
     "pkg:deb/debian/pymatgen": {
         "VendorProductIDs": [
@@ -28488,7 +28544,9 @@
             "\"pydantic\":\"httpx2\""
         ],
         "CPEs": null,
-        "PackageIDs": null,
+        "PackageIDs": [
+            "\"https://pypi.org\":\"httpx2\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/python-icalendar": {
@@ -30047,6 +30105,7 @@
             "\"vmware tanzu\":\"rabbitmq\""
         ],
         "CPEs": [
+            "cpe:2.3:a:broadcom:rabbitmq_server:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:ninenines:cowlib:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": [
@@ -30055,6 +30114,7 @@
         ],
         "PackageURLs": [
             "pkg:github/ninenines/cowlib",
+            "pkg:hex/amqp10_client",
             "pkg:hex/cowlib"
         ]
     },
@@ -32564,6 +32624,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/rust-onefetch": {
+        "VendorProductIDs": [
+            "\"o2sh\":\"onefetch\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:cargo/onefetch"
+        ]
+    },
     "pkg:deb/debian/rust-openssl": {
         "VendorProductIDs": [
             "\"rust-openssl\":\"rust-openssl\"",
@@ -32625,13 +32695,26 @@
     "pkg:deb/debian/rust-quinn-proto": {
         "VendorProductIDs": [
             "\"quinn-rs\":\"quinn\"",
+            "\"quinn-rs\":\"quinn-proto\"",
             "\"quinn_project\":\"quinn\""
         ],
         "CPEs": [
             "cpe:2.3:a:quinn_project:quinn:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:cargo/quinn-proto"
+        ]
+    },
+    "pkg:deb/debian/rust-quinn-udp": {
+        "VendorProductIDs": [
+            "\"quinn-rs\":\"quinn-udp\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:cargo/quinn-udp"
+        ]
     },
     "pkg:deb/debian/rust-regex": {
         "VendorProductIDs": [
@@ -34767,14 +34850,17 @@
     "pkg:deb/debian/tcpdf": {
         "VendorProductIDs": [
             "\"tcpdf_project\":\"tcpdf\"",
-            "\"tecnick\":\"tcpdf\""
+            "\"tecnick\":\"tcpdf\"",
+            "\"tecnickcom\":\"tcpdf\""
         ],
         "CPEs": [
             "cpe:2.3:a:tcpdf_project:tcpdf:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:tecnick:tcpdf:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:composer/tecnickcom/tcpdf"
+        ]
     },
     "pkg:deb/debian/tcpdump": {
         "VendorProductIDs": [
@@ -34936,13 +35022,15 @@
     },
     "pkg:deb/debian/textpattern": {
         "VendorProductIDs": [
+            "\"n/a\":\"textpattern cms\"",
             "\"n/a\":\"textpattern\"",
             "\"textpattern\":\"textpattern cms\"",
             "\"the textpattern development team\":\"textpattern\"",
             "\"tmrswrr\":\"textpattern cms\""
         ],
         "CPEs": [
-            "cpe:2.3:a:textpattern:textpattern:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:textpattern:textpattern:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:textpattern_cms:textpattern_cms:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": null
@@ -35820,11 +35908,15 @@
         "VendorProductIDs": [
             "\"ultrajson\":\"ultrajson\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:ultrajson_project:ultrajson:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"python-ujson\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/ujson"
+        ]
     },
     "pkg:deb/debian/unarr": {
         "VendorProductIDs": [

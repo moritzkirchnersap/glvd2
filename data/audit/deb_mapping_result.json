@@ -3296,6 +3296,9 @@
         "\"clusterlabs\":\"pcs\"": {
             "pkg:deb/debian/pcs": 1
         },
+        "\"cmusphinx\":\"pocketsphinx\"": {
+            "pkg:deb/debian/pocketsphinx": 1
+        },
         "\"cobbler\":\"cobbler\"": {
             "pkg:deb/debian/cobbler": 3
         },
@@ -4551,8 +4554,8 @@
             "pkg:deb/debian/dovecot": 1
         },
         "\"fedora-python\":\"lxml_html_clean\"": {
-            "pkg:deb/debian/lxml": 3,
-            "pkg:deb/debian/lxml-html-clean": 4
+            "pkg:deb/debian/lxml": 5,
+            "pkg:deb/debian/lxml-html-clean": 6
         },
         "\"fedorindutny\":\"ip\"": {
             "pkg:deb/debian/node-ip": 3
@@ -4913,7 +4916,7 @@
             "pkg:deb/debian/composer": 2
         },
         "\"getkin\":\"kin-openapi\"": {
-            "pkg:deb/debian/golang-github-getkin-kin-openapi": 14
+            "pkg:deb/debian/golang-github-getkin-kin-openapi": 15
         },
         "\"getmonero\":\"monero\"": {
             "pkg:deb/debian/monero": 1
@@ -6306,7 +6309,7 @@
             "pkg:deb/debian/ausweisapp2": 1
         },
         "\"gpac\":\"gpac\"": {
-            "pkg:deb/debian/gpac": 121
+            "pkg:deb/debian/gpac": 129
         },
         "\"gpac\":\"gpac/gpac\"": {
             "pkg:deb/debian/gpac": 47
@@ -6417,7 +6420,7 @@
             "pkg:deb/debian/grocy": 2
         },
         "\"grokability\":\"snipe-it\"": {
-            "pkg:deb/debian/snipe-it": 93
+            "pkg:deb/debian/snipe-it": 127
         },
         "\"grokability, inc.\":\"snipe-it\"": {
             "pkg:deb/debian/snipe-it": 1
@@ -6499,7 +6502,7 @@
             "pkg:deb/debian/wordpress": 1
         },
         "\"guzzle\":\"guzzle\"": {
-            "pkg:deb/debian/guzzle": 16,
+            "pkg:deb/debian/guzzle": 17,
             "pkg:deb/debian/mediawiki": 5
         },
         "\"guzzle\":\"psr7\"": {
@@ -8050,6 +8053,9 @@
         "\"kubernetes\":\"kubernetes\"": {
             "pkg:deb/debian/kubernetes": 54
         },
+        "\"kurtmckee\":\"feedparser\"": {
+            "pkg:deb/debian/feedparser": 1
+        },
         "\"kyz\":\"libmspack\"": {
             "pkg:deb/debian/libmspack": 3
         },
@@ -8469,7 +8475,7 @@
             "pkg:deb/debian/limesurvey": 2
         },
         "\"limesurvey\":\"limesurvey\"": {
-            "pkg:deb/debian/limesurvey": 28
+            "pkg:deb/debian/limesurvey": 29
         },
         "\"linaro/op-tee\":\"op-tee\"": {
             "pkg:deb/debian/optee-os": 7
@@ -8997,7 +9003,7 @@
             "pkg:deb/debian/azure-uamqp-python": 1
         },
         "\"microsoft\":\"jxrlib\"": {
-            "pkg:deb/debian/jxrlib": 4
+            "pkg:deb/debian/jxrlib": 6
         },
         "\"microsoft\":\"knack\"": {
             "pkg:deb/debian/knack": 2
@@ -9226,7 +9232,7 @@
             "pkg:deb/debian/ocaml-cohttp": 1
         },
         "\"mircomir\":\"jxrlib\"": {
-            "pkg:deb/debian/jxrlib": 4
+            "pkg:deb/debian/jxrlib": 6
         },
         "\"misp\":\"misp\"": {
             "pkg:deb/debian/misp": 201
@@ -12119,6 +12125,9 @@
         "\"n/a\":\"terser\"": {
             "pkg:deb/debian/node-terser": 1
         },
+        "\"n/a\":\"textpattern cms\"": {
+            "pkg:deb/debian/textpattern": 3
+        },
         "\"n/a\":\"textpattern\"": {
             "pkg:deb/debian/textpattern": 1
         },
@@ -13302,7 +13311,7 @@
             "pkg:deb/debian/collabtive": 3
         },
         "\"o2sh\":\"onefetch\"": {
-            "pkg:deb/debian/onefetch": 1
+            "pkg:deb/debian/rust-onefetch": 1
         },
         "\"o6 automation\":\"open62541\"": {
             "pkg:deb/debian/open62541": 4
@@ -14438,6 +14447,9 @@
         "\"pgpool\":\"pgpool-ii\"": {
             "pkg:deb/debian/pgpool2": 1
         },
+        "\"pgrouting\":\"pgrouting\"": {
+            "pkg:deb/debian/pgrouting": 1
+        },
         "\"philip hazel\":\"sdop\"": {
             "pkg:deb/debian/sdop": 1
         },
@@ -14679,7 +14691,7 @@
             "pkg:deb/debian/libpng1.6": 1
         },
         "\"pnpm\":\"pnpm\"": {
-            "pkg:deb/debian/pnpm": 31
+            "pkg:deb/debian/pnpm": 32
         },
         "\"podman\":\"podman\"": {
             "pkg:deb/debian/libpod": 1
@@ -14837,7 +14849,7 @@
             "pkg:deb/debian/ejabberd": 1
         },
         "\"proftpd project\":\"proftpd\"": {
-            "pkg:deb/debian/proftpd-dfsg": 5
+            "pkg:deb/debian/proftpd-dfsg": 9
         },
         "\"proftpd\":\"proftpd\"": {
             "pkg:deb/debian/proftpd-dfsg": 5
@@ -15011,7 +15023,7 @@
             "pkg:deb/debian/python-httpx2": 1
         },
         "\"pydantic\":\"httpx2\"": {
-            "pkg:deb/debian/python-httpx2": 5
+            "pkg:deb/debian/python-httpx2": 8
         },
         "\"pydantic\":\"pydantic\"": {
             "pkg:deb/debian/pydantic": 8
@@ -15035,7 +15047,7 @@
             "pkg:deb/debian/pylint": 1
         },
         "\"pyload\":\"pyload\"": {
-            "pkg:deb/debian/pyload": 44
+            "pkg:deb/debian/pyload": 50
         },
         "\"pyload\":\"pyload/pyload\"": {
             "pkg:deb/debian/pyload": 9
@@ -15373,6 +15385,12 @@
         "\"quinn-rs\":\"quinn\"": {
             "pkg:deb/debian/rust-quinn-proto": 4
         },
+        "\"quinn-rs\":\"quinn-proto\"": {
+            "pkg:deb/debian/rust-quinn-proto": 1
+        },
+        "\"quinn-rs\":\"quinn-udp\"": {
+            "pkg:deb/debian/rust-quinn-udp": 1
+        },
         "\"quinn_project\":\"quinn\"": {
             "pkg:deb/debian/rust-quinn-proto": 2
         },
@@ -15398,7 +15416,7 @@
             "pkg:deb/debian/rabbitmq-java-client": 11
         },
         "\"rabbitmq\":\"rabbitmq-server\"": {
-            "pkg:deb/debian/rabbitmq-server": 78
+            "pkg:deb/debian/rabbitmq-server": 99
         },
         "\"rack\":\"rack\"": {
             "pkg:deb/debian/ruby-rack": 38
@@ -16370,7 +16388,7 @@
         "\"samba\":\"samba\"": {
             "pkg:deb/debian/cifs-utils": 1,
             "pkg:deb/debian/heimdal": 2,
-            "pkg:deb/debian/samba": 22
+            "pkg:deb/debian/samba": 23
         },
         "\"samboy\":\"maradns\"": {
             "pkg:deb/debian/maradns": 1
@@ -17998,7 +18016,7 @@
             "pkg:deb/debian/spatialite": 2
         },
         "\"spesmilo\":\"electrum\"": {
-            "pkg:deb/debian/electrum": 3
+            "pkg:deb/debian/electrum": 4
         },
         "\"spip\":\"spip\"": {
             "pkg:deb/debian/spip": 27
@@ -18040,7 +18058,7 @@
             "pkg:deb/debian/libspring-java": 1
         },
         "\"spring\":\"spring framework\"": {
-            "pkg:deb/debian/libspring-java": 45
+            "pkg:deb/debian/libspring-java": 58
         },
         "\"spring\":\"spring ldap\"": {
             "pkg:deb/debian/libspring-java": 1
@@ -18070,7 +18088,7 @@
             "pkg:deb/debian/sqlite3": 1
         },
         "\"sqlite\":\"sqlite\"": {
-            "pkg:deb/debian/sqlite3": 18
+            "pkg:deb/debian/sqlite3": 20
         },
         "\"sqlite\":\"sqlite3\"": {
             "pkg:deb/debian/sqlite3": 1
@@ -18588,6 +18606,9 @@
         },
         "\"tecnick\":\"tcpdf\"": {
             "pkg:deb/debian/tcpdf": 5
+        },
+        "\"tecnickcom\":\"tcpdf\"": {
+            "pkg:deb/debian/tcpdf": 1
         },
         "\"telegram\":\"desktop\"": {
             "pkg:deb/debian/telegram-desktop": 1
@@ -19238,6 +19259,9 @@
         "\"tortall\":\"yasm\"": {
             "pkg:deb/debian/yasm": 2
         },
+        "\"toss\":\"es-toolkit\"": {
+            "pkg:deb/debian/node-es-toolkit": 1
+        },
         "\"tox-dev\":\"filelock\"": {
             "pkg:deb/debian/python-filelock": 51
         },
@@ -19495,7 +19519,7 @@
             "pkg:deb/debian/cura": 1
         },
         "\"ultrajson\":\"ultrajson\"": {
-            "pkg:deb/debian/ujson": 6
+            "pkg:deb/debian/ujson": 7
         },
         "\"umlaeute\":\"umlaeute/v4l2loopback\"": {
             "pkg:deb/debian/v4l2loopback": 1
@@ -19504,7 +19528,7 @@
             "pkg:deb/debian/undertow": 2
         },
         "\"undici\":\"undici\"": {
-            "pkg:deb/debian/node-undici": 45
+            "pkg:deb/debian/node-undici": 53
         },
         "\"unidata\":\"netcdf-c\"": {
             "pkg:deb/debian/netcdf": 1,
@@ -19856,7 +19880,7 @@
             "pkg:deb/debian/node-vite": 1
         },
         "\"vrana\":\"adminer\"": {
-            "pkg:deb/debian/adminer": 19
+            "pkg:deb/debian/adminer": 20
         },
         "\"vsftpd\":\"vsftpd\"": {
             "pkg:deb/debian/vsftpd": 3
@@ -20346,6 +20370,9 @@
         "\"xiph.org\":\"libflac\"": {
             "pkg:deb/debian/flac": 1
         },
+        "\"xiph.org\":\"libvorbis\"": {
+            "pkg:deb/debian/libvorbis": 2
+        },
         "\"xlockmore\":\"xlockmore\"": {
             "pkg:deb/debian/xlockmore": 1
         },
@@ -20729,7 +20756,7 @@
             "pkg:deb/debian/rust-actix-web": 1
         },
         "cpe:2.3:a:adminer:adminer:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/adminer": 18
+            "pkg:deb/debian/adminer": 19
         },
         "cpe:2.3:a:adminerevo:adminerevo:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/adminer": 2
@@ -21224,6 +21251,9 @@
         "cpe:2.3:a:brave:brave:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/brave-browser": 1
         },
+        "cpe:2.3:a:broadcom:rabbitmq_server:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/rabbitmq-server": 20
+        },
         "cpe:2.3:a:buc:traceroute:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/traceroute": 1
         },
@@ -21568,7 +21598,7 @@
             "pkg:deb/debian/rust-pleaser": 1
         },
         "cpe:2.3:a:electrum:electrum:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/electrum": 3
+            "pkg:deb/debian/electrum": 4
         },
         "cpe:2.3:a:element-hq:synapse:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/matrix-synapse": 5
@@ -22155,7 +22185,7 @@
             "pkg:deb/debian/ausweisapp2": 1
         },
         "cpe:2.3:a:gpac:gpac:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/gpac": 174
+            "pkg:deb/debian/gpac": 182
         },
         "cpe:2.3:a:gpsd_project:gpsd:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/gpsd": 2
@@ -22220,7 +22250,7 @@
             "pkg:deb/debian/gunicorn": 2
         },
         "cpe:2.3:a:guzzlephp:guzzle:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/guzzle": 6
+            "pkg:deb/debian/guzzle": 7
         },
         "cpe:2.3:a:h2o_project:picotls:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/picotls": 1
@@ -22747,7 +22777,7 @@
             "pkg:deb/debian/lighttpd": 2
         },
         "cpe:2.3:a:limesurvey:limesurvey:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/limesurvey": 26
+            "pkg:deb/debian/limesurvey": 27
         },
         "cpe:2.3:a:limesurvey:limesurvey_community_edition:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/limesurvey": 2
@@ -23893,7 +23923,7 @@
             "pkg:deb/debian/plv8": 1
         },
         "cpe:2.3:a:pnpm:pnpm:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/pnpm": 3
+            "pkg:deb/debian/pnpm": 4
         },
         "cpe:2.3:a:point_cloud_library:pcl:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/pcl": 1
@@ -23950,7 +23980,7 @@
             "pkg:deb/debian/node-prismjs": 1
         },
         "cpe:2.3:a:proftpd:proftpd:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/proftpd-dfsg": 11
+            "pkg:deb/debian/proftpd-dfsg": 15
         },
         "cpe:2.3:a:prometheus:prometheus:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-prometheus-common": 1
@@ -23985,7 +24015,7 @@
             "pkg:deb/debian/pyjwt": 1
         },
         "cpe:2.3:a:pyload:pyload:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/pyload": 2
+            "pkg:deb/debian/pyload": 8
         },
         "cpe:2.3:a:pylons:waitress:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/waitress": 2
@@ -24520,7 +24550,7 @@
             "pkg:deb/debian/libretro-snes9x": 1
         },
         "cpe:2.3:a:snipeitapp:snipe-it:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/snipe-it": 63
+            "pkg:deb/debian/snipe-it": 97
         },
         "cpe:2.3:a:sniproxy_project:sniproxy:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/sniproxy": 1
@@ -24542,7 +24572,7 @@
             "pkg:deb/debian/libspring-java": 1
         },
         "cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/sqlite3": 15
+            "pkg:deb/debian/sqlite3": 17
         },
         "cpe:2.3:a:sqlitedict:sqlitedict:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/sqlitedict": 1
@@ -24628,7 +24658,7 @@
             "pkg:deb/debian/fceux": 1
         },
         "cpe:2.3:a:tcpdf_project:tcpdf:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/tcpdf": 4
+            "pkg:deb/debian/tcpdf": 5
         },
         "cpe:2.3:a:tdengine:tdengine:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/tdengine": 1
@@ -24659,6 +24689,9 @@
         },
         "cpe:2.3:a:textpattern:textpattern:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/textpattern": 6
+        },
+        "cpe:2.3:a:textpattern_cms:textpattern_cms:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/textpattern": 3
         },
         "cpe:2.3:a:tftp-hpa_project:tftp-hpa:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/tftp-hpa": 1
@@ -24745,6 +24778,9 @@
         "cpe:2.3:a:tortall:yasm:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/yasm": 2
         },
+        "cpe:2.3:a:toss:es-toolkit:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/node-es-toolkit": 1
+        },
         "cpe:2.3:a:tpm2_software:tpm2_tools:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/tpm2-tools": 1,
             "pkg:deb/debian/tpm2-tss": 1
@@ -24810,6 +24846,9 @@
         },
         "cpe:2.3:a:ultimaker:cura:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/cura": 1
+        },
+        "cpe:2.3:a:ultrajson_project:ultrajson:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/ujson": 1
         },
         "cpe:2.3:a:unidata:netcdf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/netcdf": 1,
@@ -25039,6 +25078,9 @@
         },
         "cpe:2.3:a:xhtml2pdf:xhtml2pdf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/xhtml2pdf": 1
+        },
+        "cpe:2.3:a:xiph.org:libvorbis:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/libvorbis": 2
         },
         "cpe:2.3:a:xiph:speex:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/speex": 1
@@ -25502,7 +25544,7 @@
             "pkg:deb/debian/cri-o": 16
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"criu\"": {
-            "pkg:deb/debian/criu": 1
+            "pkg:deb/debian/criu": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"crun\"": {
             "pkg:deb/debian/crun": 6
@@ -25813,6 +25855,9 @@
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"gssproxy\"": {
             "pkg:deb/debian/gssproxy": 1
         },
+        "\"https://access.redhat.com/downloads/content/package-browser/\":\"gtk-vnc\"": {
+            "pkg:deb/debian/gtk-vnc": 1
+        },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"gvfs\"": {
             "pkg:deb/debian/gvfs": 7
         },
@@ -25919,7 +25964,7 @@
             "pkg:deb/debian/keycloak": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-services\"": {
-            "pkg:deb/debian/keycloak": 152
+            "pkg:deb/debian/keycloak": 156
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"krb5\"": {
             "pkg:deb/debian/krb5": 13
@@ -26546,7 +26591,7 @@
             "pkg:deb/debian/python-glance-store": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"python-jwcrypto\"": {
-            "pkg:deb/debian/python-jwcrypto": 4
+            "pkg:deb/debian/python-jwcrypto": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"python-kdcproxy\"": {
             "pkg:deb/debian/python-kdcproxy": 2
@@ -26690,7 +26735,7 @@
             "pkg:deb/debian/resteasy": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"rh-sso7-keycloak\"": {
-            "pkg:deb/debian/keycloak": 48
+            "pkg:deb/debian/keycloak": 52
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"rhoso-openvswitch\"": {
             "pkg:deb/debian/openvswitch": 1
@@ -26726,7 +26771,7 @@
             "pkg:deb/debian/foreman": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"runc\"": {
-            "pkg:deb/debian/runc": 1
+            "pkg:deb/debian/runc": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"rust-rpm-sequoia\"": {
             "pkg:deb/debian/rust-rpm-sequoia": 1
@@ -26735,13 +26780,13 @@
             "pkg:deb/debian/rust-sequoia-sq": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"samba\"": {
-            "pkg:deb/debian/samba": 33
+            "pkg:deb/debian/samba": 35
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"samba-winbind\"": {
             "pkg:deb/debian/samba": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"samba4\"": {
-            "pkg:deb/debian/samba": 31
+            "pkg:deb/debian/samba": 33
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"sbc\"": {
             "pkg:deb/debian/sbc": 1
@@ -28796,7 +28841,7 @@
             "pkg:deb/debian/samba": 1
         },
         "\"https://gitlab.com/samba-team/samba\":\"samba\"": {
-            "pkg:deb/debian/samba": 7
+            "pkg:deb/debian/samba": 8
         },
         "\"https://gitlab.com/sstp-project/sstp-client\":\"sstp-client\"": {
             "pkg:deb/debian/sstp-client": 1
@@ -29886,6 +29931,9 @@
         },
         "\"https://pypi.org\":\"django-allauth\"": {
             "pkg:deb/debian/django-allauth": 1
+        },
+        "\"https://pypi.org\":\"httpx2\"": {
+            "pkg:deb/debian/python-httpx2": 3
         },
         "\"https://pypi.org\":\"nltk\"": {
             "pkg:deb/debian/nltk": 1
@@ -31055,10 +31103,16 @@
             "pkg:deb/debian/rust-hickory-server": 4
         },
         "pkg:cargo/onefetch": {
-            "pkg:deb/debian/onefetch": 1
+            "pkg:deb/debian/rust-onefetch": 1
         },
         "pkg:cargo/procs": {
             "pkg:deb/debian/rust-procs": 1
+        },
+        "pkg:cargo/quinn-proto": {
+            "pkg:deb/debian/rust-quinn-proto": 1
+        },
+        "pkg:cargo/quinn-udp": {
+            "pkg:deb/debian/rust-quinn-udp": 1
         },
         "pkg:cargo/rustls": {
             "pkg:deb/debian/rust-rustls": 5
@@ -31129,6 +31183,9 @@
         },
         "pkg:composer/snipe/snipe-it": {
             "pkg:deb/debian/snipe-it": 4
+        },
+        "pkg:composer/tecnickcom/tcpdf": {
+            "pkg:deb/debian/tcpdf": 1
         },
         "pkg:composer/twig/twig": {
             "pkg:deb/debian/php-twig": 1
@@ -31445,7 +31502,7 @@
             "pkg:deb/debian/libredwg": 2
         },
         "pkg:github/LimeSurvey/LimeSurvey": {
-            "pkg:deb/debian/limesurvey": 2
+            "pkg:deb/debian/limesurvey": 3
         },
         "pkg:github/Mindwerks/wildmidi": {
             "pkg:deb/debian/wildmidi": 2
@@ -31679,7 +31736,7 @@
             "pkg:deb/debian/libxml2": 4
         },
         "pkg:github/gpac/gpac": {
-            "pkg:deb/debian/gpac": 97
+            "pkg:deb/debian/gpac": 105
         },
         "pkg:github/gphoto/libgphoto2": {
             "pkg:deb/debian/libgphoto2": 1
@@ -31843,7 +31900,7 @@
             "pkg:deb/debian/miniupnpc": 2
         },
         "pkg:github/mircomir/jxrlib": {
-            "pkg:deb/debian/jxrlib": 4
+            "pkg:deb/debian/jxrlib": 6
         },
         "pkg:github/moodle/moodle": {
             "pkg:deb/debian/moodle": 4
@@ -31928,6 +31985,9 @@
         "pkg:github/osTicket/osTicket": {
             "pkg:deb/debian/osticket": 1
         },
+        "pkg:github/pgRouting/pgrouting": {
+            "pkg:deb/debian/pgrouting": 1
+        },
         "pkg:github/phpList/phplist3": {
             "pkg:deb/debian/phplist": 2
         },
@@ -31944,7 +32004,7 @@
             "pkg:deb/debian/erlang-jose": 8
         },
         "pkg:github/proftpd/proftpd": {
-            "pkg:deb/debian/proftpd-dfsg": 4
+            "pkg:deb/debian/proftpd-dfsg": 8
         },
         "pkg:github/prometheus/prometheus": {
             "pkg:deb/debian/golang-github-prometheus-common": 1
@@ -31997,8 +32057,11 @@
         "pkg:github/sleuthkit/sleuthkit": {
             "pkg:deb/debian/sleuthkit": 2
         },
+        "pkg:github/spesmilo/electrum": {
+            "pkg:deb/debian/electrum": 1
+        },
         "pkg:github/sqlite/sqlite": {
-            "pkg:deb/debian/sqlite3": 2
+            "pkg:deb/debian/sqlite3": 4
         },
         "pkg:github/sshock/AFFLIBv3": {
             "pkg:deb/debian/afflib": 1
@@ -32090,6 +32153,9 @@
         "pkg:github/xiph/speex": {
             "pkg:deb/debian/speex": 1
         },
+        "pkg:github/xiph/vorbis": {
+            "pkg:deb/debian/libvorbis": 2
+        },
         "pkg:github/zaproxy/zap-extensions": {
             "pkg:deb/debian/zaproxy": 1
         },
@@ -32116,6 +32182,9 @@
         },
         "pkg:golang/github.com/elazarl/goproxy": {
             "pkg:deb/debian/golang-github-elazarl-goproxy": 1
+        },
+        "pkg:golang/github.com/getkin/kin-openapi": {
+            "pkg:deb/debian/golang-github-getkin-kin-openapi": 1
         },
         "pkg:golang/github.com/go-chi/chi": {
             "pkg:deb/debian/golang-github-go-chi-chi": 1
@@ -32191,6 +32260,9 @@
         },
         "pkg:golang/miniflux.app/v2": {
             "pkg:deb/debian/miniflux": 3
+        },
+        "pkg:hex/amqp10_client": {
+            "pkg:deb/debian/rabbitmq-server": 1
         },
         "pkg:hex/cowboy": {
             "pkg:deb/debian/erlang-cowboy": 3
@@ -32671,7 +32743,7 @@
             "pkg:deb/debian/node-anymatch": 2
         },
         "pkg:npm/pnpm": {
-            "pkg:deb/debian/pnpm": 2
+            "pkg:deb/debian/pnpm": 3
         },
         "pkg:npm/proxy-addr": {
             "pkg:deb/debian/node-proxy-addr": 1
@@ -32689,7 +32761,7 @@
             "pkg:deb/debian/tryton-sao": 2
         },
         "pkg:npm/undici": {
-            "pkg:deb/debian/node-undici": 39
+            "pkg:deb/debian/node-undici": 47
         },
         "pkg:npm/uri-js": {
             "pkg:deb/debian/node-uri-js": 2
@@ -32853,6 +32925,9 @@
         "pkg:pypi/ezdxf": {
             "pkg:deb/debian/ezdxf": 1
         },
+        "pkg:pypi/feedparser": {
+            "pkg:deb/debian/feedparser": 1
+        },
         "pkg:pypi/flask-appbuilder": {
             "pkg:deb/debian/flask-appbuilder": 1
         },
@@ -32913,11 +32988,17 @@
         "pkg:pypi/paramiko": {
             "pkg:deb/debian/paramiko": 1
         },
+        "pkg:pypi/pocketsphinx": {
+            "pkg:deb/debian/pocketsphinx": 1
+        },
         "pkg:pypi/postorius": {
             "pkg:deb/debian/postorius": 1
         },
         "pkg:pypi/pyarrow": {
             "pkg:deb/debian/apache-arrow": 1
+        },
+        "pkg:pypi/pyload-ng": {
+            "pkg:deb/debian/pyload": 6
         },
         "pkg:pypi/pymupdf": {
             "pkg:deb/debian/pymupdf": 1
@@ -32958,6 +33039,9 @@
         },
         "pkg:pypi/trytond": {
             "pkg:deb/debian/tryton-server": 3
+        },
+        "pkg:pypi/ujson": {
+            "pkg:deb/debian/ujson": 1
         },
         "pkg:pypi/uv": {
             "pkg:deb/debian/uv": 3
