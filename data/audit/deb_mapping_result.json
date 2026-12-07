@@ -1700,7 +1700,7 @@
             "pkg:deb/debian/shiro": 26
         },
         "\"apache software foundation\":\"apache solr\"": {
-            "pkg:deb/debian/lucene-solr": 26
+            "pkg:deb/debian/lucene-solr": 27
         },
         "\"apache software foundation\":\"apache spamassassin\"": {
             "pkg:deb/debian/spamassassin": 6
@@ -2430,7 +2430,7 @@
             "pkg:deb/debian/wordpress": 4
         },
         "\"avahi\":\"avahi\"": {
-            "pkg:deb/debian/avahi": 14
+            "pkg:deb/debian/avahi": 16
         },
         "\"awesomized\":\"libmemcached\"": {
             "pkg:deb/debian/libmemcached": 1
@@ -4238,6 +4238,9 @@
         "\"enterprisedb\":\"pglogical\"": {
             "pkg:deb/debian/pglogical": 5
         },
+        "\"enterprisedb\":\"repmgr\"": {
+            "pkg:deb/debian/repmgr": 3
+        },
         "\"entr'ouvert\":\"lasso\"": {
             "pkg:deb/debian/lasso": 4
         },
@@ -4567,7 +4570,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "\"ffmpeg\":\"ffmpeg\"": {
-            "pkg:deb/debian/ffmpeg": 260
+            "pkg:deb/debian/ffmpeg": 261
         },
         "\"ffuf\":\"ffuf\"": {
             "pkg:deb/debian/ffuf": 1
@@ -4709,7 +4712,7 @@
             "pkg:deb/debian/forgejo": 9
         },
         "\"form-data\":\"form-data\"": {
-            "pkg:deb/debian/node-form-data": 1
+            "pkg:deb/debian/node-form-data": 2
         },
         "\"fort_validator_project\":\"fort_validator\"": {
             "pkg:deb/debian/fort-validator": 4
@@ -6395,8 +6398,11 @@
         "\"graylog\":\"graylog web interface\"": {
             "pkg:deb/debian/graylog2": 7
         },
+        "\"graylog2\":\"graylog\"": {
+            "pkg:deb/debian/graylog2": 1
+        },
         "\"graylog2\":\"graylog2-server\"": {
-            "pkg:deb/debian/graylog2": 15
+            "pkg:deb/debian/graylog2": 16
         },
         "\"greenbone\":\"gvmd\"": {
             "pkg:deb/debian/gvmd": 1
@@ -6650,7 +6656,7 @@
             "pkg:deb/debian/dsniff": 1
         },
         "\"haiwen\":\"seafile-server\"": {
-            "pkg:deb/debian/seafile-server": 1
+            "pkg:deb/debian/seafile-server": 2
         },
         "\"halfgaar\":\"flashmq\"": {
             "pkg:deb/debian/flashmq": 3
@@ -6987,6 +6993,9 @@
             "pkg:deb/debian/hsqldb": 1
         },
         "\"hyprland\":\"hyprland\"": {
+            "pkg:deb/debian/hyprland": 1
+        },
+        "\"hyprwm\":\"hyprland\"": {
             "pkg:deb/debian/hyprland": 1
         },
         "\"i18next\":\"i18next\"": {
@@ -7745,7 +7754,7 @@
             "pkg:deb/debian/jupyter-server": 2
         },
         "\"jupyter\":\"nbconvert\"": {
-            "pkg:deb/debian/nbconvert": 5
+            "pkg:deb/debian/nbconvert": 6
         },
         "\"jupyter\":\"nbdime\"": {
             "pkg:deb/debian/nbdime": 1
@@ -8517,7 +8526,7 @@
             "pkg:deb/debian/linux": 43
         },
         "\"linux\":\"linux\"": {
-            "pkg:deb/debian/linux": 20709,
+            "pkg:deb/debian/linux": 21059,
             "pkg:deb/debian/xen": 4
         },
         "\"linux\":\"linux_kernel\"": {
@@ -15416,7 +15425,7 @@
             "pkg:deb/debian/rabbitmq-java-client": 11
         },
         "\"rabbitmq\":\"rabbitmq-server\"": {
-            "pkg:deb/debian/rabbitmq-server": 99
+            "pkg:deb/debian/rabbitmq-server": 100
         },
         "\"rack\":\"rack\"": {
             "pkg:deb/debian/ruby-rack": 38
@@ -15592,6 +15601,7 @@
             "pkg:deb/debian/cpio": 1
         },
         "\"red hat\":\"dpu kit for nvidia\"": {
+            "pkg:deb/debian/golang-github-containers-buildah": 1,
             "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1
         },
         "\"red hat\":\"eap 7.4.10 release\"": {
@@ -15671,6 +15681,9 @@
         "\"red hat\":\"newlib\"": {
             "pkg:deb/debian/newlib": 8,
             "pkg:deb/debian/picolibc": 8
+        },
+        "\"red hat\":\"nvidia jetpack 6 for rhel\"": {
+            "pkg:deb/debian/golang-github-containers-buildah": 1
         },
         "\"red hat\":\"nvidia jetpack 7 for rhel\"": {
             "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1
@@ -16388,7 +16401,7 @@
         "\"samba\":\"samba\"": {
             "pkg:deb/debian/cifs-utils": 1,
             "pkg:deb/debian/heimdal": 2,
-            "pkg:deb/debian/samba": 23
+            "pkg:deb/debian/samba": 24
         },
         "\"samboy\":\"maradns\"": {
             "pkg:deb/debian/maradns": 1
@@ -16570,6 +16583,9 @@
             "pkg:deb/debian/node-shelljs": 1
         },
         "\"shibboleth\":\"opensaml c++ library\"": {
+            "pkg:deb/debian/opensaml": 1
+        },
+        "\"shibboleth\":\"opensaml c++\"": {
             "pkg:deb/debian/opensaml": 1
         },
         "\"shibboleth\":\"service provider\"": {
@@ -18630,6 +18646,9 @@
         "\"tenable\":\"libjpeg-turbo\"": {
             "pkg:deb/debian/libjpeg-turbo": 1
         },
+        "\"tenacity\":\"libid3tag\"": {
+            "pkg:deb/debian/libid3tag": 1
+        },
         "\"tencent\":\"rapidjson\"": {
             "pkg:deb/debian/rapidjson": 5
         },
@@ -19164,6 +19183,9 @@
         "\"tink-crypto\":\"tink-go\"": {
             "pkg:deb/debian/golang-github-tink-crypto-tink-go": 1
         },
+        "\"tiny tiny rss\":\"tiny tiny rss\"": {
+            "pkg:deb/debian/tt-rss": 1
+        },
         "\"tiny-http\":\"tiny-http\"": {
             "pkg:deb/debian/rust-tiny-http": 2
         },
@@ -19349,6 +19371,9 @@
         "\"tryton\":\"trytond\"": {
             "pkg:deb/debian/tryton-server": 4
         },
+        "\"tt-rss\":\"tiny tiny rss\"": {
+            "pkg:deb/debian/tt-rss": 2
+        },
         "\"tucan\":\"tucan\"": {
             "pkg:deb/debian/tucan": 1
         },
@@ -19528,7 +19553,7 @@
             "pkg:deb/debian/undertow": 2
         },
         "\"undici\":\"undici\"": {
-            "pkg:deb/debian/node-undici": 53
+            "pkg:deb/debian/node-undici": 59
         },
         "\"unidata\":\"netcdf-c\"": {
             "pkg:deb/debian/netcdf": 1,
@@ -19765,6 +19790,9 @@
         },
         "\"videolan\":\"libbluray\"": {
             "pkg:deb/debian/libbluray": 2
+        },
+        "\"videolan\":\"libdca\"": {
+            "pkg:deb/debian/libdca": 2
         },
         "\"videolan\":\"libdvdnav\"": {
             "pkg:deb/debian/libdvdnav": 2
@@ -21145,6 +21173,9 @@
         "cpe:2.3:a:automattic:wordpress:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/wordpress": 1
         },
+        "cpe:2.3:a:avahi:avahi:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/avahi": 2
+        },
         "cpe:2.3:a:axel_download_accelerator:axel:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/axel": 1
         },
@@ -21780,6 +21811,9 @@
         "cpe:2.3:a:forgejo:forgejo:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/forgejo": 10
         },
+        "cpe:2.3:a:form-data:form-data:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/node-form-data": 1
+        },
         "cpe:2.3:a:fort_validator_project:fort_validator:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/fort-validator": 4
         },
@@ -22214,6 +22248,9 @@
         "cpe:2.3:a:grassroots_dicom_project:grassroots_dicom:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/gdcm": 1
         },
+        "cpe:2.3:a:graylog:graylog:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/graylog2": 1
+        },
         "cpe:2.3:a:graylog:graylog_web_interface:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/graylog2": 7
         },
@@ -22538,6 +22575,9 @@
         },
         "cpe:2.3:a:jupyter:jupyterlab:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/jupyterlab": 3
+        },
+        "cpe:2.3:a:jupyter:nbconvert:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/nbconvert": 1
         },
         "cpe:2.3:a:jupyterhub:jupyterhub:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/jupyterhub": 1
@@ -24257,12 +24297,14 @@
             "pkg:deb/debian/util-linux": 3
         },
         "cpe:2.3:a:redhat:dpu_kit:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/golang-github-containers-buildah": 1,
             "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1
         },
         "cpe:2.3:a:redhat:helm_cli:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/helm-kubernetes": 2
         },
         "cpe:2.3:a:redhat:jetpack:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/golang-github-containers-buildah": 1,
             "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1
         },
         "cpe:2.3:a:redhat:network_satellite:*:*:*:*:*:*:*:*": {
@@ -24486,6 +24528,9 @@
         },
         "cpe:2.3:a:scylladb:scylladb:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/scylladb": 1
+        },
+        "cpe:2.3:a:seafile:seafile_server:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/seafile-server": 1
         },
         "cpe:2.3:a:seaweedfs:seaweedfs:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/seaweedfs": 4
@@ -24849,6 +24894,9 @@
         },
         "cpe:2.3:a:ultrajson_project:ultrajson:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ujson": 1
+        },
+        "cpe:2.3:a:underbit:libid3tag:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/libid3tag": 1
         },
         "cpe:2.3:a:unidata:netcdf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/netcdf": 1,
@@ -25352,7 +25400,7 @@
             "pkg:deb/debian/linux": 6
         },
         "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/linux": 20701
+            "pkg:deb/debian/linux": 21051
         },
         "cpe:2.3:o:linux_mint:xreader:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/xreader": 2
@@ -28841,7 +28889,7 @@
             "pkg:deb/debian/samba": 1
         },
         "\"https://gitlab.com/samba-team/samba\":\"samba\"": {
-            "pkg:deb/debian/samba": 8
+            "pkg:deb/debian/samba": 9
         },
         "\"https://gitlab.com/sstp-project/sstp-client\":\"sstp-client\"": {
             "pkg:deb/debian/sstp-client": 1
@@ -31434,6 +31482,12 @@
         "pkg:gem/thrift": {
             "pkg:deb/debian/thrift": 3
         },
+        "pkg:generic/libdca?vcs_url=git%2Bhttps://code.videolan.org/videolan/libdca.git": {
+            "pkg:deb/debian/libdca": 2
+        },
+        "pkg:generic/libid3tag?vcs_url=git%2Bhttps://codeberg.org/tenacityteam/libid3tag": {
+            "pkg:deb/debian/libid3tag": 1
+        },
         "pkg:generic/weborf": {
             "pkg:deb/debian/weborf": 2
         },
@@ -31569,6 +31623,9 @@
         "pkg:github/assimp/assimp": {
             "pkg:deb/debian/assimp": 23
         },
+        "pkg:github/avahi/avahi": {
+            "pkg:deb/debian/avahi": 2
+        },
         "pkg:github/bakulf/libnxml": {
             "pkg:deb/debian/libnxml": 1
         },
@@ -31685,7 +31742,7 @@
             "pkg:deb/debian/elixir-ex-aws": 1
         },
         "pkg:github/ffmpeg/ffmpeg": {
-            "pkg:deb/debian/ffmpeg": 182
+            "pkg:deb/debian/ffmpeg": 183
         },
         "pkg:github/fltk/fltk": {
             "pkg:deb/debian/fltk1.1": 3,
@@ -31746,6 +31803,9 @@
         },
         "pkg:github/hackerschoice/dsniff": {
             "pkg:deb/debian/dsniff": 1
+        },
+        "pkg:github/haiwen/seafile-server": {
+            "pkg:deb/debian/seafile-server": 1
         },
         "pkg:github/haproxy/haproxy": {
             "pkg:deb/debian/haproxy": 2
@@ -32107,6 +32167,9 @@
         },
         "pkg:github/transmission/transmission": {
             "pkg:deb/debian/transmission": 1
+        },
+        "pkg:github/tt-rss/tt-rss": {
+            "pkg:deb/debian/tt-rss": 2
         },
         "pkg:github/twogood/unshield": {
             "pkg:deb/debian/unshield": 1
@@ -32618,6 +32681,9 @@
         "pkg:maven/org.graylog/graylog-parent": {
             "pkg:deb/debian/graylog2": 1
         },
+        "pkg:maven/org.graylog2/graylog2-server": {
+            "pkg:deb/debian/graylog2": 1
+        },
         "pkg:maven/org.msgpack/msgpack-core": {
             "pkg:deb/debian/msgpack-java": 2
         },
@@ -32665,6 +32731,9 @@
         },
         "pkg:npm/fast-uri": {
             "pkg:deb/debian/node-ajv": 17
+        },
+        "pkg:npm/form-data": {
+            "pkg:deb/debian/node-form-data": 1
         },
         "pkg:npm/ghost": {
             "pkg:deb/debian/ghost": 45
@@ -32761,7 +32830,7 @@
             "pkg:deb/debian/tryton-sao": 2
         },
         "pkg:npm/undici": {
-            "pkg:deb/debian/node-undici": 47
+            "pkg:deb/debian/node-undici": 53
         },
         "pkg:npm/uri-js": {
             "pkg:deb/debian/node-uri-js": 2
@@ -32969,6 +33038,9 @@
         },
         "pkg:pypi/mopidy": {
             "pkg:deb/debian/mopidy": 1
+        },
+        "pkg:pypi/nbconvert": {
+            "pkg:deb/debian/nbconvert": 1
         },
         "pkg:pypi/nltk": {
             "pkg:deb/debian/nltk": 40

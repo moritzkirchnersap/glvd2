@@ -1444,14 +1444,18 @@
             "\"avahi\":\"avahi\"",
             "\"n/a\":\"avahi\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:avahi:avahi:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"avahi\"",
             "\"https://github.com/avahi/avahi\":\"avahi\"",
             "\"https://github.com/avahi/avahi/\":\"avahi\"",
             "\"https://packages.fedoraproject.org/\":\"avahi\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/avahi/avahi"
+        ]
     },
     "pkg:deb/debian/aws-sdk-for-php": {
         "VendorProductIDs": [
@@ -8849,9 +8853,14 @@
             "\"containers\":\"buildah\"",
             "\"n/a\":\"buildah\"",
             "\"n/a\":\"podman\"",
-            "\"red hat\":\"buildah\""
+            "\"red hat\":\"buildah\"",
+            "\"red hat\":\"dpu kit for nvidia\"",
+            "\"red hat\":\"nvidia jetpack 6 for rhel\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:dpu_kit:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:redhat:jetpack:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://github.com/containers/buildah\":\"buildah\"",
             "\"https://github.com/containers/podman\":\"podman\"",
@@ -10180,14 +10189,17 @@
     "pkg:deb/debian/graylog2": {
         "VendorProductIDs": [
             "\"graylog\":\"graylog web interface\"",
+            "\"graylog2\":\"graylog\"",
             "\"graylog2\":\"graylog2-server\""
         ],
         "CPEs": [
+            "cpe:2.3:a:graylog:graylog:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:graylog:graylog_web_interface:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": [
-            "pkg:maven/org.graylog/graylog-parent"
+            "pkg:maven/org.graylog/graylog-parent",
+            "pkg:maven/org.graylog2/graylog2-server"
         ]
     },
     "pkg:deb/debian/grocy": {
@@ -11174,7 +11186,8 @@
     },
     "pkg:deb/debian/hyprland": {
         "VendorProductIDs": [
-            "\"hyprland\":\"hyprland\""
+            "\"hyprland\":\"hyprland\"",
+            "\"hyprwm\":\"hyprland\""
         ],
         "CPEs": [
             "cpe:2.3:a:hyprland:hyprland:*:*:*:*:*:*:*:*"
@@ -14412,6 +14425,16 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/libdca": {
+        "VendorProductIDs": [
+            "\"videolan\":\"libdca\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:generic/libdca?vcs_url=git%2Bhttps://code.videolan.org/videolan/libdca.git"
+        ]
+    },
     "pkg:deb/debian/libde265": {
         "VendorProductIDs": [
             "\"libde265\":\"libde265\"",
@@ -15089,6 +15112,18 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/libid3tag": {
+        "VendorProductIDs": [
+            "\"tenacity\":\"libid3tag\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:underbit:libid3tag:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:generic/libid3tag?vcs_url=git%2Bhttps://codeberg.org/tenacityteam/libid3tag"
+        ]
     },
     "pkg:deb/debian/libidn": {
         "VendorProductIDs": [
@@ -20142,9 +20177,13 @@
             "\"jupyter\":\"jupyter/jupyter\"",
             "\"jupyter\":\"nbconvert\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:jupyter:nbconvert:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/nbconvert"
+        ]
     },
     "pkg:deb/debian/nbdime": {
         "VendorProductIDs": [
@@ -21274,12 +21313,16 @@
         "VendorProductIDs": [
             "\"form-data\":\"form-data\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:form-data:form-data:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://npmjs.com/form-data\":\"form-data\"",
             "\"https://www.npmjs.com/package/form-data\":\"form-data\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:npm/form-data"
+        ]
     },
     "pkg:deb/debian/node-formidable": {
         "VendorProductIDs": [
@@ -24570,7 +24613,8 @@
     },
     "pkg:deb/debian/opensaml": {
         "VendorProductIDs": [
-            "\"shibboleth\":\"opensaml c++ library\""
+            "\"shibboleth\":\"opensaml c++ library\"",
+            "\"shibboleth\":\"opensaml c++\""
         ],
         "CPEs": null,
         "PackageIDs": null,
@@ -30496,6 +30540,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/repmgr": {
+        "VendorProductIDs": [
+            "\"enterprisedb\":\"repmgr\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/request-tracker4": {
         "VendorProductIDs": [
             "\"best practical solutions\":\"request tracker\"",
@@ -33341,9 +33393,13 @@
             "\"haiwen\":\"seafile-server\"",
             "\"seafile\":\"seafile\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:seafile:seafile_server:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/haiwen/seafile-server"
+        ]
     },
     "pkg:deb/debian/seaweedfs": {
         "VendorProductIDs": [
@@ -35736,6 +35792,17 @@
         ],
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/tt-rss": {
+        "VendorProductIDs": [
+            "\"tiny tiny rss\":\"tiny tiny rss\"",
+            "\"tt-rss\":\"tiny tiny rss\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/tt-rss/tt-rss"
+        ]
     },
     "pkg:deb/debian/tucan": {
         "VendorProductIDs": [
