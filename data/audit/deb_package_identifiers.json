@@ -46,15 +46,19 @@
             "\"7-zip\":\"7-zip\"",
             "\"7-zip\":\"7zip\"",
             "\"ipavlov\":\"7-zip\"",
-            "\"mcmilk\":\"7-zip\""
+            "\"mcmilk\":\"7-zip\"",
+            "\"p7zip\":\"p7zip\"",
+            "\"p7zip-project\":\"p7zip\""
         ],
         "CPEs": [
             "cpe:2.3:a:7-zip:7-zip:*:*:*:*:*:*:*:*",
-            "cpe:2.3:a:7-zip:7zip:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:7-zip:7zip:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:7-zip:p7zip:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": [
-            "pkg:github/ip7z/7zip"
+            "pkg:github/ip7z/7zip",
+            "pkg:github/p7zip-project/p7zip"
         ]
     },
     "pkg:deb/debian/7zip-rar": {
@@ -2837,7 +2841,8 @@
             "\"google\":\"libwebp\"",
             "\"google\":\"omaha\"",
             "\"google\":\"v8\"",
-            "\"microsoft\":\"microsoft edge (chromium-based)\""
+            "\"microsoft\":\"microsoft edge (chromium-based)\"",
+            "\"siemens\":\"comos\""
         ],
         "CPEs": [
             "cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*",
@@ -4255,6 +4260,7 @@
     },
     "pkg:deb/debian/djvulibre": {
         "VendorProductIDs": [
+            "\"djvu\":\"djvulibre\"",
             "\"djvunet\":\"djvulibre\"",
             "\"n/a\":\"djvulibre\""
         ],
@@ -7016,6 +7022,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/gensio": {
+        "VendorProductIDs": [
+            "\"cminyard\":\"gensio\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/cminyard/gensio"
+        ]
+    },
     "pkg:deb/debian/geopy": {
         "VendorProductIDs": [
             "\"geopy\":\"geopy\""
@@ -8892,9 +8908,15 @@
     },
     "pkg:deb/debian/golang-github-containers-image": {
         "VendorProductIDs": [
-            "\"n/a\":\"containers/image\""
+            "\"n/a\":\"containers/image\"",
+            "\"red hat\":\"dpu kit for nvidia\"",
+            "\"red hat\":\"nvidia jetpack 6 for rhel\"",
+            "\"red hat\":\"nvidia jetpack 7 for rhel\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:dpu_kit:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:redhat:jetpack:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://github.com/containers/image\":\"image\""
         ],
@@ -13918,7 +13940,9 @@
             "cpe:2.3:a:gnu:libcdio:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/libcdio/libcdio-C"
+        ]
     },
     "pkg:deb/debian/libcgi-pm-perl": {
         "VendorProductIDs": null,
@@ -18784,10 +18808,13 @@
             "\"matrix-org\":\"synapse\""
         ],
         "CPEs": [
-            "cpe:2.3:a:element-hq:synapse:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:element-hq:synapse:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:element:synapse:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/matrix-synapse"
+        ]
     },
     "pkg:deb/debian/matrixssl": {
         "VendorProductIDs": [
@@ -19355,7 +19382,10 @@
             "\"eclipse foundation\":\"eclipse mojarra\""
         ],
         "CPEs": null,
-        "PackageIDs": null,
+        "PackageIDs": [
+            "\"https://repo.maven.apache.org/maven2/\":\"org.glassfish.mojarra:mojarra\"",
+            "\"https://repo.maven.apache.org/maven2/\":\"org.glassfish:jakarta.faces\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/mold": {
@@ -21170,6 +21200,16 @@
             "pkg:npm/dompurify"
         ]
     },
+    "pkg:deb/debian/node-domutils": {
+        "VendorProductIDs": [
+            "\"fb55\":\"domutils\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:npm/domutils"
+        ]
+    },
     "pkg:deb/debian/node-dot": {
         "VendorProductIDs": [
             "\"n/a\":\"dot\""
@@ -21313,16 +21353,13 @@
         "VendorProductIDs": [
             "\"form-data\":\"form-data\""
         ],
-        "CPEs": [
-            "cpe:2.3:a:form-data:form-data:*:*:*:*:*:*:*:*"
-        ],
+        "CPEs": null,
         "PackageIDs": [
             "\"https://npmjs.com/form-data\":\"form-data\"",
+            "\"https://www.npmjs.com\":\"form-data\"",
             "\"https://www.npmjs.com/package/form-data\":\"form-data\""
         ],
-        "PackageURLs": [
-            "pkg:npm/form-data"
-        ]
+        "PackageURLs": null
     },
     "pkg:deb/debian/node-formidable": {
         "VendorProductIDs": [
@@ -22348,11 +22385,15 @@
         "VendorProductIDs": [
             "\"mafintosh\":\"tar-fs\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:tar-fs_project:tar-fs:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://registry.npmjs.org\":\"tar-fs\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:npm/tar-fs"
+        ]
     },
     "pkg:deb/debian/node-terser": {
         "VendorProductIDs": [
@@ -24220,6 +24261,9 @@
             "\"red hat\":\"openjdk els 11.0.30\"",
             "\"red hat\":\"temurin build of openjdk 25.0.2\"",
             "\"red hat\":\"temurin build of openjdk 25.0.3\"",
+            "\"siemens\":\"private mendix platform v1.24\"",
+            "\"siemens\":\"private mendix platform v2.8.0\"",
+            "\"siemens\":\"private mendix platform v2.8.1\"",
             "\"siemens\":\"siveillance control pro\"",
             "\"siemens\":\"siveillance control\""
         ],
@@ -24280,6 +24324,9 @@
             "\"red hat\":\"openjdk els 11.0.30\"",
             "\"red hat\":\"temurin build of openjdk 25.0.2\"",
             "\"red hat\":\"temurin build of openjdk 25.0.3\"",
+            "\"siemens\":\"private mendix platform v1.24\"",
+            "\"siemens\":\"private mendix platform v2.8.0\"",
+            "\"siemens\":\"private mendix platform v2.8.1\"",
             "\"siemens\":\"siveillance control pro\"",
             "\"siemens\":\"siveillance control\""
         ],
@@ -24337,6 +24384,9 @@
             "\"red hat\":\"openjdk els 11.0.30\"",
             "\"red hat\":\"temurin build of openjdk 25.0.2\"",
             "\"red hat\":\"temurin build of openjdk 25.0.3\"",
+            "\"siemens\":\"private mendix platform v1.24\"",
+            "\"siemens\":\"private mendix platform v2.8.0\"",
+            "\"siemens\":\"private mendix platform v2.8.1\"",
             "\"siemens\":\"siveillance control pro\"",
             "\"siemens\":\"siveillance control\""
         ],
@@ -24376,6 +24426,9 @@
             "\"oracle corporation\":\"oracle graalvm for jdk\"",
             "\"oracle corporation\":\"oracle java se\"",
             "\"oracle corporation\":\"oracle javafx\"",
+            "\"siemens\":\"private mendix platform v1.24\"",
+            "\"siemens\":\"private mendix platform v2.8.0\"",
+            "\"siemens\":\"private mendix platform v2.8.1\"",
             "\"siemens\":\"siveillance control pro\"",
             "\"siemens\":\"siveillance control\""
         ],
@@ -25167,15 +25220,19 @@
             "\"7-zip\":\"7-zip\"",
             "\"7-zip\":\"7zip\"",
             "\"ipavlov\":\"7-zip\"",
-            "\"mcmilk\":\"7-zip\""
+            "\"mcmilk\":\"7-zip\"",
+            "\"p7zip\":\"p7zip\"",
+            "\"p7zip-project\":\"p7zip\""
         ],
         "CPEs": [
             "cpe:2.3:a:7-zip:7-zip:*:*:*:*:*:*:*:*",
-            "cpe:2.3:a:7-zip:7zip:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:7-zip:7zip:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:7-zip:p7zip:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": [
-            "pkg:github/ip7z/7zip"
+            "pkg:github/ip7z/7zip",
+            "pkg:github/p7zip-project/p7zip"
         ]
     },
     "pkg:deb/debian/p7zip-rar": {
@@ -25874,6 +25931,18 @@
             "pkg:github/horde/imp"
         ]
     },
+    "pkg:deb/debian/php-horde-mime-viewer": {
+        "VendorProductIDs": [
+            "\"horde\":\"mime_viewer\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:horde:horde_mime_viewer:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:composer/horde/mime_viewer"
+        ]
+    },
     "pkg:deb/debian/php-horde-trean": {
         "VendorProductIDs": [
             "\"horde\":\"groupware webmail edition\""
@@ -26308,6 +26377,7 @@
             "\"siemens\":\"pathway to learning engineering\"",
             "\"siemens\":\"polarion\"",
             "\"siemens\":\"quadview\"",
+            "\"siemens\":\"questa one\"",
             "\"siemens\":\"rapidminer ai cloud\"",
             "\"siemens\":\"rapidminer ai hub\"",
             "\"siemens\":\"rapidminer ai studio\"",
@@ -26534,6 +26604,7 @@
             "\"siemens\":\"pathway to learning engineering\"",
             "\"siemens\":\"polarion\"",
             "\"siemens\":\"quadview\"",
+            "\"siemens\":\"questa one\"",
             "\"siemens\":\"rapidminer ai cloud\"",
             "\"siemens\":\"rapidminer ai hub\"",
             "\"siemens\":\"rapidminer ai studio\"",
@@ -27023,7 +27094,9 @@
             "cpe:2.3:a:plv8:plv8:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/plv8/plv8"
+        ]
     },
     "pkg:deb/debian/ply": {
         "VendorProductIDs": null,
@@ -33446,6 +33519,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/ser2net": {
+        "VendorProductIDs": [
+            "\"cminyard\":\"ser2net\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/cminyard/ser2net"
+        ]
+    },
     "pkg:deb/debian/serendipity": {
         "VendorProductIDs": [
             "\"s9y\":\"serendipity\"",
@@ -33470,7 +33553,9 @@
             "cpe:2.3:a:python:setuptools:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/setuptools"
+        ]
     },
     "pkg:deb/debian/sftpgo": {
         "VendorProductIDs": [
@@ -35110,6 +35195,16 @@
         ],
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/tgt": {
+        "VendorProductIDs": [
+            "\"fujita\":\"tgt\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/fujita/tgt"
+        ]
     },
     "pkg:deb/debian/thorvg": {
         "VendorProductIDs": [

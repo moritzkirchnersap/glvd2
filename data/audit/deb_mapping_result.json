@@ -13,8 +13,8 @@
             "pkg:deb/debian/3proxy": 1
         },
         "\"7-zip\":\"7-zip\"": {
-            "pkg:deb/debian/7zip": 15,
-            "pkg:deb/debian/p7zip": 15
+            "pkg:deb/debian/7zip": 21,
+            "pkg:deb/debian/p7zip": 21
         },
         "\"7-zip\":\"7zip\"": {
             "pkg:deb/debian/7zip": 2,
@@ -3296,6 +3296,12 @@
         "\"clusterlabs\":\"pcs\"": {
             "pkg:deb/debian/pcs": 1
         },
+        "\"cminyard\":\"gensio\"": {
+            "pkg:deb/debian/gensio": 2
+        },
+        "\"cminyard\":\"ser2net\"": {
+            "pkg:deb/debian/ser2net": 1
+        },
         "\"cmusphinx\":\"pocketsphinx\"": {
             "pkg:deb/debian/pocketsphinx": 1
         },
@@ -3424,7 +3430,7 @@
             "pkg:deb/debian/libnet-statsd-perl": 1
         },
         "\"coturn\":\"coturn\"": {
-            "pkg:deb/debian/coturn": 22
+            "pkg:deb/debian/coturn": 23
         },
         "\"covesa\":\"dlt-daemon\"": {
             "pkg:deb/debian/dlt-daemon": 2
@@ -3783,6 +3789,9 @@
         },
         "\"djangoproject\":\"django\"": {
             "pkg:deb/debian/python-django": 69
+        },
+        "\"djvu\":\"djvulibre\"": {
+            "pkg:deb/debian/djvulibre": 3
         },
         "\"djvunet\":\"djvulibre\"": {
             "pkg:deb/debian/djvulibre": 1
@@ -4187,7 +4196,7 @@
             "pkg:deb/debian/element-web": 6
         },
         "\"element-hq\":\"synapse\"": {
-            "pkg:deb/debian/matrix-synapse": 11
+            "pkg:deb/debian/matrix-synapse": 12
         },
         "\"elfutils_project\":\"elfutils\"": {
             "pkg:deb/debian/elfutils": 1
@@ -4538,6 +4547,9 @@
             "pkg:deb/debian/ruby-websocket-driver": 1,
             "pkg:deb/debian/ruby-websocket-extensions": 1
         },
+        "\"fb55\":\"domutils\"": {
+            "pkg:deb/debian/node-domutils": 6
+        },
         "\"fb55\":\"fb55/nth-check\"": {
             "pkg:deb/debian/node-nth-check": 1
         },
@@ -4787,8 +4799,8 @@
         },
         "\"freerdp\":\"freerdp\"": {
             "pkg:deb/debian/freerdp": 41,
-            "pkg:deb/debian/freerdp2": 339,
-            "pkg:deb/debian/freerdp3": 278
+            "pkg:deb/debian/freerdp2": 341,
+            "pkg:deb/debian/freerdp3": 280
         },
         "\"freeswitch\":\"sofia-sip\"": {
             "pkg:deb/debian/sofia-sip": 6
@@ -4829,6 +4841,9 @@
         },
         "\"fsspec\":\"filesystem_spec\"": {
             "pkg:deb/debian/fsspec": 1
+        },
+        "\"fujita\":\"tgt\"": {
+            "pkg:deb/debian/tgt": 2
         },
         "\"fusesource\":\"jansi\"": {
             "pkg:deb/debian/jansi": 1,
@@ -5421,7 +5436,7 @@
             "pkg:deb/debian/inetutils": 6
         },
         "\"gnu\":\"libcdio\"": {
-            "pkg:deb/debian/libcdio": 1
+            "pkg:deb/debian/libcdio": 2
         },
         "\"gnu\":\"libextractor\"": {
             "pkg:deb/debian/libextractor": 2
@@ -6893,6 +6908,9 @@
             "pkg:deb/debian/horde3": 1,
             "pkg:deb/debian/imp": 1,
             "pkg:deb/debian/php-horde-imp": 3
+        },
+        "\"horde\":\"mime_viewer\"": {
+            "pkg:deb/debian/php-horde-mime-viewer": 1
         },
         "\"horde\":\"vfs\"": {
             "pkg:deb/debian/php-horde-vfs": 1
@@ -8704,7 +8722,7 @@
             "pkg:deb/debian/miniaudio": 1
         },
         "\"mafintosh\":\"tar-fs\"": {
-            "pkg:deb/debian/node-tar-fs": 2
+            "pkg:deb/debian/node-tar-fs": 3
         },
         "\"mahara\":\"mahara\"": {
             "pkg:deb/debian/mahara": 3
@@ -9244,7 +9262,7 @@
             "pkg:deb/debian/jxrlib": 6
         },
         "\"misp\":\"misp\"": {
-            "pkg:deb/debian/misp": 201
+            "pkg:deb/debian/misp": 204
         },
         "\"misp\":\"misp-stix\"": {
             "pkg:deb/debian/misp": 4
@@ -14290,6 +14308,14 @@
         "\"p11-glue\":\"p11-kit\"": {
             "pkg:deb/debian/p11-kit": 1
         },
+        "\"p7zip\":\"p7zip\"": {
+            "pkg:deb/debian/7zip": 6,
+            "pkg:deb/debian/p7zip": 6
+        },
+        "\"p7zip-project\":\"p7zip\"": {
+            "pkg:deb/debian/7zip": 6,
+            "pkg:deb/debian/p7zip": 6
+        },
         "\"packagekit\":\"packagekit\"": {
             "pkg:deb/debian/packagekit": 6
         },
@@ -14680,7 +14706,7 @@
             "pkg:deb/debian/pluxml": 2
         },
         "\"plv8\":\"plv8\"": {
-            "pkg:deb/debian/plv8": 1
+            "pkg:deb/debian/plv8": 2
         },
         "\"pmqs\":\"compress::raw::zlib\"": {
             "pkg:deb/debian/libcompress-raw-zlib-perl": 1
@@ -15086,7 +15112,7 @@
             "pkg:deb/debian/setuptools": 1
         },
         "\"pypa\":\"setuptools\"": {
-            "pkg:deb/debian/setuptools": 2
+            "pkg:deb/debian/setuptools": 3
         },
         "\"pypa\":\"virtualenv\"": {
             "pkg:deb/debian/python-virtualenv": 22
@@ -15602,7 +15628,8 @@
         },
         "\"red hat\":\"dpu kit for nvidia\"": {
             "pkg:deb/debian/golang-github-containers-buildah": 1,
-            "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1
+            "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1,
+            "pkg:deb/debian/golang-github-containers-image": 1
         },
         "\"red hat\":\"eap 7.4.10 release\"": {
             "pkg:deb/debian/undertow": 1
@@ -15683,10 +15710,12 @@
             "pkg:deb/debian/picolibc": 8
         },
         "\"red hat\":\"nvidia jetpack 6 for rhel\"": {
-            "pkg:deb/debian/golang-github-containers-buildah": 1
+            "pkg:deb/debian/golang-github-containers-buildah": 1,
+            "pkg:deb/debian/golang-github-containers-image": 1
         },
         "\"red hat\":\"nvidia jetpack 7 for rhel\"": {
-            "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1
+            "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1,
+            "pkg:deb/debian/golang-github-containers-image": 1
         },
         "\"red hat\":\"oddjob\"": {
             "pkg:deb/debian/oddjob": 1
@@ -16715,6 +16744,9 @@
             "pkg:deb/debian/nodejs": 1,
             "pkg:deb/debian/python-brotlicffi": 1
         },
+        "\"siemens\":\"comos\"": {
+            "pkg:deb/debian/chromium": 5
+        },
         "\"siemens\":\"connect insights\"": {
             "pkg:deb/debian/php8.2": 2,
             "pkg:deb/debian/php8.4": 2
@@ -17149,6 +17181,24 @@
             "pkg:deb/debian/php8.2": 2,
             "pkg:deb/debian/php8.4": 2
         },
+        "\"siemens\":\"private mendix platform v1.24\"": {
+            "pkg:deb/debian/openjdk-17": 1,
+            "pkg:deb/debian/openjdk-21": 1,
+            "pkg:deb/debian/openjdk-25": 1,
+            "pkg:deb/debian/openjdk-27": 1
+        },
+        "\"siemens\":\"private mendix platform v2.8.0\"": {
+            "pkg:deb/debian/openjdk-17": 1,
+            "pkg:deb/debian/openjdk-21": 1,
+            "pkg:deb/debian/openjdk-25": 1,
+            "pkg:deb/debian/openjdk-27": 1
+        },
+        "\"siemens\":\"private mendix platform v2.8.1\"": {
+            "pkg:deb/debian/openjdk-17": 1,
+            "pkg:deb/debian/openjdk-21": 1,
+            "pkg:deb/debian/openjdk-25": 1,
+            "pkg:deb/debian/openjdk-27": 1
+        },
         "\"siemens\":\"process preparation x\"": {
             "pkg:deb/debian/brotli": 1,
             "pkg:deb/debian/edk2": 1,
@@ -17162,6 +17212,10 @@
             "pkg:deb/debian/python-brotlicffi": 1
         },
         "\"siemens\":\"quadview\"": {
+            "pkg:deb/debian/php8.2": 2,
+            "pkg:deb/debian/php8.4": 2
+        },
+        "\"siemens\":\"questa one\"": {
             "pkg:deb/debian/php8.2": 2,
             "pkg:deb/debian/php8.4": 2
         },
@@ -20758,12 +20812,16 @@
             "pkg:deb/debian/3proxy": 1
         },
         "cpe:2.3:a:7-zip:7-zip:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/7zip": 8,
-            "pkg:deb/debian/p7zip": 8
+            "pkg:deb/debian/7zip": 14,
+            "pkg:deb/debian/p7zip": 14
         },
         "cpe:2.3:a:7-zip:7zip:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/7zip": 2,
             "pkg:deb/debian/p7zip": 2
+        },
+        "cpe:2.3:a:7-zip:p7zip:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/7zip": 6,
+            "pkg:deb/debian/p7zip": 6
         },
         "cpe:2.3:a:acassen:keepalived:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/keepalived": 1
@@ -21634,6 +21692,9 @@
         "cpe:2.3:a:element-hq:synapse:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/matrix-synapse": 5
         },
+        "cpe:2.3:a:element:synapse:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/matrix-synapse": 1
+        },
         "cpe:2.3:a:elfutils_project:elfutils:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/elfutils": 1
         },
@@ -21811,9 +21872,6 @@
         "cpe:2.3:a:forgejo:forgejo:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/forgejo": 10
         },
-        "cpe:2.3:a:form-data:form-data:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/node-form-data": 1
-        },
         "cpe:2.3:a:fort_validator_project:fort_validator:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/fort-validator": 4
         },
@@ -21842,8 +21900,8 @@
             "pkg:deb/debian/freeradius": 1
         },
         "cpe:2.3:a:freerdp:freerdp:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/freerdp2": 196,
-            "pkg:deb/debian/freerdp3": 196
+            "pkg:deb/debian/freerdp2": 198,
+            "pkg:deb/debian/freerdp3": 198
         },
         "cpe:2.3:a:frontaccounting:frontaccounting:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/frontaccounting": 6
@@ -22059,7 +22117,7 @@
             "pkg:deb/debian/inetutils": 2
         },
         "cpe:2.3:a:gnu:libcdio:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libcdio": 1
+            "pkg:deb/debian/libcdio": 2
         },
         "cpe:2.3:a:gnu:libextractor:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libextractor": 2
@@ -22349,6 +22407,9 @@
         },
         "cpe:2.3:a:horde:horde_imp:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/php-horde-imp": 1
+        },
+        "cpe:2.3:a:horde:horde_mime_viewer:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/php-horde-mime-viewer": 1
         },
         "cpe:2.3:a:horde:imp:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/horde3": 1,
@@ -23024,7 +23085,7 @@
             "pkg:deb/debian/rust-mio-0.6": 1
         },
         "cpe:2.3:a:misp:misp:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/misp": 89
+            "pkg:deb/debian/misp": 92
         },
         "cpe:2.3:a:misp:misp_\\(malware_information_sharing_platform\\):*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/misp": 1
@@ -24298,14 +24359,16 @@
         },
         "cpe:2.3:a:redhat:dpu_kit:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-containers-buildah": 1,
-            "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1
+            "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1,
+            "pkg:deb/debian/golang-github-containers-image": 1
         },
         "cpe:2.3:a:redhat:helm_cli:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/helm-kubernetes": 2
         },
         "cpe:2.3:a:redhat:jetpack:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-containers-buildah": 1,
-            "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1
+            "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1,
+            "pkg:deb/debian/golang-github-containers-image": 1
         },
         "cpe:2.3:a:redhat:network_satellite:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/openssl": 1,
@@ -24698,6 +24761,9 @@
         },
         "cpe:2.3:a:taglib:taglib:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/taglib": 1
+        },
+        "cpe:2.3:a:tar-fs_project:tar-fs:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/node-tar-fs": 1
         },
         "cpe:2.3:a:tasemulators:fceux:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/fceux": 1
@@ -27636,7 +27702,7 @@
             "pkg:deb/debian/log4cxx": 1
         },
         "\"https://canonical.com/juju\":\"juju\"": {
-            "pkg:deb/debian/juju": 1
+            "pkg:deb/debian/juju": 2
         },
         "\"https://canonical.com/lxd\":\"lxd\"": {
             "pkg:deb/debian/incus": 2,
@@ -30666,6 +30732,12 @@
             "pkg:deb/debian/jetty12": 1,
             "pkg:deb/debian/jetty9": 1
         },
+        "\"https://repo.maven.apache.org/maven2/\":\"org.glassfish.mojarra:mojarra\"": {
+            "pkg:deb/debian/mojarra": 1
+        },
+        "\"https://repo.maven.apache.org/maven2/\":\"org.glassfish:jakarta.faces\"": {
+            "pkg:deb/debian/mojarra": 1
+        },
         "\"https://repo.maven.apache.org/maven2/org/apache/mina\":\"org.apache.mina:mina-core\"": {
             "pkg:deb/debian/mina": 1,
             "pkg:deb/debian/mina2": 1
@@ -30959,6 +31031,9 @@
         "\"https://www.npmjs.com\":\"create-ecdh\"": {
             "pkg:deb/debian/node-create-ecdh": 1
         },
+        "\"https://www.npmjs.com\":\"form-data\"": {
+            "pkg:deb/debian/node-form-data": 1
+        },
         "\"https://www.npmjs.com\":\"pbkdf2\"": {
             "pkg:deb/debian/node-pbkdf2": 1
         },
@@ -31206,6 +31281,9 @@
         },
         "pkg:composer/guzzlehttp/guzzle": {
             "pkg:deb/debian/guzzle": 4
+        },
+        "pkg:composer/horde/mime_viewer": {
+            "pkg:deb/debian/php-horde-mime-viewer": 1
         },
         "pkg:composer/james-heinrich/getid3": {
             "pkg:deb/debian/php-getid3": 2
@@ -31519,8 +31597,8 @@
             "pkg:deb/debian/fluidsynth": 1
         },
         "pkg:github/FreeRDP/FreeRDP": {
-            "pkg:deb/debian/freerdp2": 3,
-            "pkg:deb/debian/freerdp3": 3
+            "pkg:deb/debian/freerdp2": 5,
+            "pkg:deb/debian/freerdp3": 5
         },
         "pkg:github/GNUAspell/aspell": {
             "pkg:deb/debian/aspell": 1
@@ -31653,6 +31731,12 @@
         "pkg:github/civetweb/civetweb": {
             "pkg:deb/debian/civetweb": 1
         },
+        "pkg:github/cminyard/gensio": {
+            "pkg:deb/debian/gensio": 2
+        },
+        "pkg:github/cminyard/ser2net": {
+            "pkg:deb/debian/ser2net": 1
+        },
         "pkg:github/composefs/tar-rs": {
             "pkg:deb/debian/rust-tar": 1
         },
@@ -31771,6 +31855,9 @@
         "pkg:github/froxlor/Froxlor": {
             "pkg:deb/debian/froxlor": 1
         },
+        "pkg:github/fujita/tgt": {
+            "pkg:deb/debian/tgt": 2
+        },
         "pkg:github/gammu/gammu": {
             "pkg:deb/debian/gammu": 5
         },
@@ -31840,8 +31927,8 @@
             "pkg:deb/debian/imagemagick": 1
         },
         "pkg:github/ip7z/7zip": {
-            "pkg:deb/debian/7zip": 1,
-            "pkg:deb/debian/p7zip": 1
+            "pkg:deb/debian/7zip": 7,
+            "pkg:deb/debian/p7zip": 7
         },
         "pkg:github/irontec/sngrep": {
             "pkg:deb/debian/sngrep": 2
@@ -31875,6 +31962,9 @@
         },
         "pkg:github/libLAS/libLAS": {
             "pkg:deb/debian/liblas": 1
+        },
+        "pkg:github/libcdio/libcdio-C": {
+            "pkg:deb/debian/libcdio": 1
         },
         "pkg:github/libexpat/libexpat": {
             "pkg:deb/debian/expat": 16
@@ -32045,6 +32135,10 @@
         "pkg:github/osTicket/osTicket": {
             "pkg:deb/debian/osticket": 1
         },
+        "pkg:github/p7zip-project/p7zip": {
+            "pkg:deb/debian/7zip": 6,
+            "pkg:deb/debian/p7zip": 6
+        },
         "pkg:github/pgRouting/pgrouting": {
             "pkg:deb/debian/pgrouting": 1
         },
@@ -32053,6 +32147,9 @@
         },
         "pkg:github/phpipam/phpipam": {
             "pkg:deb/debian/phpipam": 2
+        },
+        "pkg:github/plv8/plv8": {
+            "pkg:deb/debian/plv8": 1
         },
         "pkg:github/postgis/address_standardizer": {
             "pkg:deb/debian/address-standardizer": 1
@@ -32726,14 +32823,14 @@
         "pkg:npm/dompurify": {
             "pkg:deb/debian/node-dompurify": 20
         },
+        "pkg:npm/domutils": {
+            "pkg:deb/debian/node-domutils": 6
+        },
         "pkg:npm/extract-zip": {
             "pkg:deb/debian/node-extract-zip": 1
         },
         "pkg:npm/fast-uri": {
             "pkg:deb/debian/node-ajv": 17
-        },
-        "pkg:npm/form-data": {
-            "pkg:deb/debian/node-form-data": 1
         },
         "pkg:npm/ghost": {
             "pkg:deb/debian/ghost": 45
@@ -32822,6 +32919,9 @@
         },
         "pkg:npm/source-map-js": {
             "pkg:deb/debian/node-postcss": 1
+        },
+        "pkg:npm/tar-fs": {
+            "pkg:deb/debian/node-tar-fs": 1
         },
         "pkg:npm/thrift": {
             "pkg:deb/debian/thrift": 6
@@ -33033,6 +33133,9 @@
         "pkg:pypi/markdown2": {
             "pkg:deb/debian/python-markdown2": 1
         },
+        "pkg:pypi/matrix-synapse": {
+            "pkg:deb/debian/matrix-synapse": 1
+        },
         "pkg:pypi/mistune": {
             "pkg:deb/debian/mistune": 11
         },
@@ -33087,6 +33190,9 @@
         },
         "pkg:pypi/scapy": {
             "pkg:deb/debian/scapy": 2
+        },
+        "pkg:pypi/setuptools": {
+            "pkg:deb/debian/setuptools": 1
         },
         "pkg:pypi/sqlparse": {
             "pkg:deb/debian/sqlparse": 1
