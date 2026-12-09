@@ -19638,6 +19638,7 @@
     },
     "pkg:deb/debian/movabletype-opensource": {
         "VendorProductIDs": [
+            "\"alfasado inc.\":\"powercms\"",
             "\"six apart ltd\":\"movable type series\"",
             "\"six apart ltd.\":\"movable type (8.0.x series)\"",
             "\"six apart ltd.\":\"movable type (8.4.x series)\"",
@@ -20733,6 +20734,16 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/nfs-ganesha": {
+        "VendorProductIDs": [
+            "\"nfs-ganesha\":\"nfs-ganesha\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/nfs-ganesha/nfs-ganesha"
+        ]
     },
     "pkg:deb/debian/nfs-utils": {
         "VendorProductIDs": null,
@@ -32344,6 +32355,8 @@
         "PackageURLs": [
             "pkg:cargo/gitoxide",
             "pkg:cargo/gix",
+            "pkg:cargo/gix-config",
+            "pkg:cargo/gix-submodule",
             "pkg:cargo/gix-validate"
         ]
     },
@@ -32358,6 +32371,21 @@
         "PackageURLs": [
             "pkg:cargo/gitoxide",
             "pkg:cargo/gix-commitgraph"
+        ]
+    },
+    "pkg:deb/debian/rust-gix-config": {
+        "VendorProductIDs": [
+            "\"gitoxidelabs\":\"gitoxide\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:gitoxidelabs:gitoxide:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:cargo/gix",
+            "pkg:cargo/gix-config",
+            "pkg:cargo/gix-submodule",
+            "pkg:cargo/gix-validate"
         ]
     },
     "pkg:deb/debian/rust-gix-credentials": {
@@ -32481,7 +32509,8 @@
         "VendorProductIDs": [
             "\"gitoxide\":\"gitoxide\"",
             "\"gitoxide\":\"gix\"",
-            "\"gitoxide\":\"gix-submodule\""
+            "\"gitoxide\":\"gix-submodule\"",
+            "\"gitoxidelabs\":\"gitoxide\""
         ],
         "CPEs": [
             "cpe:2.3:a:gitoxidelabs:gitoxide:*:*:*:*:*:*:*:*"
@@ -32489,7 +32518,10 @@
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:cargo/gitoxide",
-            "pkg:cargo/gix"
+            "pkg:cargo/gix",
+            "pkg:cargo/gix-config",
+            "pkg:cargo/gix-submodule",
+            "pkg:cargo/gix-validate"
         ]
     },
     "pkg:deb/debian/rust-gix-transport": {
@@ -32530,6 +32562,8 @@
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:cargo/gix",
+            "pkg:cargo/gix-config",
+            "pkg:cargo/gix-submodule",
             "pkg:cargo/gix-validate"
         ]
     },

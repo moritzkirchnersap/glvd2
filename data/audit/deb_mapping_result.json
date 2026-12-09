@@ -432,6 +432,9 @@
             "pkg:deb/debian/rust-tar": 2,
             "pkg:deb/debian/rustc": 2
         },
+        "\"alfasado inc.\":\"powercms\"": {
+            "pkg:deb/debian/movabletype-opensource": 1
+        },
         "\"alien-arena\":\"alien-arena\"": {
             "pkg:deb/debian/alien-arena": 1
         },
@@ -4269,7 +4272,7 @@
             "pkg:deb/debian/fastdds": 1
         },
         "\"eprosima\":\"fast-dds\"": {
-            "pkg:deb/debian/fastdds": 23
+            "pkg:deb/debian/fastdds": 37
         },
         "\"eprosima\":\"fast_dds\"": {
             "pkg:deb/debian/fastdds": 6
@@ -4825,7 +4828,7 @@
             "pkg:deb/debian/unearth": 1
         },
         "\"froxlor\":\"froxlor\"": {
-            "pkg:deb/debian/froxlor": 54
+            "pkg:deb/debian/froxlor": 59
         },
         "\"froxlor\":\"froxlor/froxlor\"": {
             "pkg:deb/debian/froxlor": 26
@@ -4843,7 +4846,7 @@
             "pkg:deb/debian/fsspec": 1
         },
         "\"fujita\":\"tgt\"": {
-            "pkg:deb/debian/tgt": 2
+            "pkg:deb/debian/tgt": 3
         },
         "\"fusesource\":\"jansi\"": {
             "pkg:deb/debian/jansi": 1,
@@ -5139,8 +5142,9 @@
             "pkg:deb/debian/rust-gix-submodule": 1
         },
         "\"gitoxidelabs\":\"gitoxide\"": {
-            "pkg:deb/debian/rust-gix": 3,
+            "pkg:deb/debian/rust-gix": 5,
             "pkg:deb/debian/rust-gix-commitgraph": 1,
+            "pkg:deb/debian/rust-gix-config": 1,
             "pkg:deb/debian/rust-gix-credentials": 1,
             "pkg:deb/debian/rust-gix-date": 1,
             "pkg:deb/debian/rust-gix-features": 1,
@@ -5148,9 +5152,10 @@
             "pkg:deb/debian/rust-gix-pack": 1,
             "pkg:deb/debian/rust-gix-packetline": 1,
             "pkg:deb/debian/rust-gix-sec": 1,
+            "pkg:deb/debian/rust-gix-submodule": 1,
             "pkg:deb/debian/rust-gix-transport": 2,
             "pkg:deb/debian/rust-gix-url": 1,
-            "pkg:deb/debian/rust-gix-validate": 1,
+            "pkg:deb/debian/rust-gix-validate": 2,
             "pkg:deb/debian/rust-gix-worktree-state": 2
         },
         "\"gitoxidelabs\":\"gix-mailmap\"": {
@@ -5309,7 +5314,7 @@
             "pkg:deb/debian/network-manager-vpnc": 2
         },
         "\"gnome\":\"pango\"": {
-            "pkg:deb/debian/pango1.0": 1
+            "pkg:deb/debian/pango1.0": 3
         },
         "\"gnome-keyring\":\"gnome-keyring\"": {
             "pkg:deb/debian/gnome-keyring": 1
@@ -6441,7 +6446,7 @@
             "pkg:deb/debian/grocy": 2
         },
         "\"grokability\":\"snipe-it\"": {
-            "pkg:deb/debian/snipe-it": 127
+            "pkg:deb/debian/snipe-it": 128
         },
         "\"grokability, inc.\":\"snipe-it\"": {
             "pkg:deb/debian/snipe-it": 1
@@ -6523,7 +6528,7 @@
             "pkg:deb/debian/wordpress": 1
         },
         "\"guzzle\":\"guzzle\"": {
-            "pkg:deb/debian/guzzle": 17,
+            "pkg:deb/debian/guzzle": 18,
             "pkg:deb/debian/mediawiki": 5
         },
         "\"guzzle\":\"psr7\"": {
@@ -6854,11 +6859,11 @@
             "pkg:deb/debian/rust-hickory-recursor": 1
         },
         "\"hickory-dns\":\"hickory-dns\"": {
-            "pkg:deb/debian/rust-hickory-dns": 5,
-            "pkg:deb/debian/rust-hickory-net": 19,
-            "pkg:deb/debian/rust-hickory-proto": 21,
+            "pkg:deb/debian/rust-hickory-dns": 6,
+            "pkg:deb/debian/rust-hickory-net": 24,
+            "pkg:deb/debian/rust-hickory-proto": 23,
             "pkg:deb/debian/rust-hickory-recursor": 6,
-            "pkg:deb/debian/rust-hickory-resolver": 9,
+            "pkg:deb/debian/rust-hickory-resolver": 10,
             "pkg:deb/debian/rust-hickory-server": 4
         },
         "\"hickory-dns\":\"hickory-resolver\"": {
@@ -8848,7 +8853,7 @@
         },
         "\"mattermost\":\"mattermost\"": {
             "pkg:deb/debian/mattermost-desktop": 12,
-            "pkg:deb/debian/mattermost-server": 447
+            "pkg:deb/debian/mattermost-server": 449
         },
         "\"mattermost\":\"mattermost_server\"": {
             "pkg:deb/debian/mattermost-server": 2
@@ -9216,7 +9221,7 @@
             "pkg:deb/debian/shynet": 2
         },
         "\"mindwerks\":\"wildmidi\"": {
-            "pkg:deb/debian/wildmidi": 2
+            "pkg:deb/debian/wildmidi": 6
         },
         "\"minetest\":\"minetest\"": {
             "pkg:deb/debian/minetest": 1
@@ -9262,7 +9267,7 @@
             "pkg:deb/debian/jxrlib": 6
         },
         "\"misp\":\"misp\"": {
-            "pkg:deb/debian/misp": 204
+            "pkg:deb/debian/misp": 241
         },
         "\"misp\":\"misp-stix\"": {
             "pkg:deb/debian/misp": 4
@@ -12567,6 +12572,9 @@
         "\"nfdump\":\"nfdump\"": {
             "pkg:deb/debian/nfdump": 1
         },
+        "\"nfs-ganesha\":\"nfs-ganesha\"": {
+            "pkg:deb/debian/nfs-ganesha": 1
+        },
         "\"nghttp2\":\"nghttp2\"": {
             "pkg:deb/debian/nghttp2": 5,
             "pkg:deb/debian/nodejs": 1
@@ -12660,7 +12668,7 @@
         },
         "\"nlnet labs\":\"unbound\"": {
             "pkg:deb/debian/nsd": 1,
-            "pkg:deb/debian/unbound": 58
+            "pkg:deb/debian/unbound": 69
         },
         "\"nlnetlabs\":\"net::dns\"": {
             "pkg:deb/debian/libnet-dns-perl": 2
@@ -12722,7 +12730,7 @@
             "pkg:deb/debian/libuv1": 2,
             "pkg:deb/debian/llhttp": 6,
             "pkg:deb/debian/node-undici": 1,
-            "pkg:deb/debian/nodejs": 140
+            "pkg:deb/debian/nodejs": 157
         },
         "\"nodejs\":\"node.js\"": {
             "pkg:deb/debian/nodejs": 2
@@ -13614,7 +13622,7 @@
             "pkg:deb/debian/openbabel": 5
         },
         "\"openbao\":\"openbao\"": {
-            "pkg:deb/debian/openbao": 47
+            "pkg:deb/debian/openbao": 50
         },
         "\"openbsd\":\"libressl\"": {
             "pkg:deb/debian/libressl": 4
@@ -18838,7 +18846,7 @@
             "pkg:deb/debian/gdm3": 1
         },
         "\"the gnu c library\":\"glibc\"": {
-            "pkg:deb/debian/glibc": 40
+            "pkg:deb/debian/glibc": 44
         },
         "\"the gnu projec\":\"gnu wget\"": {
             "pkg:deb/debian/wget": 1
@@ -19079,7 +19087,7 @@
             "pkg:deb/debian/nodejs": 1
         },
         "\"thephpleague\":\"commonmark\"": {
-            "pkg:deb/debian/php-league-commonmark": 17
+            "pkg:deb/debian/php-league-commonmark": 18
         },
         "\"thephpleague\":\"flysystem\"": {
             "pkg:deb/debian/php-league-flysystem": 2
@@ -19363,7 +19371,7 @@
             "pkg:deb/debian/trac": 1
         },
         "\"traefik\":\"traefik\"": {
-            "pkg:deb/debian/traefik": 86
+            "pkg:deb/debian/traefik": 89
         },
         "\"trailofbits\":\"rfc3161-client\"": {
             "pkg:deb/debian/python-rfc3161-client": 1
@@ -21914,7 +21922,7 @@
             "pkg:deb/debian/unearth": 1
         },
         "cpe:2.3:a:froxlor:froxlor:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/froxlor": 33
+            "pkg:deb/debian/froxlor": 38
         },
         "cpe:2.3:a:frrouting:frrouting:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/frr": 14
@@ -22018,16 +22026,17 @@
             "pkg:deb/debian/ruby3.3": 4
         },
         "cpe:2.3:a:gitoxidelabs:gitoxide:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/rust-gix": 3,
+            "pkg:deb/debian/rust-gix": 5,
             "pkg:deb/debian/rust-gix-commitgraph": 1,
+            "pkg:deb/debian/rust-gix-config": 1,
             "pkg:deb/debian/rust-gix-credentials": 1,
             "pkg:deb/debian/rust-gix-fs": 2,
             "pkg:deb/debian/rust-gix-pack": 1,
             "pkg:deb/debian/rust-gix-packetline": 1,
-            "pkg:deb/debian/rust-gix-submodule": 1,
+            "pkg:deb/debian/rust-gix-submodule": 2,
             "pkg:deb/debian/rust-gix-transport": 2,
             "pkg:deb/debian/rust-gix-url": 1,
-            "pkg:deb/debian/rust-gix-validate": 1,
+            "pkg:deb/debian/rust-gix-validate": 2,
             "pkg:deb/debian/rust-gix-worktree-state": 1
         },
         "cpe:2.3:a:gitoxidelabs:gix-transport:*:*:*:*:*:*:*:*": {
@@ -22345,7 +22354,7 @@
             "pkg:deb/debian/gunicorn": 2
         },
         "cpe:2.3:a:guzzlephp:guzzle:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/guzzle": 7
+            "pkg:deb/debian/guzzle": 8
         },
         "cpe:2.3:a:h2o_project:picotls:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/picotls": 1
@@ -23085,7 +23094,7 @@
             "pkg:deb/debian/rust-mio-0.6": 1
         },
         "cpe:2.3:a:misp:misp:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/misp": 92
+            "pkg:deb/debian/misp": 129
         },
         "cpe:2.3:a:misp:misp_\\(malware_information_sharing_platform\\):*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/misp": 1
@@ -23611,7 +23620,7 @@
             "pkg:deb/debian/openbabel": 6
         },
         "cpe:2.3:a:openbao:openbao:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/openbao": 16
+            "pkg:deb/debian/openbao": 18
         },
         "cpe:2.3:a:openbsd:libressl:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libressl": 4
@@ -24658,7 +24667,7 @@
             "pkg:deb/debian/libretro-snes9x": 1
         },
         "cpe:2.3:a:snipeitapp:snipe-it:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/snipe-it": 97
+            "pkg:deb/debian/snipe-it": 98
         },
         "cpe:2.3:a:sniproxy_project:sniproxy:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/sniproxy": 1
@@ -24832,7 +24841,7 @@
             "pkg:deb/debian/nodejs": 1
         },
         "cpe:2.3:a:thephpleague:commonmark:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/php-league-commonmark": 12
+            "pkg:deb/debian/php-league-commonmark": 13
         },
         "cpe:2.3:a:theupdateframework:go-tuf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-endophage-gotuf": 1,
@@ -24900,7 +24909,7 @@
             "pkg:deb/debian/tpm2-tss": 1
         },
         "cpe:2.3:a:traefik:traefik:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/traefik": 33
+            "pkg:deb/debian/traefik": 36
         },
         "cpe:2.3:a:traefik:traefik_enterprise:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/traefik": 1
@@ -25676,7 +25685,7 @@
             "pkg:deb/debian/dash": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"dbus\"": {
-            "pkg:deb/debian/dbus": 4
+            "pkg:deb/debian/dbus": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"dbus-broker\"": {
             "pkg:deb/debian/dbus-broker": 1
@@ -31144,13 +31153,20 @@
             "pkg:deb/debian/rust-gix-submodule": 1
         },
         "pkg:cargo/gix": {
-            "pkg:deb/debian/rust-gix": 3,
-            "pkg:deb/debian/rust-gix-submodule": 1,
-            "pkg:deb/debian/rust-gix-validate": 1,
+            "pkg:deb/debian/rust-gix": 5,
+            "pkg:deb/debian/rust-gix-config": 1,
+            "pkg:deb/debian/rust-gix-submodule": 2,
+            "pkg:deb/debian/rust-gix-validate": 2,
             "pkg:deb/debian/rust-gix-worktree-state": 1
         },
         "pkg:cargo/gix-commitgraph": {
             "pkg:deb/debian/rust-gix-commitgraph": 1
+        },
+        "pkg:cargo/gix-config": {
+            "pkg:deb/debian/rust-gix": 1,
+            "pkg:deb/debian/rust-gix-config": 1,
+            "pkg:deb/debian/rust-gix-submodule": 1,
+            "pkg:deb/debian/rust-gix-validate": 1
         },
         "pkg:cargo/gix-credentials": {
             "pkg:deb/debian/rust-gix-credentials": 1
@@ -31170,6 +31186,12 @@
         "pkg:cargo/gix-packetline": {
             "pkg:deb/debian/rust-gix-packetline": 1
         },
+        "pkg:cargo/gix-submodule": {
+            "pkg:deb/debian/rust-gix": 1,
+            "pkg:deb/debian/rust-gix-config": 1,
+            "pkg:deb/debian/rust-gix-submodule": 1,
+            "pkg:deb/debian/rust-gix-validate": 1
+        },
         "pkg:cargo/gix-transport": {
             "pkg:deb/debian/rust-gix-transport": 2,
             "pkg:deb/debian/rust-gix-url": 1
@@ -31179,8 +31201,10 @@
             "pkg:deb/debian/rust-gix-url": 1
         },
         "pkg:cargo/gix-validate": {
-            "pkg:deb/debian/rust-gix": 1,
-            "pkg:deb/debian/rust-gix-validate": 1
+            "pkg:deb/debian/rust-gix": 2,
+            "pkg:deb/debian/rust-gix-config": 1,
+            "pkg:deb/debian/rust-gix-submodule": 1,
+            "pkg:deb/debian/rust-gix-validate": 2
         },
         "pkg:cargo/gix-worktree": {
             "pkg:deb/debian/rust-gix-worktree-state": 1
@@ -31189,18 +31213,18 @@
             "pkg:deb/debian/rust-gix-worktree-state": 1
         },
         "pkg:cargo/hickory-dns": {
-            "pkg:deb/debian/rust-hickory-dns": 2
+            "pkg:deb/debian/rust-hickory-dns": 3
         },
         "pkg:cargo/hickory-net": {
-            "pkg:deb/debian/rust-hickory-net": 19,
-            "pkg:deb/debian/rust-hickory-proto": 16,
+            "pkg:deb/debian/rust-hickory-net": 24,
+            "pkg:deb/debian/rust-hickory-proto": 17,
             "pkg:deb/debian/rust-hickory-recursor": 1,
             "pkg:deb/debian/rust-hickory-resolver": 1
         },
         "pkg:cargo/hickory-proto": {
             "pkg:deb/debian/rust-hickory-dns": 3,
-            "pkg:deb/debian/rust-hickory-net": 15,
-            "pkg:deb/debian/rust-hickory-proto": 20,
+            "pkg:deb/debian/rust-hickory-net": 16,
+            "pkg:deb/debian/rust-hickory-proto": 22,
             "pkg:deb/debian/rust-hickory-recursor": 1,
             "pkg:deb/debian/rust-hickory-resolver": 1,
             "pkg:deb/debian/rust-hickory-server": 1
@@ -31216,7 +31240,7 @@
             "pkg:deb/debian/rust-hickory-net": 1,
             "pkg:deb/debian/rust-hickory-proto": 1,
             "pkg:deb/debian/rust-hickory-recursor": 6,
-            "pkg:deb/debian/rust-hickory-resolver": 10,
+            "pkg:deb/debian/rust-hickory-resolver": 11,
             "pkg:deb/debian/rust-hickory-server": 1
         },
         "pkg:cargo/hickory-server": {
@@ -31856,7 +31880,7 @@
             "pkg:deb/debian/froxlor": 1
         },
         "pkg:github/fujita/tgt": {
-            "pkg:deb/debian/tgt": 2
+            "pkg:deb/debian/tgt": 3
         },
         "pkg:github/gammu/gammu": {
             "pkg:deb/debian/gammu": 5
@@ -32078,6 +32102,9 @@
         },
         "pkg:github/netsurf-browser/libnsbmp": {
             "pkg:deb/debian/libnsbmp": 2
+        },
+        "pkg:github/nfs-ganesha/nfs-ganesha": {
+            "pkg:deb/debian/nfs-ganesha": 1
         },
         "pkg:github/nilfs-dev/nilfs-utils": {
             "pkg:deb/debian/nilfs-tools": 1
@@ -32383,7 +32410,7 @@
             "pkg:deb/debian/golang-github-open-policy-agent-opa": 1
         },
         "pkg:golang/github.com/openbao/openbao": {
-            "pkg:deb/debian/openbao": 1
+            "pkg:deb/debian/openbao": 2
         },
         "pkg:golang/github.com/openbao/openbao-plugins/auth/ldap": {
             "pkg:deb/debian/openbao": 1
@@ -32395,7 +32422,7 @@
             "pkg:deb/debian/openbao": 1
         },
         "pkg:golang/github.com/openbao/openbao/v2": {
-            "pkg:deb/debian/openbao": 15
+            "pkg:deb/debian/openbao": 16
         },
         "pkg:golang/github.com/opentofu/opentofu": {
             "pkg:deb/debian/opentofu": 3
@@ -32410,10 +32437,10 @@
             "pkg:deb/debian/traefik": 1
         },
         "pkg:golang/github.com/traefik/traefik/v2": {
-            "pkg:deb/debian/traefik": 16
+            "pkg:deb/debian/traefik": 17
         },
         "pkg:golang/github.com/traefik/traefik/v3": {
-            "pkg:deb/debian/traefik": 31
+            "pkg:deb/debian/traefik": 34
         },
         "pkg:golang/helm.sh/helm/v4": {
             "pkg:deb/debian/helm-kubernetes": 1
