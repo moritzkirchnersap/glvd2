@@ -6807,7 +6807,9 @@
             "\"arm ltd\":\"arm gnu toolchain\"",
             "\"gnu\":\"gcc\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -6816,7 +6818,9 @@
             "\"arm ltd\":\"arm gnu toolchain\"",
             "\"gnu\":\"gcc\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -6825,7 +6829,33 @@
             "\"arm ltd\":\"arm gnu toolchain\"",
             "\"gnu\":\"gcc\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/gcc-14": {
+        "VendorProductIDs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/gcc-15": {
+        "VendorProductIDs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/gcc-16": {
+        "VendorProductIDs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -7451,7 +7481,9 @@
         ]
     },
     "pkg:deb/debian/glib-networking": {
-        "VendorProductIDs": null,
+        "VendorProductIDs": [
+            "\"gnome\":\"glib-networking\""
+        ],
         "CPEs": null,
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"glib-networking\"",
@@ -12564,7 +12596,9 @@
     },
     "pkg:deb/debian/json-glib": {
         "VendorProductIDs": null,
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"json-glib\""
         ],
@@ -13291,7 +13325,8 @@
             "\"n/a\":\"krb5 1.5\""
         ],
         "CPEs": [
-            "cpe:2.3:a:mit:kerberos_5:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:mit:kerberos_5:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"krb5\"",
@@ -13345,8 +13380,10 @@
     },
     "pkg:deb/debian/kubernetes": {
         "VendorProductIDs": [
+            "\"kubernetes\":\"client-go\"",
             "\"kubernetes\":\"csi-proxy\"",
             "\"kubernetes\":\"kube-apiserver\"",
+            "\"kubernetes\":\"kube-controller-manager\"",
             "\"kubernetes\":\"kubelet\"",
             "\"kubernetes\":\"kubernetes\"",
             "\"red hat\":\"openshift\""
@@ -13355,7 +13392,9 @@
             "cpe:2.3:a:kubernetes:kubelet:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:kubernetes:kubernetes:*:*:*:*:*:*:*:*"
         ],
-        "PackageIDs": null,
+        "PackageIDs": [
+            "\"https://pkg.go.dev\":\"k8s.io/client-go\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/label-studio": {
@@ -14133,6 +14172,18 @@
         ],
         "PackageURLs": [
             "pkg:cpan/Convert-ASN1"
+        ]
+    },
+    "pkg:deb/debian/libcpan-meta-yaml-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"CPAN-Meta-YAML\"",
+            "\"https://cpan.org/modules\":\"perl\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/CPAN-Meta-YAML",
+            "pkg:cpan/perl"
         ]
     },
     "pkg:deb/debian/libcpanel-json-xs-perl": {
@@ -15625,7 +15676,9 @@
     },
     "pkg:deb/debian/libmodulemd": {
         "VendorProductIDs": null,
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"libmodulemd\"",
             "\"https://catalog.redhat.com/software/containers/\":\"libmodulemd-main\""
@@ -16356,6 +16409,14 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/librepo": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"librepo\""
+        ],
+        "PackageURLs": null
+    },
     "pkg:deb/debian/librespeed-speedtest": {
         "VendorProductIDs": [
             "\"librespeed\":\"speedtest\""
@@ -16960,6 +17021,16 @@
             "pkg:cpan/Tie-Hash-Regex"
         ]
     },
+    "pkg:deb/debian/libtimedate-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"TimeDate\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/TimeDate"
+        ]
+    },
     "pkg:deb/debian/libtins": {
         "VendorProductIDs": [
             "\"libtins\":\"libtins\""
@@ -17522,6 +17593,16 @@
             "\"https://cpan.org/modules\":\"YAML-Syck\""
         ],
         "PackageURLs": null
+    },
+    "pkg:deb/debian/libyaml-tiny-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"YAML-Tiny\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/YAML-Tiny"
+        ]
     },
     "pkg:deb/debian/libyang": {
         "VendorProductIDs": [
@@ -18377,6 +18458,7 @@
     },
     "pkg:deb/debian/lwip": {
         "VendorProductIDs": [
+            "\"lwip project\":\"lwip\"",
             "\"lwip\":\"lwip api\"",
             "\"lwip\":\"lwip\"",
             "\"lwip\":\"tcp/ip stack mqtt\"",
@@ -18566,6 +18648,7 @@
     },
     "pkg:deb/debian/mantis": {
         "VendorProductIDs": [
+            "\"kareadita\":\"kavita\"",
             "\"mantis\":\"mantis\"",
             "\"mantisbt\":\"mantisbt\""
         ],
@@ -25694,6 +25777,7 @@
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"perl-IO-Compress\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"perl:5.32\"",
             "\"https://cpan.org/modules\":\"Archive-Tar\"",
+            "\"https://cpan.org/modules\":\"CPAN-Meta-YAML\"",
             "\"https://cpan.org/modules\":\"HTTP-Tiny\"",
             "\"https://cpan.org/modules\":\"IO-Compress\"",
             "\"https://cpan.org/modules\":\"Module-Load\"",
@@ -25705,6 +25789,7 @@
             "\"https://github.com/Perl/perl5\":\"perl\""
         ],
         "PackageURLs": [
+            "pkg:cpan/CPAN-Meta-YAML",
             "pkg:cpan/libnet",
             "pkg:cpan/perl",
             "pkg:cpan/podlators"
@@ -31000,7 +31085,9 @@
             "\"n/a\":\"rpm\"",
             "\"red hat, inc.\":\"rpm\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"rpm\"",
             "\"https://catalog.redhat.com/software/containers/\":\"rpm-main\""
@@ -34492,6 +34579,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/srt": {
+        "VendorProductIDs": [
+            "\"haivision\":\"srt\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/sshfs-fuse": {
         "VendorProductIDs": [
             "\"libfuse\":\"sshfs\""
@@ -34718,7 +34813,9 @@
             "\"https://packages.fedoraproject.org/\":\"freeipa\"",
             "\"https://packages.fedoraproject.org/\":\"sudo\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/sudo-project/sudo"
+        ]
     },
     "pkg:deb/debian/suphp": {
         "VendorProductIDs": [
@@ -35925,7 +36022,8 @@
     "pkg:deb/debian/tt-rss": {
         "VendorProductIDs": [
             "\"tiny tiny rss\":\"tiny tiny rss\"",
-            "\"tt-rss\":\"tiny tiny rss\""
+            "\"tt-rss\":\"tiny tiny rss\"",
+            "\"tt-rss\":\"tt-rss\""
         ],
         "CPEs": null,
         "PackageIDs": null,
@@ -38488,10 +38586,13 @@
     },
     "pkg:deb/debian/zip4j": {
         "VendorProductIDs": [
+            "\"srikanth-lingala\":\"zip4j\"",
             "\"zip4j\":\"zip4j\""
         ],
         "CPEs": null,
-        "PackageIDs": null,
+        "PackageIDs": [
+            "\"https://repo1.maven.org/maven2\":\"net.lingala.zip4j:zip4j\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/zlib": {
