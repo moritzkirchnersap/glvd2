@@ -1769,7 +1769,7 @@
             "pkg:deb/debian/velocity-tools": 1
         },
         "\"apache software foundation\":\"apache wss4j\"": {
-            "pkg:deb/debian/wss4j": 7
+            "pkg:deb/debian/wss4j": 8
         },
         "\"apache software foundation\":\"apache xalan-j\"": {
             "pkg:deb/debian/bcel": 1,
@@ -2187,7 +2187,7 @@
             "pkg:deb/debian/arm-trusted-firmware": 1
         },
         "\"arm\":\"c1-premium\"": {
-            "pkg:deb/debian/arm-trusted-firmware": 3,
+            "pkg:deb/debian/arm-trusted-firmware": 2,
             "pkg:deb/debian/linux": 1,
             "pkg:deb/debian/xen": 1
         },
@@ -2195,7 +2195,7 @@
             "pkg:deb/debian/arm-trusted-firmware": 1
         },
         "\"arm\":\"c1-ultra\"": {
-            "pkg:deb/debian/arm-trusted-firmware": 3,
+            "pkg:deb/debian/arm-trusted-firmware": 2,
             "pkg:deb/debian/linux": 1,
             "pkg:deb/debian/xen": 1
         },
@@ -2591,7 +2591,7 @@
             "pkg:deb/debian/binutils": 1
         },
         "\"binwiederhier\":\"ntfy\"": {
-            "pkg:deb/debian/ntfy": 1
+            "pkg:deb/debian/ntfy": 2
         },
         "\"biopython\":\"biopython\"": {
             "pkg:deb/debian/python-biopython": 1
@@ -3794,7 +3794,7 @@
             "pkg:deb/debian/python-django": 69
         },
         "\"djvu\":\"djvulibre\"": {
-            "pkg:deb/debian/djvulibre": 3
+            "pkg:deb/debian/djvulibre": 7
         },
         "\"djvunet\":\"djvulibre\"": {
             "pkg:deb/debian/djvulibre": 1
@@ -3938,7 +3938,7 @@
             "pkg:deb/debian/dolibarr": 3
         },
         "\"domoticz\":\"domoticz\"": {
-            "pkg:deb/debian/domoticz": 4
+            "pkg:deb/debian/domoticz": 5
         },
         "\"dompdf\":\"dompdf\"": {
             "pkg:deb/debian/php-dompdf": 11
@@ -3981,7 +3981,7 @@
             "pkg:deb/debian/liblist-someutils-xs-perl": 1
         },
         "\"dropbear ssh project\":\"dropbear ssh\"": {
-            "pkg:deb/debian/dropbear": 1
+            "pkg:deb/debian/dropbear": 2
         },
         "\"droundy\":\"append-only-vec\"": {
             "pkg:deb/debian/rust-append-only-vec": 1
@@ -4284,7 +4284,7 @@
             "pkg:deb/debian/erlang": 1
         },
         "\"erlang\":\"otp\"": {
-            "pkg:deb/debian/erlang": 73,
+            "pkg:deb/debian/erlang": 81,
             "pkg:deb/debian/erlang-hex": 1,
             "pkg:deb/debian/rebar3": 1
         },
@@ -4451,6 +4451,9 @@
         },
         "\"facebook\":\"zstandard\"": {
             "pkg:deb/debian/libzstd": 4
+        },
+        "\"facelessuser\":\"bracex\"": {
+            "pkg:deb/debian/python-bracex": 3
         },
         "\"facelessuser\":\"pymdown-extensions\"": {
             "pkg:deb/debian/pymdown-extensions": 5
@@ -4984,7 +4987,7 @@
         },
         "\"gimp\":\"gimp\"": {
             "pkg:deb/debian/gegl": 4,
-            "pkg:deb/debian/gimp": 38,
+            "pkg:deb/debian/gimp": 39,
             "pkg:deb/debian/gimp-dds": 1
         },
         "\"gin-contrib\":\"cors\"": {
@@ -5432,7 +5435,7 @@
             "pkg:deb/debian/libgcrypt20": 2
         },
         "\"gnu\":\"grub2\"": {
-            "pkg:deb/debian/grub2": 10
+            "pkg:deb/debian/grub2": 11
         },
         "\"gnu\":\"guix\"": {
             "pkg:deb/debian/guix": 2
@@ -5619,6 +5622,18 @@
             "pkg:deb/debian/golang-1.22": 1,
             "pkg:deb/debian/golang-1.23": 1
         },
+        "\"go standard library\":\"encoding/json\"": {
+            "pkg:deb/debian/golang-1.19": 1,
+            "pkg:deb/debian/golang-1.24": 1,
+            "pkg:deb/debian/golang-1.26": 1,
+            "pkg:deb/debian/golang-1.27": 1
+        },
+        "\"go standard library\":\"encoding/json/v2\"": {
+            "pkg:deb/debian/golang-1.19": 1,
+            "pkg:deb/debian/golang-1.24": 1,
+            "pkg:deb/debian/golang-1.26": 1,
+            "pkg:deb/debian/golang-1.27": 1
+        },
         "\"go standard library\":\"encoding/pem\"": {
             "pkg:deb/debian/golang-1.15": 1,
             "pkg:deb/debian/golang-1.19": 1,
@@ -5717,12 +5732,12 @@
         "\"go standard library\":\"mime/multipart\"": {
             "pkg:deb/debian/golang-1.11": 2,
             "pkg:deb/debian/golang-1.15": 2,
-            "pkg:deb/debian/golang-1.19": 3,
+            "pkg:deb/debian/golang-1.19": 5,
             "pkg:deb/debian/golang-1.20": 2,
-            "pkg:deb/debian/golang-1.24": 1,
+            "pkg:deb/debian/golang-1.24": 3,
             "pkg:deb/debian/golang-1.25": 1,
-            "pkg:deb/debian/golang-1.26": 1,
-            "pkg:deb/debian/golang-1.27": 1
+            "pkg:deb/debian/golang-1.26": 3,
+            "pkg:deb/debian/golang-1.27": 3
         },
         "\"go standard library\":\"net\"": {
             "pkg:deb/debian/golang-1.11": 1,
@@ -5740,17 +5755,18 @@
             "pkg:deb/debian/golang-1.15": 16,
             "pkg:deb/debian/golang-1.17": 2,
             "pkg:deb/debian/golang-1.18": 4,
-            "pkg:deb/debian/golang-1.19": 25,
+            "pkg:deb/debian/golang-1.19": 27,
             "pkg:deb/debian/golang-1.20": 3,
             "pkg:deb/debian/golang-1.21": 4,
             "pkg:deb/debian/golang-1.22": 4,
             "pkg:deb/debian/golang-1.23": 5,
-            "pkg:deb/debian/golang-1.24": 15,
+            "pkg:deb/debian/golang-1.24": 17,
             "pkg:deb/debian/golang-1.25": 11,
-            "pkg:deb/debian/golang-1.26": 10,
-            "pkg:deb/debian/golang-1.27": 10,
-            "pkg:deb/debian/golang-golang-x-net": 10,
-            "pkg:deb/debian/golang-golang-x-net-dev": 1
+            "pkg:deb/debian/golang-1.26": 12,
+            "pkg:deb/debian/golang-1.27": 12,
+            "pkg:deb/debian/golang-golang-x-net": 11,
+            "pkg:deb/debian/golang-golang-x-net-dev": 1,
+            "pkg:deb/debian/golang-golang-x-text": 1
         },
         "\"go standard library\":\"net/http/cookiejar\"": {
             "pkg:deb/debian/golang-1.11": 1,
@@ -5764,11 +5780,12 @@
             "pkg:deb/debian/golang-1.15": 2,
             "pkg:deb/debian/golang-1.17": 1,
             "pkg:deb/debian/golang-1.18": 1,
-            "pkg:deb/debian/golang-1.19": 3,
-            "pkg:deb/debian/golang-1.24": 2,
+            "pkg:deb/debian/golang-1.19": 4,
+            "pkg:deb/debian/golang-1.24": 3,
             "pkg:deb/debian/golang-1.25": 2,
-            "pkg:deb/debian/golang-1.26": 2,
-            "pkg:deb/debian/golang-1.27": 1
+            "pkg:deb/debian/golang-1.26": 3,
+            "pkg:deb/debian/golang-1.27": 2,
+            "pkg:deb/debian/golang-golang-x-net": 1
         },
         "\"go standard library\":\"net/http/internal\"": {
             "pkg:deb/debian/golang-1.11": 1,
@@ -5785,7 +5802,11 @@
             "pkg:deb/debian/golang-1.25": 5,
             "pkg:deb/debian/golang-1.26": 5,
             "pkg:deb/debian/golang-1.27": 5,
-            "pkg:deb/debian/golang-golang-x-net": 6
+            "pkg:deb/debian/golang-golang-x-net": 7,
+            "pkg:deb/debian/golang-golang-x-text": 1
+        },
+        "\"go standard library\":\"net/http/internal/httpcommon\"": {
+            "pkg:deb/debian/golang-golang-x-text": 1
         },
         "\"go standard library\":\"net/mail\"": {
             "pkg:deb/debian/golang-1.11": 1,
@@ -6103,7 +6124,7 @@
             "pkg:deb/debian/golang-1.25": 5,
             "pkg:deb/debian/golang-1.26": 5,
             "pkg:deb/debian/golang-1.27": 5,
-            "pkg:deb/debian/golang-golang-x-net": 10,
+            "pkg:deb/debian/golang-golang-x-net": 11,
             "pkg:deb/debian/golang-golang-x-net-dev": 1
         },
         "\"golang.org/x/net\":\"golang.org/x/net/http2/h2c\"": {
@@ -6117,7 +6138,8 @@
             "pkg:deb/debian/golang-golang-x-net": 1
         },
         "\"golang.org/x/net\":\"golang.org/x/net/idna\"": {
-            "pkg:deb/debian/golang-golang-x-net": 1
+            "pkg:deb/debian/golang-golang-x-net": 1,
+            "pkg:deb/debian/golang-golang-x-text": 1
         },
         "\"golang.org/x/net\":\"golang.org/x/net/proxy\"": {
             "pkg:deb/debian/golang-1.15": 1,
@@ -6288,6 +6310,9 @@
         "\"google\":\"v8\"": {
             "pkg:deb/debian/chromium": 2
         },
+        "\"google\":\"yara\"": {
+            "pkg:deb/debian/yara": 1
+        },
         "\"google.golang.org/protobuf\":\"google.golang.org/protobuf/encoding/protojson\"": {
             "pkg:deb/debian/golang-google-protobuf": 1
         },
@@ -6449,7 +6474,7 @@
             "pkg:deb/debian/grocy": 2
         },
         "\"grokability\":\"snipe-it\"": {
-            "pkg:deb/debian/snipe-it": 128
+            "pkg:deb/debian/snipe-it": 129
         },
         "\"grokability, inc.\":\"snipe-it\"": {
             "pkg:deb/debian/snipe-it": 1
@@ -6915,10 +6940,13 @@
         "\"horde\":\"groupware\"": {
             "pkg:deb/debian/php-horde-groupware": 1
         },
+        "\"horde\":\"horde_imap_client\"": {
+            "pkg:deb/debian/php-horde-imap-client": 2
+        },
         "\"horde\":\"imp\"": {
             "pkg:deb/debian/horde3": 1,
             "pkg:deb/debian/imp": 1,
-            "pkg:deb/debian/php-horde-imp": 3
+            "pkg:deb/debian/php-horde-imp": 4
         },
         "\"horde\":\"mime_viewer\"": {
             "pkg:deb/debian/php-horde-mime-viewer": 1
@@ -7092,7 +7120,10 @@
             "pkg:deb/debian/mono": 3
         },
         "\"identitypython\":\"pysaml2\"": {
-            "pkg:deb/debian/python-pysaml2": 2
+            "pkg:deb/debian/python-pysaml2": 4
+        },
+        "\"ijl\":\"orjson\"": {
+            "pkg:deb/debian/python-orjson": 3
         },
         "\"ikimedia foundation\":\"mediawiki\"": {
             "pkg:deb/debian/mediawiki": 1
@@ -8034,7 +8065,7 @@
             "pkg:deb/debian/koha": 15
         },
         "\"koha\":\"koha\"": {
-            "pkg:deb/debian/koha": 5
+            "pkg:deb/debian/koha": 6
         },
         "\"koha-community\":\"koha_library_software\"": {
             "pkg:deb/debian/koha": 2
@@ -8396,7 +8427,7 @@
         },
         "\"libsdl-org\":\"sdl_image\"": {
             "pkg:deb/debian/libsdl2-image": 2,
-            "pkg:deb/debian/libsdl3-image": 2,
+            "pkg:deb/debian/libsdl3-image": 3,
             "pkg:deb/debian/sdl-image1.2": 2
         },
         "\"libsdl-org\":\"sdl_mixer\"": {
@@ -8519,10 +8550,10 @@
             "pkg:deb/debian/limesurvey": 1
         },
         "\"limesurvey\":\"limesurvey community edition\"": {
-            "pkg:deb/debian/limesurvey": 2
+            "pkg:deb/debian/limesurvey": 9
         },
         "\"limesurvey\":\"limesurvey\"": {
-            "pkg:deb/debian/limesurvey": 29
+            "pkg:deb/debian/limesurvey": 25
         },
         "\"linaro/op-tee\":\"op-tee\"": {
             "pkg:deb/debian/optee-os": 7
@@ -8634,7 +8665,7 @@
             "pkg:deb/debian/node-traverse": 1
         },
         "\"llama.cpp\":\"llama.cpp\"": {
-            "pkg:deb/debian/llama.cpp": 8
+            "pkg:deb/debian/llama.cpp": 17
         },
         "\"lldpd\":\"lldpd\"": {
             "pkg:deb/debian/lldpd": 1
@@ -8761,7 +8792,7 @@
         },
         "\"mantisbt\":\"mantisbt\"": {
             "pkg:deb/debian/joplin": 3,
-            "pkg:deb/debian/mantis": 40
+            "pkg:deb/debian/mantis": 41
         },
         "\"manwar\":\"cgi::simple\"": {
             "pkg:deb/debian/libcgi-simple-perl": 1
@@ -9232,6 +9263,9 @@
         "\"mik\":\"cryptx\"": {
             "pkg:deb/debian/libcryptx-perl": 5
         },
+        "\"mikebrady\":\"shairport-sync\"": {
+            "pkg:deb/debian/shairport-sync": 2
+        },
         "\"mikel\":\"mail\"": {
             "pkg:deb/debian/ruby-mail": 1
         },
@@ -9285,7 +9319,7 @@
             "pkg:deb/debian/jxrlib": 6
         },
         "\"misp\":\"misp\"": {
-            "pkg:deb/debian/misp": 241
+            "pkg:deb/debian/misp": 242
         },
         "\"misp\":\"misp-stix\"": {
             "pkg:deb/debian/misp": 4
@@ -9344,7 +9378,7 @@
         },
         "\"moby\":\"buildkit\"": {
             "pkg:deb/debian/docker.io": 2,
-            "pkg:deb/debian/golang-github-moby-buildkit": 27
+            "pkg:deb/debian/golang-github-moby-buildkit": 33
         },
         "\"moby\":\"docker engine\"": {
             "pkg:deb/debian/docker.io": 1
@@ -9768,6 +9802,12 @@
         },
         "\"mysql-gui-tools\":\"mysql-gui-tools\"": {
             "pkg:deb/debian/mysql-gui-tools": 2
+        },
+        "\"mz automation\":\"lib60870\"": {
+            "pkg:deb/debian/lib60870": 2
+        },
+        "\"mz-automation\":\"lib60870\"": {
+            "pkg:deb/debian/lib60870": 1
         },
         "\"n/a\":\"2019.2 ipu – intel(r) ethernet 700 series controllers\"": {
             "pkg:deb/debian/linux": 5
@@ -12810,6 +12850,12 @@
         "\"npm\":\"node-tar\"": {
             "pkg:deb/debian/node-tar": 5
         },
+        "\"npm\":\"vega-embed\"": {
+            "pkg:deb/debian/node-vega-embed": 1
+        },
+        "\"npm\":\"vega-tooltip (\"": {
+            "pkg:deb/debian/node-vega-tooltip": 1
+        },
         "\"nrss\":\"nrss reader\"": {
             "pkg:deb/debian/nrss": 1
         },
@@ -13490,6 +13536,9 @@
         "\"oisf\":\"suricata\"": {
             "pkg:deb/debian/suricata": 86
         },
+        "\"oisf\":\"suricata-update\"": {
+            "pkg:deb/debian/suricata-update": 1
+        },
         "\"ollama ai\":\"ollama\"": {
             "pkg:deb/debian/ollama": 1
         },
@@ -13856,7 +13905,7 @@
             "pkg:deb/debian/ironic-python-agent": 2
         },
         "\"openstack\":\"ironic\"": {
-            "pkg:deb/debian/ironic": 19
+            "pkg:deb/debian/ironic": 20
         },
         "\"openstack\":\"ironic-python-agent\"": {
             "pkg:deb/debian/ironic": 1,
@@ -14221,7 +14270,7 @@
             "pkg:deb/debian/jawn": 1
         },
         "\"orjson\":\"orjson\"": {
-            "pkg:deb/debian/python-orjson": 1
+            "pkg:deb/debian/python-orjson": 2
         },
         "\"ormar-orm\":\"ormar\"": {
             "pkg:deb/debian/ormar": 1
@@ -14245,7 +14294,7 @@
             "pkg:deb/debian/geos": 1
         },
         "\"osgeo\":\"libgeotiff\"": {
-            "pkg:deb/debian/libgeotiff": 2
+            "pkg:deb/debian/libgeotiff": 4
         },
         "\"osgeo\":\"shapelib\"": {
             "pkg:deb/debian/shapelib": 1
@@ -14418,7 +14467,7 @@
             "pkg:deb/debian/ippsample": 1
         },
         "\"pdfminer\":\"pdfminer.six\"": {
-            "pkg:deb/debian/pdfminer": 1
+            "pkg:deb/debian/pdfminer": 3
         },
         "\"pdfsam\":\"enhanced\"": {
             "pkg:deb/debian/pdfsam": 5
@@ -14841,7 +14890,7 @@
             "pkg:deb/debian/postgresql-9.6": 6
         },
         "\"postgresql\":\"psqlodbc\"": {
-            "pkg:deb/debian/psqlodbc": 32
+            "pkg:deb/debian/psqlodbc": 35
         },
         "\"postorius project\":\"postorius\"": {
             "pkg:deb/debian/postorius": 1
@@ -14910,7 +14959,7 @@
             "pkg:deb/debian/ejabberd": 1
         },
         "\"proftpd project\":\"proftpd\"": {
-            "pkg:deb/debian/proftpd-dfsg": 9
+            "pkg:deb/debian/proftpd-dfsg": 10
         },
         "\"proftpd\":\"proftpd\"": {
             "pkg:deb/debian/proftpd-dfsg": 5
@@ -15172,11 +15221,11 @@
             "pkg:deb/debian/pypy3": 60,
             "pkg:deb/debian/python2.7": 47,
             "pkg:deb/debian/python3.10": 3,
-            "pkg:deb/debian/python3.11": 84,
+            "pkg:deb/debian/python3.11": 85,
             "pkg:deb/debian/python3.12": 26,
-            "pkg:deb/debian/python3.13": 79,
-            "pkg:deb/debian/python3.14": 59,
-            "pkg:deb/debian/python3.15": 19,
+            "pkg:deb/debian/python3.13": 80,
+            "pkg:deb/debian/python3.14": 60,
+            "pkg:deb/debian/python3.15": 20,
             "pkg:deb/debian/python3.7": 7,
             "pkg:deb/debian/python3.9": 70
         },
@@ -15375,12 +15424,12 @@
         "\"qt\":\"qt\"": {
             "pkg:deb/debian/qt4-x11": 1,
             "pkg:deb/debian/qt6-5compat": 9,
-            "pkg:deb/debian/qt6-base": 21,
+            "pkg:deb/debian/qt6-base": 22,
             "pkg:deb/debian/qt6-connectivity": 2,
             "pkg:deb/debian/qt6-declarative": 4,
             "pkg:deb/debian/qt6-imageformats": 1,
             "pkg:deb/debian/qt6-svg": 4,
-            "pkg:deb/debian/qtbase-opensource-src": 24,
+            "pkg:deb/debian/qtbase-opensource-src": 25,
             "pkg:deb/debian/qtbase-opensource-src-gles": 7,
             "pkg:deb/debian/qtconnectivity-opensource-src": 2,
             "pkg:deb/debian/qtdeclarative-opensource-src": 2,
@@ -15655,7 +15704,8 @@
         "\"red hat\":\"dpu kit for nvidia\"": {
             "pkg:deb/debian/golang-github-containers-buildah": 1,
             "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1,
-            "pkg:deb/debian/golang-github-containers-image": 1
+            "pkg:deb/debian/golang-github-containers-image": 1,
+            "pkg:deb/debian/sssd": 2
         },
         "\"red hat\":\"eap 7.4.10 release\"": {
             "pkg:deb/debian/undertow": 1
@@ -16071,7 +16121,7 @@
             "pkg:deb/debian/arm-trusted-firmware": 4
         },
         "\"reportlab\":\"reportlab\"": {
-            "pkg:deb/debian/python-reportlab": 1
+            "pkg:deb/debian/python-reportlab": 3
         },
         "\"request_project\":\"request\"": {
             "pkg:deb/debian/requests": 1
@@ -16456,7 +16506,7 @@
         "\"samba\":\"samba\"": {
             "pkg:deb/debian/cifs-utils": 1,
             "pkg:deb/debian/heimdal": 2,
-            "pkg:deb/debian/samba": 24
+            "pkg:deb/debian/samba": 28
         },
         "\"samboy\":\"maradns\"": {
             "pkg:deb/debian/maradns": 1
@@ -17836,7 +17886,7 @@
             "pkg:deb/debian/gitsign": 4
         },
         "\"sigstore\":\"rekor\"": {
-            "pkg:deb/debian/rekor": 5
+            "pkg:deb/debian/rekor": 6
         },
         "\"sigstore\":\"sigstore\"": {
             "pkg:deb/debian/golang-github-sigstore-sigstore": 1
@@ -18274,6 +18324,9 @@
         "\"steveklabnik\":\"request_store\"": {
             "pkg:deb/debian/ruby-request-store": 1
         },
+        "\"stevenlooman\":\"async_upnp_client\"": {
+            "pkg:deb/debian/async-upnp-client": 1
+        },
         "\"stigtsp\":\"net::cidr::lite\"": {
             "pkg:deb/debian/libnet-cidr-lite-perl": 4
         },
@@ -18593,7 +18646,7 @@
             "pkg:deb/debian/symfony": 1
         },
         "\"syncthing\":\"syncthing\"": {
-            "pkg:deb/debian/syncthing": 2
+            "pkg:deb/debian/syncthing": 3
         },
         "\"synology\":\"diskstation manager\"": {
             "pkg:deb/debian/netatalk": 1
@@ -19612,7 +19665,7 @@
             "pkg:deb/debian/uclibc": 2
         },
         "\"uclouvain\":\"openjpeg\"": {
-            "pkg:deb/debian/openjpeg2": 2
+            "pkg:deb/debian/openjpeg2": 3
         },
         "\"udisks\":\"udisks\"": {
             "pkg:deb/debian/udisks": 1
@@ -19884,7 +19937,7 @@
             "pkg:deb/debian/libdvdnav": 2
         },
         "\"videolan\":\"vlc media player\"": {
-            "pkg:deb/debian/vlc": 3
+            "pkg:deb/debian/vlc": 6
         },
         "\"videolan\":\"vlc\"": {
             "pkg:deb/debian/ffmpeg": 1,
@@ -20007,7 +20060,7 @@
             "pkg:deb/debian/wpa": 1
         },
         "\"w1.fi\":\"wpa_supplicant\"": {
-            "pkg:deb/debian/wpa": 1
+            "pkg:deb/debian/wpa": 2
         },
         "\"warmcat\":\"libwebsocket\"": {
             "pkg:deb/debian/libwebsockets": 1
@@ -20723,6 +20776,9 @@
         },
         "\"zaproxy\":\"zap-extensions\"": {
             "pkg:deb/debian/zaproxy": 1
+        },
+        "\"zarr-developers\":\"numcodecs\"": {
+            "pkg:deb/debian/numcodecs": 1
         },
         "\"zchunk\":\"zchunk\"": {
             "pkg:deb/debian/zchunk": 1
@@ -21688,7 +21744,7 @@
             "pkg:deb/debian/python-kafka": 2
         },
         "cpe:2.3:a:dropbear_ssh_project:dropbear_ssh:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/dropbear": 1
+            "pkg:deb/debian/dropbear": 2
         },
         "cpe:2.3:a:drupal:drupal:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/drupal7": 2
@@ -21755,7 +21811,7 @@
             "pkg:deb/debian/fastdds": 6
         },
         "cpe:2.3:a:erlang:erlang\\/otp:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/erlang": 68,
+            "pkg:deb/debian/erlang": 76,
             "pkg:deb/debian/erlang-hex": 1,
             "pkg:deb/debian/rebar3": 1
         },
@@ -22438,6 +22494,9 @@
         "cpe:2.3:a:highlight:highlight.js:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/highlight.js": 1
         },
+        "cpe:2.3:a:horde:horde_imap_client:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/php-horde-imap-client": 2
+        },
         "cpe:2.3:a:horde:horde_imp:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/php-horde-imp": 1
         },
@@ -22447,7 +22506,7 @@
         "cpe:2.3:a:horde:imp:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/horde3": 1,
             "pkg:deb/debian/imp": 1,
-            "pkg:deb/debian/php-horde-imp": 2
+            "pkg:deb/debian/php-horde-imp": 3
         },
         "cpe:2.3:a:hp_inc.:hp_linux_imaging_and_printing_software_hplip_:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/hplip": 17
@@ -22723,7 +22782,7 @@
             "pkg:deb/debian/koha": 2
         },
         "cpe:2.3:a:koha:koha:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/koha": 5
+            "pkg:deb/debian/koha": 6
         },
         "cpe:2.3:a:konstanty:libmodplug:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libmodplug": 1
@@ -22870,7 +22929,7 @@
         },
         "cpe:2.3:a:libsdl:sdl_image:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libsdl2-image": 1,
-            "pkg:deb/debian/libsdl3-image": 1,
+            "pkg:deb/debian/libsdl3-image": 2,
             "pkg:deb/debian/sdl-image1.2": 1
         },
         "cpe:2.3:a:libsndfile:libsndfile:*:*:*:*:*:*:*:*": {
@@ -22911,10 +22970,10 @@
             "pkg:deb/debian/lighttpd": 2
         },
         "cpe:2.3:a:limesurvey:limesurvey:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/limesurvey": 27
+            "pkg:deb/debian/limesurvey": 23
         },
         "cpe:2.3:a:limesurvey:limesurvey_community_edition:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/limesurvey": 2
+            "pkg:deb/debian/limesurvey": 9
         },
         "cpe:2.3:a:linux:kernel:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/linux": 2
@@ -23118,7 +23177,7 @@
             "pkg:deb/debian/rust-mio-0.6": 1
         },
         "cpe:2.3:a:misp:misp:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/misp": 129
+            "pkg:deb/debian/misp": 130
         },
         "cpe:2.3:a:misp:misp_\\(malware_information_sharing_platform\\):*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/misp": 1
@@ -23734,7 +23793,7 @@
             "pkg:deb/debian/horizon": 2
         },
         "cpe:2.3:a:openstack:ironic:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/ironic": 18
+            "pkg:deb/debian/ironic": 19
         },
         "cpe:2.3:a:openstack:ironic_python_agent:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ironic-python-agent": 2
@@ -24114,7 +24173,7 @@
             "pkg:deb/debian/node-prismjs": 1
         },
         "cpe:2.3:a:proftpd:proftpd:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/proftpd-dfsg": 15
+            "pkg:deb/debian/proftpd-dfsg": 16
         },
         "cpe:2.3:a:prometheus:prometheus:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-prometheus-common": 1
@@ -24253,7 +24312,7 @@
             "pkg:deb/debian/qt4-x11": 1,
             "pkg:deb/debian/qt6-3d": 1,
             "pkg:deb/debian/qt6-5compat": 9,
-            "pkg:deb/debian/qt6-base": 21,
+            "pkg:deb/debian/qt6-base": 22,
             "pkg:deb/debian/qt6-connectivity": 2,
             "pkg:deb/debian/qt6-declarative": 4,
             "pkg:deb/debian/qt6-httpserver": 1,
@@ -24261,7 +24320,7 @@
             "pkg:deb/debian/qt6-multimedia": 1,
             "pkg:deb/debian/qt6-svg": 4,
             "pkg:deb/debian/qt6-websockets": 2,
-            "pkg:deb/debian/qtbase-opensource-src": 24,
+            "pkg:deb/debian/qtbase-opensource-src": 25,
             "pkg:deb/debian/qtbase-opensource-src-gles": 7,
             "pkg:deb/debian/qtconnectivity-opensource-src": 2,
             "pkg:deb/debian/qtdeclarative-opensource-src": 2,
@@ -24279,8 +24338,8 @@
         },
         "cpe:2.3:a:qt:qtbase:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/qt6-5compat": 7,
-            "pkg:deb/debian/qt6-base": 9,
-            "pkg:deb/debian/qtbase-opensource-src": 14,
+            "pkg:deb/debian/qt6-base": 10,
+            "pkg:deb/debian/qtbase-opensource-src": 15,
             "pkg:deb/debian/qtbase-opensource-src-gles": 2
         },
         "cpe:2.3:a:qt:qtdeclarative:*:*:*:*:*:*:*:*": {
@@ -24403,7 +24462,8 @@
         "cpe:2.3:a:redhat:dpu_kit:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-containers-buildah": 1,
             "pkg:deb/debian/golang-github-containers-gvisor-tap-vsocks": 1,
-            "pkg:deb/debian/golang-github-containers-image": 1
+            "pkg:deb/debian/golang-github-containers-image": 1,
+            "pkg:deb/debian/sssd": 2
         },
         "cpe:2.3:a:redhat:helm_cli:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/helm-kubernetes": 2
@@ -24472,7 +24532,7 @@
             "pkg:deb/debian/arm-trusted-firmware": 2
         },
         "cpe:2.3:a:reportlab:reportlab:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/python-reportlab": 1
+            "pkg:deb/debian/python-reportlab": 3
         },
         "cpe:2.3:a:request_project:request:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/requests": 1
@@ -24799,6 +24859,9 @@
         "cpe:2.3:a:symphony_php_framework:symphony_process:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/symfony": 1
         },
+        "cpe:2.3:a:syncthing:syncthing:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/syncthing": 1
+        },
         "cpe:2.3:a:systeminformation:systeminformation:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/node-systeminformation": 1
         },
@@ -25090,7 +25153,7 @@
             "pkg:deb/debian/wpa": 1
         },
         "cpe:2.3:a:w1.fi:wpa_supplicant:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/wpa": 1
+            "pkg:deb/debian/wpa": 2
         },
         "cpe:2.3:a:warmcat:libwebsockets:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libwebsockets": 3
@@ -25538,7 +25601,7 @@
             "pkg:deb/debian/libcap2": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"389-ds-base\"": {
-            "pkg:deb/debian/389-ds-base": 48
+            "pkg:deb/debian/389-ds-base": 49
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"ImageMagick\"": {
             "pkg:deb/debian/imagemagick": 21
@@ -25824,7 +25887,7 @@
             "pkg:deb/debian/erlang": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"evince\"": {
-            "pkg:deb/debian/evince": 1
+            "pkg:deb/debian/evince": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"evolution\"": {
             "pkg:deb/debian/evolution": 1
@@ -26007,7 +26070,7 @@
             "pkg:deb/debian/grafana": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"grub2\"": {
-            "pkg:deb/debian/grub2": 33
+            "pkg:deb/debian/grub2": 39
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"gssproxy\"": {
             "pkg:deb/debian/gssproxy": 1
@@ -26372,16 +26435,16 @@
             "pkg:deb/debian/netty": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-classes-quic\"": {
-            "pkg:deb/debian/netty": 1
+            "pkg:deb/debian/netty": 3
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-dns\"": {
             "pkg:deb/debian/netty": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-haproxy\"": {
-            "pkg:deb/debian/netty": 4
+            "pkg:deb/debian/netty": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-http\"": {
-            "pkg:deb/debian/netty": 18
+            "pkg:deb/debian/netty": 22
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-http-4.1.100.Final.jar\"": {
             "pkg:deb/debian/netty": 1
@@ -26390,7 +26453,7 @@
             "pkg:deb/debian/netty": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-http2\"": {
-            "pkg:deb/debian/netty": 9
+            "pkg:deb/debian/netty": 12
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-http2-4.1.100.Final.jar\"": {
             "pkg:deb/debian/netty": 1
@@ -26405,7 +26468,7 @@
             "pkg:deb/debian/netty": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-mqtt\"": {
-            "pkg:deb/debian/netty": 2
+            "pkg:deb/debian/netty": 3
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-redis\"": {
             "pkg:deb/debian/netty": 5
@@ -26417,7 +26480,7 @@
             "pkg:deb/debian/netty": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-stomp\"": {
-            "pkg:deb/debian/netty": 2
+            "pkg:deb/debian/netty": 3
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-xml\"": {
             "pkg:deb/debian/netty": 1
@@ -26429,10 +26492,13 @@
             "pkg:deb/debian/netty": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-handler-ssl-ocsp\"": {
-            "pkg:deb/debian/netty": 2
+            "pkg:deb/debian/netty": 4
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-resolver-dns\"": {
-            "pkg:deb/debian/netty": 2
+            "pkg:deb/debian/netty": 3
+        },
+        "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-transport-classes-kqueue\"": {
+            "pkg:deb/debian/netty": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-transport-sctp\"": {
             "pkg:deb/debian/netty": 1
@@ -26940,13 +27006,13 @@
             "pkg:deb/debian/rust-sequoia-sq": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"samba\"": {
-            "pkg:deb/debian/samba": 35
+            "pkg:deb/debian/samba": 39
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"samba-winbind\"": {
             "pkg:deb/debian/samba": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"samba4\"": {
-            "pkg:deb/debian/samba": 33
+            "pkg:deb/debian/samba": 37
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"sbc\"": {
             "pkg:deb/debian/sbc": 1
@@ -26992,7 +27058,7 @@
             "pkg:deb/debian/squid": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"sssd\"": {
-            "pkg:deb/debian/sssd": 41
+            "pkg:deb/debian/sssd": 43
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"stunnel\"": {
             "pkg:deb/debian/stunnel": 2
@@ -27374,7 +27440,7 @@
             "pkg:deb/debian/netty": 1
         },
         "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec-http\"": {
-            "pkg:deb/debian/netty": 13
+            "pkg:deb/debian/netty": 17
         },
         "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec-http2\"": {
             "pkg:deb/debian/netty": 5
@@ -27399,6 +27465,9 @@
         },
         "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-handler\"": {
             "pkg:deb/debian/netty": 2
+        },
+        "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-resolver-dns\"": {
+            "pkg:deb/debian/netty": 1
         },
         "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"networkmanager\"": {
             "pkg:deb/debian/network-manager": 1
@@ -28465,7 +28534,7 @@
             "pkg:deb/debian/elixir-tesla": 5
         },
         "\"https://github.com\":\"erlang/otp\"": {
-            "pkg:deb/debian/erlang": 68,
+            "pkg:deb/debian/erlang": 76,
             "pkg:deb/debian/erlang-hex": 1,
             "pkg:deb/debian/rebar3": 1
         },
@@ -29012,7 +29081,7 @@
             "pkg:deb/debian/samba": 1
         },
         "\"https://gitlab.com/samba-team/samba\":\"samba\"": {
-            "pkg:deb/debian/samba": 9
+            "pkg:deb/debian/samba": 13
         },
         "\"https://gitlab.com/sstp-project/sstp-client\":\"sstp-client\"": {
             "pkg:deb/debian/sstp-client": 1
@@ -29266,7 +29335,7 @@
             "pkg:deb/debian/log4net": 1
         },
         "\"https://odbc.postgresql.org/\":\"psqlodbc\"": {
-            "pkg:deb/debian/psqlodbc": 20
+            "pkg:deb/debian/psqlodbc": 23
         },
         "\"https://packagehub.suse.com/\":\"pam\"": {
             "pkg:deb/debian/pam": 1
@@ -29644,6 +29713,18 @@
             "pkg:deb/debian/golang-1.22": 1,
             "pkg:deb/debian/golang-1.23": 1
         },
+        "\"https://pkg.go.dev\":\"encoding/json\"": {
+            "pkg:deb/debian/golang-1.19": 1,
+            "pkg:deb/debian/golang-1.24": 1,
+            "pkg:deb/debian/golang-1.26": 1,
+            "pkg:deb/debian/golang-1.27": 1
+        },
+        "\"https://pkg.go.dev\":\"encoding/json/v2\"": {
+            "pkg:deb/debian/golang-1.19": 1,
+            "pkg:deb/debian/golang-1.24": 1,
+            "pkg:deb/debian/golang-1.26": 1,
+            "pkg:deb/debian/golang-1.27": 1
+        },
         "\"https://pkg.go.dev\":\"encoding/pem\"": {
             "pkg:deb/debian/golang-1.15": 1,
             "pkg:deb/debian/golang-1.19": 1,
@@ -29812,7 +29893,7 @@
             "pkg:deb/debian/golang-1.25": 5,
             "pkg:deb/debian/golang-1.26": 5,
             "pkg:deb/debian/golang-1.27": 5,
-            "pkg:deb/debian/golang-golang-x-net": 10,
+            "pkg:deb/debian/golang-golang-x-net": 11,
             "pkg:deb/debian/golang-golang-x-net-dev": 1
         },
         "\"https://pkg.go.dev\":\"golang.org/x/net/http2/h2c\"": {
@@ -29826,7 +29907,8 @@
             "pkg:deb/debian/golang-golang-x-net": 1
         },
         "\"https://pkg.go.dev\":\"golang.org/x/net/idna\"": {
-            "pkg:deb/debian/golang-golang-x-net": 1
+            "pkg:deb/debian/golang-golang-x-net": 1,
+            "pkg:deb/debian/golang-golang-x-text": 1
         },
         "\"https://pkg.go.dev\":\"golang.org/x/net/proxy\"": {
             "pkg:deb/debian/golang-1.15": 1,
@@ -29928,12 +30010,12 @@
         "\"https://pkg.go.dev\":\"mime/multipart\"": {
             "pkg:deb/debian/golang-1.11": 2,
             "pkg:deb/debian/golang-1.15": 2,
-            "pkg:deb/debian/golang-1.19": 3,
+            "pkg:deb/debian/golang-1.19": 5,
             "pkg:deb/debian/golang-1.20": 2,
-            "pkg:deb/debian/golang-1.24": 1,
+            "pkg:deb/debian/golang-1.24": 3,
             "pkg:deb/debian/golang-1.25": 1,
-            "pkg:deb/debian/golang-1.26": 1,
-            "pkg:deb/debian/golang-1.27": 1
+            "pkg:deb/debian/golang-1.26": 3,
+            "pkg:deb/debian/golang-1.27": 3
         },
         "\"https://pkg.go.dev\":\"net\"": {
             "pkg:deb/debian/golang-1.11": 1,
@@ -29951,17 +30033,18 @@
             "pkg:deb/debian/golang-1.15": 16,
             "pkg:deb/debian/golang-1.17": 2,
             "pkg:deb/debian/golang-1.18": 4,
-            "pkg:deb/debian/golang-1.19": 25,
+            "pkg:deb/debian/golang-1.19": 27,
             "pkg:deb/debian/golang-1.20": 3,
             "pkg:deb/debian/golang-1.21": 4,
             "pkg:deb/debian/golang-1.22": 4,
             "pkg:deb/debian/golang-1.23": 5,
-            "pkg:deb/debian/golang-1.24": 15,
+            "pkg:deb/debian/golang-1.24": 17,
             "pkg:deb/debian/golang-1.25": 11,
-            "pkg:deb/debian/golang-1.26": 10,
-            "pkg:deb/debian/golang-1.27": 10,
-            "pkg:deb/debian/golang-golang-x-net": 10,
-            "pkg:deb/debian/golang-golang-x-net-dev": 1
+            "pkg:deb/debian/golang-1.26": 12,
+            "pkg:deb/debian/golang-1.27": 12,
+            "pkg:deb/debian/golang-golang-x-net": 11,
+            "pkg:deb/debian/golang-golang-x-net-dev": 1,
+            "pkg:deb/debian/golang-golang-x-text": 1
         },
         "\"https://pkg.go.dev\":\"net/http/cookiejar\"": {
             "pkg:deb/debian/golang-1.11": 1,
@@ -29975,11 +30058,12 @@
             "pkg:deb/debian/golang-1.15": 2,
             "pkg:deb/debian/golang-1.17": 1,
             "pkg:deb/debian/golang-1.18": 1,
-            "pkg:deb/debian/golang-1.19": 3,
-            "pkg:deb/debian/golang-1.24": 2,
+            "pkg:deb/debian/golang-1.19": 4,
+            "pkg:deb/debian/golang-1.24": 3,
             "pkg:deb/debian/golang-1.25": 2,
-            "pkg:deb/debian/golang-1.26": 2,
-            "pkg:deb/debian/golang-1.27": 1
+            "pkg:deb/debian/golang-1.26": 3,
+            "pkg:deb/debian/golang-1.27": 2,
+            "pkg:deb/debian/golang-golang-x-net": 1
         },
         "\"https://pkg.go.dev\":\"net/http/internal\"": {
             "pkg:deb/debian/golang-1.11": 1,
@@ -29996,7 +30080,11 @@
             "pkg:deb/debian/golang-1.25": 5,
             "pkg:deb/debian/golang-1.26": 5,
             "pkg:deb/debian/golang-1.27": 5,
-            "pkg:deb/debian/golang-golang-x-net": 6
+            "pkg:deb/debian/golang-golang-x-net": 7,
+            "pkg:deb/debian/golang-golang-x-text": 1
+        },
+        "\"https://pkg.go.dev\":\"net/http/internal/httpcommon\"": {
+            "pkg:deb/debian/golang-golang-x-text": 1
         },
         "\"https://pkg.go.dev\":\"net/mail\"": {
             "pkg:deb/debian/golang-1.11": 1,
@@ -30111,6 +30199,9 @@
         },
         "\"https://pypi.org\":\"nltk\"": {
             "pkg:deb/debian/nltk": 1
+        },
+        "\"https://pypi.org\":\"orjson\"": {
+            "pkg:deb/debian/python-orjson": 3
         },
         "\"https://pypi.org\":\"pip\"": {
             "pkg:deb/debian/python-pip": 2
@@ -30688,6 +30779,9 @@
         "\"https://repo.maven.apache.org/maven2\":\"org.postgresql:postgresql\"": {
             "pkg:deb/debian/libpgjava": 11
         },
+        "\"https://repo.maven.apache.org/maven2\":\"org/apache:wss4j:wss4j-ws-security-common\"": {
+            "pkg:deb/debian/wss4j": 1
+        },
         "\"https://repo.maven.apache.org/maven2\":\"pkg://maven/org.eclipse.jetty/jetty-http\"": {
             "pkg:deb/debian/jetty12": 1,
             "pkg:deb/debian/jetty9": 1
@@ -31071,6 +31165,9 @@
         "\"https://www.gnu.org/software/grub/\":\"grub2\"": {
             "pkg:deb/debian/grub2": 16
         },
+        "\"https://www.gnu.org/software/grub/grub.html\":\"grub2\"": {
+            "pkg:deb/debian/grub2": 1
+        },
         "\"https://www.gnu.org/software/libc/\":\"glibc\"": {
             "pkg:deb/debian/glibc": 1
         },
@@ -31359,6 +31456,12 @@
         },
         "pkg:composer/guzzlehttp/guzzle": {
             "pkg:deb/debian/guzzle": 4
+        },
+        "pkg:composer/horde/imap_client": {
+            "pkg:deb/debian/php-horde-imap-client": 2
+        },
+        "pkg:composer/horde/imp": {
+            "pkg:deb/debian/php-horde-imp": 1
         },
         "pkg:composer/horde/mime_viewer": {
             "pkg:deb/debian/php-horde-mime-viewer": 1
@@ -31744,6 +31847,9 @@
         "pkg:github/OP-TEE/optee_os": {
             "pkg:deb/debian/optee-os": 3
         },
+        "pkg:github/OSGeo/libgeotiff": {
+            "pkg:deb/debian/libgeotiff": 2
+        },
         "pkg:github/OpenKermit/ckermit": {
             "pkg:deb/debian/ckermit": 11
         },
@@ -31881,7 +31987,7 @@
             "pkg:deb/debian/mp4v2": 1
         },
         "pkg:github/erlang/otp": {
-            "pkg:deb/debian/erlang": 68,
+            "pkg:deb/debian/erlang": 76,
             "pkg:deb/debian/erlang-hex": 1,
             "pkg:deb/debian/rebar3": 1
         },
@@ -32074,6 +32180,9 @@
         "pkg:github/libressl/portable": {
             "pkg:deb/debian/libressl": 4
         },
+        "pkg:github/libsdl-org/SDL_image": {
+            "pkg:deb/debian/libsdl3-image": 1
+        },
         "pkg:github/libsdl-org/SDL_mixer": {
             "pkg:deb/debian/libsdl3-mixer": 2
         },
@@ -32134,6 +32243,9 @@
         "pkg:github/michaelrsweet/pdfio": {
             "pkg:deb/debian/ippsample": 1,
             "pkg:deb/debian/pdfio": 1
+        },
+        "pkg:github/mikebrady/shairport-sync": {
+            "pkg:deb/debian/shairport-sync": 2
         },
         "pkg:github/miniupnp/miniupnp": {
             "pkg:deb/debian/miniupnpc": 2
@@ -32253,7 +32365,7 @@
             "pkg:deb/debian/erlang-jose": 8
         },
         "pkg:github/proftpd/proftpd": {
-            "pkg:deb/debian/proftpd-dfsg": 8
+            "pkg:deb/debian/proftpd-dfsg": 9
         },
         "pkg:github/prometheus/prometheus": {
             "pkg:deb/debian/golang-github-prometheus-common": 1
@@ -32501,6 +32613,12 @@
         "pkg:golang/github.com/seaweedfs/seaweedfs": {
             "pkg:deb/debian/seaweedfs": 3
         },
+        "pkg:golang/github.com/sigstore/rekor": {
+            "pkg:deb/debian/rekor": 1
+        },
+        "pkg:golang/github.com/syncthing/syncthing": {
+            "pkg:deb/debian/syncthing": 1
+        },
         "pkg:golang/github.com/traefik/traefik": {
             "pkg:deb/debian/traefik": 1
         },
@@ -32509,6 +32627,9 @@
         },
         "pkg:golang/github.com/traefik/traefik/v3": {
             "pkg:deb/debian/traefik": 34
+        },
+        "pkg:golang/heckel.io/ntfy/v2": {
+            "pkg:deb/debian/ntfy": 1
         },
         "pkg:golang/helm.sh/helm/v4": {
             "pkg:deb/debian/helm-kubernetes": 1
@@ -32897,6 +33018,9 @@
         "pkg:maven/org.xerial.snappy/snappy-java": {
             "pkg:deb/debian/snappy-java": 2
         },
+        "pkg:maven/org/apache/wss4j:wss4j-ws-security-common": {
+            "pkg:deb/debian/wss4j": 1
+        },
         "pkg:npm/%40modelcontextprotocol/inspector": {
             "pkg:deb/debian/node-open": 1
         },
@@ -33084,6 +33208,9 @@
         "pkg:otp/asn1?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git": {
             "pkg:deb/debian/erlang": 1
         },
+        "pkg:otp/compiler?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git": {
+            "pkg:deb/debian/erlang": 1
+        },
         "pkg:otp/eldap?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git": {
             "pkg:deb/debian/erlang": 1
         },
@@ -33094,7 +33221,7 @@
             "pkg:deb/debian/erlang": 1
         },
         "pkg:otp/erts?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git": {
-            "pkg:deb/debian/erlang": 10
+            "pkg:deb/debian/erlang": 13
         },
         "pkg:otp/ftp?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git": {
             "pkg:deb/debian/erlang": 1
@@ -33117,7 +33244,7 @@
             "pkg:deb/debian/elixir-lang": 1
         },
         "pkg:otp/public_key?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git": {
-            "pkg:deb/debian/erlang": 5
+            "pkg:deb/debian/erlang": 7
         },
         "pkg:otp/rebar3?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Frebar3\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Frebar3.git": {
             "pkg:deb/debian/erlang": 1,
@@ -33128,10 +33255,10 @@
             "pkg:deb/debian/erlang": 2
         },
         "pkg:otp/ssh?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git": {
-            "pkg:deb/debian/erlang": 12
+            "pkg:deb/debian/erlang": 13
         },
         "pkg:otp/ssl?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git": {
-            "pkg:deb/debian/erlang": 12
+            "pkg:deb/debian/erlang": 13
         },
         "pkg:otp/stdlib?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git": {
             "pkg:deb/debian/erlang": 4,
@@ -33243,6 +33370,9 @@
         "pkg:pypi/nltk": {
             "pkg:deb/debian/nltk": 40
         },
+        "pkg:pypi/numcodecs": {
+            "pkg:deb/debian/numcodecs": 1
+        },
         "pkg:pypi/octoprint": {
             "pkg:deb/debian/octoprint": 1
         },
@@ -33257,6 +33387,9 @@
         },
         "pkg:pypi/paramiko": {
             "pkg:deb/debian/paramiko": 1
+        },
+        "pkg:pypi/pdfminer.six": {
+            "pkg:deb/debian/pdfminer": 2
         },
         "pkg:pypi/pocketsphinx": {
             "pkg:deb/debian/pocketsphinx": 1
@@ -33277,11 +33410,17 @@
             "pkg:deb/debian/pypdf": 9,
             "pkg:deb/debian/pypdf2": 9
         },
+        "pkg:pypi/pysaml2": {
+            "pkg:deb/debian/python-pysaml2": 2
+        },
         "pkg:pypi/pytest": {
             "pkg:deb/debian/pytest": 1
         },
         "pkg:pypi/python-jose": {
             "pkg:deb/debian/python-jose": 2
+        },
+        "pkg:pypi/reportlab": {
+            "pkg:deb/debian/python-reportlab": 2
         },
         "pkg:pypi/scapy": {
             "pkg:deb/debian/scapy": 2
@@ -33341,7 +33480,7 @@
             "pkg:deb/debian/qpid-proton": 4
         },
         "pkg:software-id/erlang.org/otp": {
-            "pkg:deb/debian/erlang": 68,
+            "pkg:deb/debian/erlang": 76,
             "pkg:deb/debian/erlang-hex": 1,
             "pkg:deb/debian/rebar3": 1
         },

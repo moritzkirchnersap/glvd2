@@ -1341,6 +1341,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/async-upnp-client": {
+        "VendorProductIDs": [
+            "\"stevenlooman\":\"async_upnp_client\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/atftp": {
         "VendorProductIDs": [
             "\"n/a\":\"atftpd\""
@@ -5307,6 +5315,7 @@
             "pkg:github/hexpm/hex_core",
             "pkg:hex/hex_core",
             "pkg:otp/asn1?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git",
+            "pkg:otp/compiler?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git",
             "pkg:otp/eldap?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git",
             "pkg:otp/erl_interface?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git",
             "pkg:otp/erts?repository_url=https:%2F%2Fgithub.com%2Ferlang%2Fotp\u0026vcs_url=git%2Bhttps:%2F%2Fgithub.com%2Ferlang%2Fotp.git",
@@ -8159,6 +8168,8 @@
             "\"go standard library\":\"database/sql\"",
             "\"go standard library\":\"encoding/asn1\"",
             "\"go standard library\":\"encoding/gob\"",
+            "\"go standard library\":\"encoding/json\"",
+            "\"go standard library\":\"encoding/json/v2\"",
             "\"go standard library\":\"encoding/pem\"",
             "\"go standard library\":\"encoding/xml\"",
             "\"go standard library\":\"go/build/constraint\"",
@@ -8229,6 +8240,8 @@
             "\"https://pkg.go.dev\":\"database/sql\"",
             "\"https://pkg.go.dev\":\"encoding/asn1\"",
             "\"https://pkg.go.dev\":\"encoding/gob\"",
+            "\"https://pkg.go.dev\":\"encoding/json\"",
+            "\"https://pkg.go.dev\":\"encoding/json/v2\"",
             "\"https://pkg.go.dev\":\"encoding/pem\"",
             "\"https://pkg.go.dev\":\"encoding/xml\"",
             "\"https://pkg.go.dev\":\"go/build/constraint\"",
@@ -8486,6 +8499,8 @@
             "\"go standard library\":\"crypto/x509\"",
             "\"go standard library\":\"database/sql\"",
             "\"go standard library\":\"encoding/asn1\"",
+            "\"go standard library\":\"encoding/json\"",
+            "\"go standard library\":\"encoding/json/v2\"",
             "\"go standard library\":\"encoding/pem\"",
             "\"go standard library\":\"encoding/xml\"",
             "\"go standard library\":\"html/template\"",
@@ -8528,6 +8543,8 @@
             "\"https://pkg.go.dev\":\"crypto/x509\"",
             "\"https://pkg.go.dev\":\"database/sql\"",
             "\"https://pkg.go.dev\":\"encoding/asn1\"",
+            "\"https://pkg.go.dev\":\"encoding/json\"",
+            "\"https://pkg.go.dev\":\"encoding/json/v2\"",
             "\"https://pkg.go.dev\":\"encoding/pem\"",
             "\"https://pkg.go.dev\":\"encoding/xml\"",
             "\"https://pkg.go.dev\":\"golang.org/x/mod/sumdb\"",
@@ -8621,6 +8638,8 @@
             "\"go standard library\":\"crypto/tls\"",
             "\"go standard library\":\"crypto/x509\"",
             "\"go standard library\":\"encoding/asn1\"",
+            "\"go standard library\":\"encoding/json\"",
+            "\"go standard library\":\"encoding/json/v2\"",
             "\"go standard library\":\"encoding/xml\"",
             "\"go standard library\":\"html/template\"",
             "\"go standard library\":\"internal/syscall/unix\"",
@@ -8653,6 +8672,8 @@
             "\"https://pkg.go.dev\":\"crypto/tls\"",
             "\"https://pkg.go.dev\":\"crypto/x509\"",
             "\"https://pkg.go.dev\":\"encoding/asn1\"",
+            "\"https://pkg.go.dev\":\"encoding/json\"",
+            "\"https://pkg.go.dev\":\"encoding/json/v2\"",
             "\"https://pkg.go.dev\":\"encoding/xml\"",
             "\"https://pkg.go.dev\":\"golang.org/x/mod/sumdb\"",
             "\"https://pkg.go.dev\":\"golang.org/x/mod/sumdb/tlog\"",
@@ -8678,6 +8699,8 @@
             "\"go standard library\":\"crypto/tls\"",
             "\"go standard library\":\"crypto/x509\"",
             "\"go standard library\":\"encoding/asn1\"",
+            "\"go standard library\":\"encoding/json\"",
+            "\"go standard library\":\"encoding/json/v2\"",
             "\"go standard library\":\"encoding/xml\"",
             "\"go standard library\":\"html/template\"",
             "\"go standard library\":\"internal/syscall/windows\"",
@@ -8705,6 +8728,8 @@
             "\"https://pkg.go.dev\":\"crypto/tls\"",
             "\"https://pkg.go.dev\":\"crypto/x509\"",
             "\"https://pkg.go.dev\":\"encoding/asn1\"",
+            "\"https://pkg.go.dev\":\"encoding/json\"",
+            "\"https://pkg.go.dev\":\"encoding/json/v2\"",
             "\"https://pkg.go.dev\":\"encoding/xml\"",
             "\"https://pkg.go.dev\":\"golang.org/x/mod/sumdb\"",
             "\"https://pkg.go.dev\":\"golang.org/x/mod/sumdb/tlog\"",
@@ -9854,6 +9879,7 @@
         "VendorProductIDs": [
             "\"go standard library\":\"net\"",
             "\"go standard library\":\"net/http\"",
+            "\"go standard library\":\"net/http/httputil\"",
             "\"go standard library\":\"net/http/internal/http2\"",
             "\"go_standard_library\":\"net\\\\/http\"",
             "\"golang\":\"http2\"",
@@ -9878,6 +9904,7 @@
             "\"https://pkg.go.dev\":\"golang.org/x/net/idna\"",
             "\"https://pkg.go.dev\":\"net\"",
             "\"https://pkg.go.dev\":\"net/http\"",
+            "\"https://pkg.go.dev\":\"net/http/httputil\"",
             "\"https://pkg.go.dev\":\"net/http/internal/http2\""
         ],
         "PackageURLs": null
@@ -9918,15 +9945,23 @@
     },
     "pkg:deb/debian/golang-golang-x-text": {
         "VendorProductIDs": [
+            "\"go standard library\":\"net/http\"",
+            "\"go standard library\":\"net/http/internal/http2\"",
+            "\"go standard library\":\"net/http/internal/httpcommon\"",
+            "\"golang.org/x/net\":\"golang.org/x/net/idna\"",
             "\"golang.org/x/text\":\"golang.org/x/text/language\"",
             "\"golang.org/x/text\":\"golang.org/x/text/secure/precis\"",
             "\"golang.org/x/text\":\"golang.org/x/text/unicode/norm\""
         ],
         "CPEs": null,
         "PackageIDs": [
+            "\"https://pkg.go.dev\":\"golang.org/x/net/idna\"",
             "\"https://pkg.go.dev\":\"golang.org/x/text/language\"",
             "\"https://pkg.go.dev\":\"golang.org/x/text/secure/precis\"",
-            "\"https://pkg.go.dev\":\"golang.org/x/text/unicode/norm\""
+            "\"https://pkg.go.dev\":\"golang.org/x/text/unicode/norm\"",
+            "\"https://pkg.go.dev\":\"net/http\"",
+            "\"https://pkg.go.dev\":\"net/http/internal/http2\"",
+            "\"https://pkg.go.dev\":\"net/http/internal/httpcommon\""
         ],
         "PackageURLs": null
     },
@@ -10326,7 +10361,8 @@
             "\"https://git.savannah.gnu.org/git/grub.git\":\"grub2\"",
             "\"https://git.savannah.gnu.org/git/grub.git/\":\"grub\"",
             "\"https://github.com/rhboot/grub2/\":\"grub2\"",
-            "\"https://www.gnu.org/software/grub/\":\"grub2\""
+            "\"https://www.gnu.org/software/grub/\":\"grub2\"",
+            "\"https://www.gnu.org/software/grub/grub.html\":\"grub2\""
         ],
         "PackageURLs": null
     },
@@ -13621,6 +13657,15 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/lib60870": {
+        "VendorProductIDs": [
+            "\"mz automation\":\"lib60870\"",
+            "\"mz-automation\":\"lib60870\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/libaacs": {
         "VendorProductIDs": [
             "\"videolan\":\"libaacs\""
@@ -14872,7 +14917,9 @@
             "cpe:2.3:a:osgeo:libgeotiff:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/OSGeo/libgeotiff"
+        ]
     },
     "pkg:deb/debian/libgepub": {
         "VendorProductIDs": null,
@@ -16530,7 +16577,9 @@
             "cpe:2.3:a:libsdl:sdl_image:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/libsdl-org/SDL_image"
+        ]
     },
     "pkg:deb/debian/libsdl3-mixer": {
         "VendorProductIDs": [
@@ -20624,6 +20673,7 @@
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-handler-proxy\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-handler-ssl-ocsp\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-resolver-dns\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-transport-classes-kqueue\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-transport-sctp\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jboss-eap-7/eap74-els-openjdk11-openshift-rhel8\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jboss-eap-7/eap74-els-openjdk17-openshift-rhel8\"",
@@ -20639,7 +20689,8 @@
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec-smtp\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec-socks\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec-stomp\"",
-            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-handler\""
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-handler\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-resolver-dns\""
         ],
         "PackageURLs": [
             "pkg:maven/io.netty/netty-codec-classes-quic",
@@ -22609,6 +22660,22 @@
             "pkg:npm/uuid"
         ]
     },
+    "pkg:deb/debian/node-vega-embed": {
+        "VendorProductIDs": [
+            "\"npm\":\"vega-embed\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/node-vega-tooltip": {
+        "VendorProductIDs": [
+            "\"npm\":\"vega-tooltip (\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/node-vite": {
         "VendorProductIDs": [
             "\"vitejs\":\"vite\"",
@@ -22996,7 +23063,8 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": [
-            "pkg:github/binwiederhier/ntfy"
+            "pkg:github/binwiederhier/ntfy",
+            "pkg:golang/heckel.io/ntfy/v2"
         ]
     },
     "pkg:deb/debian/ntopng": {
@@ -23069,6 +23137,16 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/numcodecs": {
+        "VendorProductIDs": [
+            "\"zarr-developers\":\"numcodecs\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/numcodecs"
+        ]
     },
     "pkg:deb/debian/nusoap": {
         "VendorProductIDs": [
@@ -25625,7 +25703,9 @@
         ],
         "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/pdfminer.six"
+        ]
     },
     "pkg:deb/debian/pdfresurrect": {
         "VendorProductIDs": [
@@ -26014,6 +26094,18 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/php-horde-imap-client": {
+        "VendorProductIDs": [
+            "\"horde\":\"horde_imap_client\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:horde:horde_imap_client:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:composer/horde/imap_client"
+        ]
+    },
     "pkg:deb/debian/php-horde-imp": {
         "VendorProductIDs": [
             "\"horde\":\"imp\""
@@ -26024,6 +26116,7 @@
         ],
         "PackageIDs": null,
         "PackageURLs": [
+            "pkg:composer/horde/imp",
             "pkg:github/horde/imp"
         ]
     },
@@ -28407,6 +28500,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/python-bracex": {
+        "VendorProductIDs": [
+            "\"facelessuser\":\"bracex\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/python-brotlicffi": {
         "VendorProductIDs": [
             "\"google\":\"brotli\"",
@@ -29078,12 +29179,15 @@
     },
     "pkg:deb/debian/python-orjson": {
         "VendorProductIDs": [
+            "\"ijl\":\"orjson\"",
             "\"orjson\":\"orjson\""
         ],
         "CPEs": [
             "cpe:2.3:a:orjson:orjson:*:*:*:*:*:*:*:*"
         ],
-        "PackageIDs": null,
+        "PackageIDs": [
+            "\"https://pypi.org\":\"orjson\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/python-os-brick": {
@@ -29194,7 +29298,9 @@
         ],
         "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/pysaml2"
+        ]
     },
     "pkg:deb/debian/python-pythonjsonlogger": {
         "VendorProductIDs": [
@@ -29229,7 +29335,9 @@
             "cpe:2.3:a:reportlab:reportlab:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/reportlab"
+        ]
     },
     "pkg:deb/debian/python-rfc3161-client": {
         "VendorProductIDs": [
@@ -30691,7 +30799,9 @@
         ],
         "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:golang/github.com/sigstore/rekor"
+        ]
     },
     "pkg:deb/debian/rembg": {
         "VendorProductIDs": [
@@ -33739,11 +33849,14 @@
     },
     "pkg:deb/debian/shairport-sync": {
         "VendorProductIDs": [
-            "\"geekman\":\"tinysvcmdns\""
+            "\"geekman\":\"tinysvcmdns\"",
+            "\"mikebrady\":\"shairport-sync\""
         ],
         "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/mikebrady/shairport-sync"
+        ]
     },
     "pkg:deb/debian/shapelib": {
         "VendorProductIDs": [
@@ -34619,10 +34732,13 @@
         "VendorProductIDs": [
             "\"[unknown]\":\"sssd\"",
             "\"n/a\":\"sssd\"",
+            "\"red hat\":\"dpu kit for nvidia\"",
             "\"sssd\":\"sssd\"",
             "\"the sssd project\":\"sssd\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:dpu_kit:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"sssd\"",
             "\"https://sssd.io/\":\"sssd\""
@@ -34844,6 +34960,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/suricata-update": {
+        "VendorProductIDs": [
+            "\"oisf\":\"suricata-update\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/swagger-codegen": {
         "VendorProductIDs": [
             "\"swagger-api\":\"swagger-codegen\""
@@ -35004,9 +35128,13 @@
         "VendorProductIDs": [
             "\"syncthing\":\"syncthing\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:syncthing:syncthing:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:golang/github.com/syncthing/syncthing"
+        ]
     },
     "pkg:deb/debian/synergy": {
         "VendorProductIDs": [
@@ -37694,13 +37822,15 @@
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.wss4j:wss4j-ws-security-common\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.wss4j:wss4j-ws-security-dom\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.wss4j:wss4j-ws-security-policy-stax\"",
-            "\"https://repo.maven.apache.org/maven2\":\"org.apache.wss4j:wss4j-ws-security-stax\""
+            "\"https://repo.maven.apache.org/maven2\":\"org.apache.wss4j:wss4j-ws-security-stax\"",
+            "\"https://repo.maven.apache.org/maven2\":\"org/apache:wss4j:wss4j-ws-security-common\""
         ],
         "PackageURLs": [
             "pkg:maven/org.apache.wss4j/wss4j-ws-security-common",
             "pkg:maven/org.apache.wss4j/wss4j-ws-security-dom",
             "pkg:maven/org.apache.wss4j/wss4j-ws-security-policy-stax",
-            "pkg:maven/org.apache.wss4j/wss4j-ws-security-stax"
+            "pkg:maven/org.apache.wss4j/wss4j-ws-security-stax",
+            "pkg:maven/org/apache/wss4j:wss4j-ws-security-common"
         ]
     },
     "pkg:deb/debian/wv": {
@@ -38262,6 +38392,7 @@
     },
     "pkg:deb/debian/yara": {
         "VendorProductIDs": [
+            "\"google\":\"yara\"",
             "\"n/a\":\"libyara\"",
             "\"n/a\":\"yara object\""
         ],
