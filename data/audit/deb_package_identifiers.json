@@ -69,6 +69,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/a2ps": {
+        "VendorProductIDs": [
+            "\"gnu\":\"a2ps\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:gnu:a2ps:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/aardvark-dns": {
         "VendorProductIDs": [
             "\"containers\":\"aardvark-dns\""
@@ -6133,6 +6143,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/flawfinder": {
+        "VendorProductIDs": [
+            "\"david-a-wheeler\":\"flawfinder\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/flexget": {
         "VendorProductIDs": [
             "\"flexget\":\"flexget\""
@@ -9091,14 +9109,19 @@
     },
     "pkg:deb/debian/golang-github-gin-gonic-gin": {
         "VendorProductIDs": [
+            "\"gin-gonic\":\"gin\"",
             "\"github.com/gin-gonic/gin\":\"github.com/gin-gonic/gin\"",
             "\"n/a\":\"github.com/gin-gonic/gin\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:gin-gonic:gin:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://pkg.go.dev\":\"github.com/gin-gonic/gin\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:golang/github.com/gin-gonic/gin"
+        ]
     },
     "pkg:deb/debian/golang-github-go-chi-chi": {
         "VendorProductIDs": [
@@ -11474,6 +11497,7 @@
             "\"https://github.com/canonical/lxd\":\"lxd\""
         ],
         "PackageURLs": [
+            "pkg:golang/github.com/lxc/incus/v6/cmd/incusd",
             "pkg:golang/github.com/lxc/incus/v7/cmd/incus",
             "pkg:golang/github.com/lxc/incus/v7/cmd/incusd"
         ]
@@ -16526,6 +16550,14 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/libscp": {
+        "VendorProductIDs": [
+            "\"libcsp\":\"libcsp\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/libscram-java": {
         "VendorProductIDs": [
             "\"ongres\":\"scram\""
@@ -17454,7 +17486,9 @@
         "PackageIDs": [
             "\"https://cpan.org/modules\":\"XML-LibXML\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:cpan/XML-LibXML"
+        ]
     },
     "pkg:deb/debian/libxml-parser-perl": {
         "VendorProductIDs": [
@@ -17464,7 +17498,9 @@
         "PackageIDs": [
             "\"https://cpan.org/modules\":\"XML-Parser\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:cpan/XML-Parser"
+        ]
     },
     "pkg:deb/debian/libxml-security-java": {
         "VendorProductIDs": [
@@ -19069,6 +19105,16 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/mediastreamer2": {
+        "VendorProductIDs": [
+            "\"belledonnecommunications\":\"linphone-sdk\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/BelledonneCommunications/linphone-sdk"
+        ]
     },
     "pkg:deb/debian/mediawiki": {
         "VendorProductIDs": [
@@ -21329,9 +21375,13 @@
         "VendorProductIDs": [
             "\"kpdecker\":\"jsdiff\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:kpdecker:jsdiff:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:npm/diff"
+        ]
     },
     "pkg:deb/debian/node-dompurify": {
         "VendorProductIDs": [
@@ -22234,11 +22284,16 @@
         "VendorProductIDs": [
             "\"hackerone\":\"protobufjs node module\"",
             "\"n/a\":\"protobufjs\"",
-            "\"protobufjs\":\"protobuf.js\""
+            "\"protobufjs\":\"protobuf.js\"",
+            "\"protobufjs\":\"protobufjs\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:protobufjs_project:protobufjs:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:npm/protobufjs"
+        ]
     },
     "pkg:deb/debian/node-proxy-addr": {
         "VendorProductIDs": [
@@ -25597,7 +25652,8 @@
         ],
         "CPEs": null,
         "PackageIDs": [
-            "\"https://access.redhat.com/downloads/content/package-browser/\":\"patch\""
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"patch\"",
+            "\"https://catalog.redhat.com/software/containers/\":\"patch-main\""
         ],
         "PackageURLs": null
     },
@@ -27229,6 +27285,14 @@
         "CPEs": [
             "cpe:2.3:a:kde:plasma-workspace:*:*:*:*:*:*:*:*"
         ],
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/pldebugger": {
+        "VendorProductIDs": [
+            "\"enterprisedb\":\"pldebugger\""
+        ],
+        "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -29614,11 +29678,16 @@
     },
     "pkg:deb/debian/python-zeep": {
         "VendorProductIDs": [
-            "\"mvantellingen\":\"python-zeep\""
+            "\"mvantellingen\":\"python-zeep\"",
+            "\"mvantellingen\":\"zeep\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:python-zeep:zeep:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/zeep"
+        ]
     },
     "pkg:deb/debian/python-zeroconf": {
         "VendorProductIDs": [
@@ -29946,13 +30015,16 @@
     },
     "pkg:deb/debian/qpdf": {
         "VendorProductIDs": [
+            "\"qpdf\":\"qpdf\"",
             "\"qpdf_project\":\"qpdf\""
         ],
         "CPEs": [
             "cpe:2.3:a:qpdf_project:qpdf:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/qpdf/qpdf"
+        ]
     },
     "pkg:deb/debian/qpid-cpp": {
         "VendorProductIDs": [
@@ -30065,10 +30137,12 @@
     },
     "pkg:deb/debian/qt6-connectivity": {
         "VendorProductIDs": [
+            "\"qt\":\"qt framework\"",
             "\"qt\":\"qt\""
         ],
         "CPEs": [
-            "cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:qt:qtconnectivity:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": null
@@ -30182,10 +30256,12 @@
     },
     "pkg:deb/debian/qtconnectivity-opensource-src": {
         "VendorProductIDs": [
+            "\"qt\":\"qt framework\"",
             "\"qt\":\"qt\""
         ],
         "CPEs": [
-            "cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:qt:qt:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:qt:qtconnectivity:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": null
@@ -32552,8 +32628,6 @@
         "PackageURLs": [
             "pkg:cargo/gitoxide",
             "pkg:cargo/gix",
-            "pkg:cargo/gix-config",
-            "pkg:cargo/gix-submodule",
             "pkg:cargo/gix-validate"
         ]
     },
@@ -32574,15 +32648,10 @@
         "VendorProductIDs": [
             "\"gitoxidelabs\":\"gitoxide\""
         ],
-        "CPEs": [
-            "cpe:2.3:a:gitoxidelabs:gitoxide:*:*:*:*:*:*:*:*"
-        ],
+        "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": [
-            "pkg:cargo/gix",
-            "pkg:cargo/gix-config",
-            "pkg:cargo/gix-submodule",
-            "pkg:cargo/gix-validate"
+            "pkg:cargo/gix"
         ]
     },
     "pkg:deb/debian/rust-gix-credentials": {
@@ -32715,10 +32784,7 @@
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:cargo/gitoxide",
-            "pkg:cargo/gix",
-            "pkg:cargo/gix-config",
-            "pkg:cargo/gix-submodule",
-            "pkg:cargo/gix-validate"
+            "pkg:cargo/gix"
         ]
     },
     "pkg:deb/debian/rust-gix-transport": {
@@ -32759,8 +32825,6 @@
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:cargo/gix",
-            "pkg:cargo/gix-config",
-            "pkg:cargo/gix-submodule",
             "pkg:cargo/gix-validate"
         ]
     },
@@ -33497,6 +33561,16 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/sane-airscan": {
+        "VendorProductIDs": [
+            "\"alexpevzner\":\"sane-airscan\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/alexpevzner/sane-airscan"
+        ]
     },
     "pkg:deb/debian/sane-backends": {
         "VendorProductIDs": [
@@ -34841,6 +34915,18 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/strawberry-graphql": {
+        "VendorProductIDs": [
+            "\"strawberry-graphql\":\"strawberry\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:strawberry:strawberry_graphql:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/strawberry-graphql"
+        ]
+    },
     "pkg:deb/debian/streamlink": {
         "VendorProductIDs": [
             "\"streamlink\":\"streamlink\""
@@ -36178,6 +36264,16 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/turbogears2": {
+        "VendorProductIDs": [
+            "\"turbogears\":\"tg2\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/turbogears2"
+        ]
+    },
     "pkg:deb/debian/tuxguitar": {
         "VendorProductIDs": [
             "\"helge17\":\"tuxguitar\""
@@ -36669,11 +36765,14 @@
     },
     "pkg:deb/debian/validator.js": {
         "VendorProductIDs": [
+            "\"validatorjs\":\"validator.js\"",
             "\"validatorjs\":\"validatorjs/validator.js\""
         ],
         "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:npm/validator"
+        ]
     },
     "pkg:deb/debian/valkey": {
         "VendorProductIDs": [
