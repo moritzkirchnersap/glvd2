@@ -2354,6 +2354,9 @@
         "\"artifex\":\"ghostxps\"": {
             "pkg:deb/debian/ghostscript": 1
         },
+        "\"artifex\":\"mujs\"": {
+            "pkg:deb/debian/mujs": 1
+        },
         "\"artifex\":\"mupdf\"": {
             "pkg:deb/debian/mupdf": 5
         },
@@ -2385,7 +2388,7 @@
             "pkg:deb/debian/rust-astral-tokio-tar": 3
         },
         "\"astral-sh\":\"uv\"": {
-            "pkg:deb/debian/uv": 7
+            "pkg:deb/debian/uv": 8
         },
         "\"astropy\":\"astropy\"": {
             "pkg:deb/debian/astropy": 1
@@ -2597,7 +2600,7 @@
             "pkg:deb/debian/binutils": 1
         },
         "\"binwiederhier\":\"ntfy\"": {
-            "pkg:deb/debian/ntfy": 2
+            "pkg:deb/debian/ntfy": 4
         },
         "\"biopython\":\"biopython\"": {
             "pkg:deb/debian/python-biopython": 1
@@ -2639,7 +2642,7 @@
             "pkg:deb/debian/golang-github-blevesearch-bleve": 1
         },
         "\"bloomberg\":\"memray\"": {
-            "pkg:deb/debian/python-memray": 1
+            "pkg:deb/debian/python-memray": 2
         },
         "\"blosc\":\"c-blosc2\"": {
             "pkg:deb/debian/c-blosc2": 2
@@ -2817,7 +2820,7 @@
             "pkg:deb/debian/c-icap": 1
         },
         "\"cacalabs\":\"libcaca\"": {
-            "pkg:deb/debian/libcaca": 1
+            "pkg:deb/debian/libcaca": 4
         },
         "\"cache\":\"symfony\"": {
             "pkg:deb/debian/symfony": 1
@@ -3008,6 +3011,9 @@
         "\"cbeust\":\"testng\"": {
             "pkg:deb/debian/testng": 1
         },
+        "\"celery\":\"celery\"": {
+            "pkg:deb/debian/celery": 1
+        },
         "\"centos\":\"centos\"": {
             "pkg:deb/debian/linux": 1
         },
@@ -3028,9 +3034,12 @@
         "\"cesnet\":\"ipfixcol2\"": {
             "pkg:deb/debian/ipfixcol2": 3
         },
+        "\"cesnet\":\"libnetconf2\"": {
+            "pkg:deb/debian/libnetconf2": 2
+        },
         "\"cesnet\":\"libyang\"": {
-            "pkg:deb/debian/libyang": 2,
-            "pkg:deb/debian/libyang2": 2
+            "pkg:deb/debian/libyang": 3,
+            "pkg:deb/debian/libyang2": 3
         },
         "\"cgal project\":\"libcgal\"": {
             "pkg:deb/debian/cgal": 38
@@ -3786,6 +3795,9 @@
         "\"distrobox\":\"distrobox\"": {
             "pkg:deb/debian/distrobox": 1
         },
+        "\"django-import-export\":\"django-import-export\"": {
+            "pkg:deb/debian/python-django-import-export": 1
+        },
         "\"django-rest-framework\":\"django_rest_framework\"": {
             "pkg:deb/debian/djangorestframework": 1,
             "pkg:deb/debian/python-django": 1
@@ -3830,7 +3842,7 @@
             "pkg:deb/debian/dnsjava": 1
         },
         "\"dnsmasq\":\"dnsmasq\"": {
-            "pkg:deb/debian/dnsmasq": 6
+            "pkg:deb/debian/dnsmasq": 7
         },
         "\"dnsmasq\":\"dnsmasq-utils\"": {
             "pkg:deb/debian/dnsmasq": 1
@@ -3910,7 +3922,7 @@
             "pkg:deb/debian/dojo": 1
         },
         "\"dokuwiki\":\"dokuwiki\"": {
-            "pkg:deb/debian/dokuwiki": 3
+            "pkg:deb/debian/dokuwiki": 4
         },
         "\"dolibarr erp \u0026 crm\":\"dolibarr\"": {
             "pkg:deb/debian/dolibarr": 2
@@ -3990,7 +4002,8 @@
             "pkg:deb/debian/liblist-someutils-xs-perl": 1
         },
         "\"dropbear ssh project\":\"dropbear ssh\"": {
-            "pkg:deb/debian/dropbear": 2
+            "pkg:deb/debian/dropbear": 2,
+            "pkg:deb/debian/libtomcrypt": 1
         },
         "\"droundy\":\"append-only-vec\"": {
             "pkg:deb/debian/rust-append-only-vec": 1
@@ -4284,7 +4297,7 @@
             "pkg:deb/debian/fastdds": 1
         },
         "\"eprosima\":\"fast-dds\"": {
-            "pkg:deb/debian/fastdds": 37
+            "pkg:deb/debian/fastdds": 38
         },
         "\"eprosima\":\"fast_dds\"": {
             "pkg:deb/debian/fastdds": 6
@@ -4600,7 +4613,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "\"ffmpeg\":\"ffmpeg\"": {
-            "pkg:deb/debian/ffmpeg": 262
+            "pkg:deb/debian/ffmpeg": 291
         },
         "\"ffuf\":\"ffuf\"": {
             "pkg:deb/debian/ffuf": 1
@@ -4749,6 +4762,9 @@
         },
         "\"fractal\":\"string::compare::constanttime\"": {
             "pkg:deb/debian/libstring-compare-constanttime-perl": 1
+        },
+        "\"fragglet\":\"lhasa\"": {
+            "pkg:deb/debian/lhasa": 1
         },
         "\"free software foundation\":\"grub-legacy\"": {
             "pkg:deb/debian/grub": 1
@@ -5160,7 +5176,7 @@
             "pkg:deb/debian/rust-gix-submodule": 1
         },
         "\"gitoxidelabs\":\"gitoxide\"": {
-            "pkg:deb/debian/rust-gix": 5,
+            "pkg:deb/debian/rust-gix": 6,
             "pkg:deb/debian/rust-gix-commitgraph": 1,
             "pkg:deb/debian/rust-gix-config": 1,
             "pkg:deb/debian/rust-gix-credentials": 1,
@@ -8272,7 +8288,7 @@
             "pkg:deb/debian/python-authlib": 1
         },
         "\"lepture\":\"mistune\"": {
-            "pkg:deb/debian/mistune": 30
+            "pkg:deb/debian/mistune": 31
         },
         "\"letodms\":\"letodms\"": {
             "pkg:deb/debian/letodms": 2
@@ -9605,7 +9621,7 @@
             "pkg:deb/debian/php-mongodb": 6
         },
         "\"mongodb\":\"python driver\"": {
-            "pkg:deb/debian/pymongo": 9
+            "pkg:deb/debian/pymongo": 10
         },
         "\"mongodb\":\"ruby driver\"": {
             "pkg:deb/debian/ruby-mongo": 1
@@ -11118,7 +11134,7 @@
             "pkg:deb/debian/libpng1.6": 1
         },
         "\"n/a\":\"libraw\"": {
-            "pkg:deb/debian/libraw": 26
+            "pkg:deb/debian/libraw": 27
         },
         "\"n/a\":\"librecad\"": {
             "pkg:deb/debian/librecad": 3
@@ -11355,7 +11371,7 @@
             "pkg:deb/debian/node-minimist": 1
         },
         "\"n/a\":\"minio\"": {
-            "pkg:deb/debian/minio": 1
+            "pkg:deb/debian/minio": 2
         },
         "\"n/a\":\"mixin-deep\"": {
             "pkg:deb/debian/node-mixin-deep": 1
@@ -14149,6 +14165,7 @@
             "pkg:deb/debian/openjdk-25": 75,
             "pkg:deb/debian/openjdk-26": 10,
             "pkg:deb/debian/openjdk-27": 51,
+            "pkg:deb/debian/openjdk-7": 1,
             "pkg:deb/debian/openjdk-8": 86,
             "pkg:deb/debian/openjfx": 3
         },
@@ -15201,6 +15218,9 @@
         "\"pymatgen\":\"pymatgen\"": {
             "pkg:deb/debian/pymatgen": 2
         },
+        "\"pymeasure\":\"pymeasure\"": {
+            "pkg:deb/debian/python-pymeasure": 1
+        },
         "\"pymumu\":\"smartdns\"": {
             "pkg:deb/debian/smartdns": 1
         },
@@ -15585,7 +15605,7 @@
             "pkg:deb/debian/radare2": 4
         },
         "\"radareorg\":\"radare2\"": {
-            "pkg:deb/debian/radare2": 29
+            "pkg:deb/debian/radare2": 30
         },
         "\"radareorg\":\"radareorg/radare2\"": {
             "pkg:deb/debian/radare2": 42
@@ -18402,7 +18422,7 @@
             "pkg:deb/debian/sublime-text": 1
         },
         "\"sudo project\":\"sudo\"": {
-            "pkg:deb/debian/sudo": 4
+            "pkg:deb/debian/sudo": 5
         },
         "\"sudo-project\":\"sudo\"": {
             "pkg:deb/debian/sudo": 1
@@ -19196,7 +19216,7 @@
             "pkg:deb/debian/nodejs": 1
         },
         "\"thephpleague\":\"commonmark\"": {
-            "pkg:deb/debian/php-league-commonmark": 20
+            "pkg:deb/debian/php-league-commonmark": 21
         },
         "\"thephpleague\":\"flysystem\"": {
             "pkg:deb/debian/php-league-flysystem": 2
@@ -19486,7 +19506,7 @@
             "pkg:deb/debian/python-rfc3161-client": 1
         },
         "\"transmission\":\"transmission\"": {
-            "pkg:deb/debian/transmission": 3
+            "pkg:deb/debian/transmission": 4
         },
         "\"trentm\":\"python-markdown2\"": {
             "pkg:deb/debian/python-markdown2": 1
@@ -19563,8 +19583,11 @@
         "\"tuned\":\"tuned\"": {
             "pkg:deb/debian/tuned": 2
         },
+        "\"turbogears\":\"crank\"": {
+            "pkg:deb/debian/turbogears2": 1
+        },
         "\"turbogears\":\"tg2\"": {
-            "pkg:deb/debian/turbogears2": 2
+            "pkg:deb/debian/turbogears2": 3
         },
         "\"tuxera\":\"ntfs-3g\"": {
             "pkg:deb/debian/ntfs-3g": 2
@@ -20378,7 +20401,7 @@
             "pkg:deb/debian/wireshark": 2
         },
         "\"wireshark foundation\":\"wireshark\"": {
-            "pkg:deb/debian/wireshark": 222
+            "pkg:deb/debian/wireshark": 223
         },
         "\"wireshark\":\"wireshark\"": {
             "pkg:deb/debian/wireshark": 11
@@ -21313,7 +21336,7 @@
             "pkg:deb/debian/ghostscript": 16
         },
         "cpe:2.3:a:artifex:mujs:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/mujs": 1
+            "pkg:deb/debian/mujs": 2
         },
         "cpe:2.3:a:artifex:mupdf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/mupdf": 8
@@ -21435,6 +21458,9 @@
         "cpe:2.3:a:blender:blender:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/blender": 6
         },
+        "cpe:2.3:a:bloomberg:memray:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/python-memray": 1
+        },
         "cpe:2.3:a:blosc:c-blosc2:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/c-blosc2": 2
         },
@@ -21532,13 +21558,16 @@
         "cpe:2.3:a:ccextractor:ccextractor:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ccextractor": 2
         },
+        "cpe:2.3:a:celeryproject:celery:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/celery": 1
+        },
         "cpe:2.3:a:cesanta:mongoose:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/mongoose": 12,
             "pkg:deb/debian/swupdate": 8
         },
         "cpe:2.3:a:cesnet:libyang:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libyang": 2,
-            "pkg:deb/debian/libyang2": 2
+            "pkg:deb/debian/libyang": 3,
+            "pkg:deb/debian/libyang2": 3
         },
         "cpe:2.3:a:checkmk:checkmk:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/check-mk": 44,
@@ -21755,7 +21784,7 @@
             "pkg:deb/debian/docker.io": 1
         },
         "cpe:2.3:a:dokuwiki:dokuwiki:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/dokuwiki": 3
+            "pkg:deb/debian/dokuwiki": 4
         },
         "cpe:2.3:a:dolibarr:dolibarr:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/dolibarr": 6
@@ -21785,7 +21814,8 @@
             "pkg:deb/debian/python-kafka": 2
         },
         "cpe:2.3:a:dropbear_ssh_project:dropbear_ssh:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/dropbear": 2
+            "pkg:deb/debian/dropbear": 2,
+            "pkg:deb/debian/libtomcrypt": 1
         },
         "cpe:2.3:a:drupal:drupal:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/drupal7": 2
@@ -21955,7 +21985,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "cpe:2.3:a:ffmpeg:ffmpeg:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/ffmpeg": 244
+            "pkg:deb/debian/ffmpeg": 245
         },
         "cpe:2.3:a:filezilla-project:filezilla_client:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/filezilla": 1
@@ -22150,7 +22180,7 @@
             "pkg:deb/debian/ruby3.3": 4
         },
         "cpe:2.3:a:gitoxidelabs:gitoxide:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/rust-gix": 4,
+            "pkg:deb/debian/rust-gix": 5,
             "pkg:deb/debian/rust-gix-commitgraph": 1,
             "pkg:deb/debian/rust-gix-credentials": 1,
             "pkg:deb/debian/rust-gix-fs": 2,
@@ -22887,11 +22917,17 @@
         "cpe:2.3:a:lepture:authlib:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/python-authlib": 1
         },
+        "cpe:2.3:a:lhasa_project:lhasa:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/lhasa": 1
+        },
         "cpe:2.3:a:libaom:libaom:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/aom": 1
         },
         "cpe:2.3:a:libarchive:libarchive:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libarchive": 6
+        },
+        "cpe:2.3:a:libcaca_project:libcaca:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/libcaca": 3
         },
         "cpe:2.3:a:libcoap:libcoap:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libcoap": 3,
@@ -22962,7 +22998,7 @@
             "pkg:deb/debian/libpng1.6": 1
         },
         "cpe:2.3:a:libraw:libraw:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libraw": 8
+            "pkg:deb/debian/libraw": 9
         },
         "cpe:2.3:a:librdf:raptor_rdf_syntax_library:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/raptor2": 3
@@ -23213,7 +23249,7 @@
             "pkg:deb/debian/miniflux": 3
         },
         "cpe:2.3:a:minio:minio:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/minio": 4
+            "pkg:deb/debian/minio": 5
         },
         "cpe:2.3:a:miniupnp_project:miniupnpc:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/miniupnpc": 2
@@ -23238,7 +23274,7 @@
             "pkg:deb/debian/misp": 2
         },
         "cpe:2.3:a:mistune_project:mistune:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/mistune": 11
+            "pkg:deb/debian/mistune": 12
         },
         "cpe:2.3:a:mit:kerberos_5:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/krb5": 6
@@ -24450,7 +24486,7 @@
             "pkg:deb/debian/racktables": 2
         },
         "cpe:2.3:a:radare:radare2:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/radare2": 11
+            "pkg:deb/debian/radare2": 12
         },
         "cpe:2.3:a:radareorg:radare2:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/radare2": 10
@@ -24894,7 +24930,7 @@
             "pkg:deb/debian/sublime-text": 1
         },
         "cpe:2.3:a:sudo_project:sudo:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/sudo": 4
+            "pkg:deb/debian/sudo": 5
         },
         "cpe:2.3:a:svaarala:duktape:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/duktape": 1
@@ -24993,6 +25029,9 @@
         "cpe:2.3:a:thedocumentfoundation:libreoffice:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libreoffice": 1
         },
+        "cpe:2.3:a:thekelleys:dnsmasq:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/dnsmasq": 1
+        },
         "cpe:2.3:a:theologeek:manuskript:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/manuskript": 1
         },
@@ -25000,7 +25039,7 @@
             "pkg:deb/debian/nodejs": 1
         },
         "cpe:2.3:a:thephpleague:commonmark:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/php-league-commonmark": 15
+            "pkg:deb/debian/php-league-commonmark": 16
         },
         "cpe:2.3:a:theupdateframework:go-tuf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-endophage-gotuf": 1,
@@ -25074,7 +25113,7 @@
             "pkg:deb/debian/traefik": 1
         },
         "cpe:2.3:a:transmissionbt:transmission:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/transmission": 1
+            "pkg:deb/debian/transmission": 2
         },
         "cpe:2.3:a:tribe29:checkmk:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/check-mk": 1
@@ -25101,6 +25140,9 @@
         },
         "cpe:2.3:a:tukaani:xz:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/xz-utils": 1
+        },
+        "cpe:2.3:a:turbogears_project:turbogears:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/turbogears2": 1
         },
         "cpe:2.3:a:tuxera:ntfs-3g:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ntfs-3g": 2
@@ -31369,7 +31411,7 @@
             "pkg:deb/debian/rust-gix-submodule": 1
         },
         "pkg:cargo/gix": {
-            "pkg:deb/debian/rust-gix": 5,
+            "pkg:deb/debian/rust-gix": 6,
             "pkg:deb/debian/rust-gix-config": 1,
             "pkg:deb/debian/rust-gix-submodule": 2,
             "pkg:deb/debian/rust-gix-validate": 2,
@@ -31833,6 +31875,13 @@
         "pkg:github/Blosc/c-blosc2": {
             "pkg:deb/debian/c-blosc2": 1
         },
+        "pkg:github/CESNET/libnetconf2": {
+            "pkg:deb/debian/libnetconf2": 2
+        },
+        "pkg:github/CESNET/libyang": {
+            "pkg:deb/debian/libyang": 1,
+            "pkg:deb/debian/libyang2": 1
+        },
         "pkg:github/DentonW/DevIL": {
             "pkg:deb/debian/devil": 1
         },
@@ -31969,7 +32018,7 @@
             "pkg:deb/debian/erlang-idna": 1
         },
         "pkg:github/binwiederhier/ntfy": {
-            "pkg:deb/debian/ntfy": 1
+            "pkg:deb/debian/ntfy": 3
         },
         "pkg:github/bitwarden/server": {
             "pkg:deb/debian/bitwarden": 7
@@ -31979,6 +32028,9 @@
         },
         "pkg:github/c-icap/c-icap-server": {
             "pkg:deb/debian/c-icap": 1
+        },
+        "pkg:github/cacalabs/libcaca": {
+            "pkg:deb/debian/libcaca": 3
         },
         "pkg:github/canboat/canboat": {
             "pkg:deb/debian/canboat": 1
@@ -32029,7 +32081,7 @@
             "pkg:deb/debian/sniproxy": 1
         },
         "pkg:github/dokuwiki/dokuwiki": {
-            "pkg:deb/debian/dokuwiki": 1
+            "pkg:deb/debian/dokuwiki": 2
         },
         "pkg:github/domoticz/domoticz": {
             "pkg:deb/debian/domoticz": 1
@@ -32084,7 +32136,7 @@
             "pkg:deb/debian/elixir-ex-aws": 1
         },
         "pkg:github/ffmpeg/ffmpeg": {
-            "pkg:deb/debian/ffmpeg": 184
+            "pkg:deb/debian/ffmpeg": 185
         },
         "pkg:github/fltk/fltk": {
             "pkg:deb/debian/fltk1.1": 3,
@@ -32096,6 +32148,9 @@
         },
         "pkg:github/fontforge/fontforge": {
             "pkg:deb/debian/fontforge": 2
+        },
+        "pkg:github/fragglet/lhasa": {
+            "pkg:deb/debian/lhasa": 1
         },
         "pkg:github/freeDiameter/freeDiameter": {
             "pkg:deb/debian/freediameter": 2
@@ -32446,7 +32501,7 @@
             "pkg:deb/debian/quickjs-ng": 3
         },
         "pkg:github/radareorg/radare2": {
-            "pkg:deb/debian/radare2": 2
+            "pkg:deb/debian/radare2": 3
         },
         "pkg:github/rdesktop/rdesktop": {
             "pkg:deb/debian/rdesktop": 3
@@ -32503,7 +32558,7 @@
             "pkg:deb/debian/libheif": 12
         },
         "pkg:github/sudo-project/sudo": {
-            "pkg:deb/debian/sudo": 1
+            "pkg:deb/debian/sudo": 2
         },
         "pkg:github/svarshavchik/courier": {
             "pkg:deb/debian/courier": 1
@@ -32536,7 +32591,7 @@
             "pkg:deb/debian/rtklib": 4
         },
         "pkg:github/transmission/transmission": {
-            "pkg:deb/debian/transmission": 1
+            "pkg:deb/debian/transmission": 2
         },
         "pkg:github/tt-rss/tt-rss": {
             "pkg:deb/debian/tt-rss": 2
@@ -33385,8 +33440,17 @@
         "pkg:pypi/bleach": {
             "pkg:deb/debian/python-bleach": 2
         },
+        "pkg:pypi/celery": {
+            "pkg:deb/debian/celery": 1
+        },
+        "pkg:pypi/crank": {
+            "pkg:deb/debian/turbogears2": 1
+        },
         "pkg:pypi/django-allauth": {
             "pkg:deb/debian/django-allauth": 2
+        },
+        "pkg:pypi/django-import-export": {
+            "pkg:deb/debian/python-django-import-export": 1
         },
         "pkg:pypi/docutils": {
             "pkg:deb/debian/python-docutils": 3
@@ -33439,8 +33503,11 @@
         "pkg:pypi/matrix-synapse": {
             "pkg:deb/debian/matrix-synapse": 1
         },
+        "pkg:pypi/memray": {
+            "pkg:deb/debian/python-memray": 1
+        },
         "pkg:pypi/mistune": {
-            "pkg:deb/debian/mistune": 11
+            "pkg:deb/debian/mistune": 12
         },
         "pkg:pypi/mopidy": {
             "pkg:deb/debian/mopidy": 1
@@ -33483,6 +33550,9 @@
         },
         "pkg:pypi/pyload-ng": {
             "pkg:deb/debian/pyload": 7
+        },
+        "pkg:pypi/pymeasure": {
+            "pkg:deb/debian/python-pymeasure": 1
         },
         "pkg:pypi/pymupdf": {
             "pkg:deb/debian/pymupdf": 1
@@ -33537,13 +33607,13 @@
             "pkg:deb/debian/tryton-server": 3
         },
         "pkg:pypi/turbogears2": {
-            "pkg:deb/debian/turbogears2": 2
+            "pkg:deb/debian/turbogears2": 3
         },
         "pkg:pypi/ujson": {
             "pkg:deb/debian/ujson": 1
         },
         "pkg:pypi/uv": {
-            "pkg:deb/debian/uv": 3
+            "pkg:deb/debian/uv": 4
         },
         "pkg:pypi/vllm": {
             "pkg:deb/debian/vllm": 57

@@ -2681,11 +2681,16 @@
     },
     "pkg:deb/debian/celery": {
         "VendorProductIDs": [
+            "\"celery\":\"celery\"",
             "\"n/a\":\"celery\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:celeryproject:celery:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/celery"
+        ]
     },
     "pkg:deb/debian/ceph": {
         "VendorProductIDs": [
@@ -4362,7 +4367,9 @@
             "\"simon kelley\":\"dnsmasq\"",
             "\"the dnsmasq project\":\"dnsmasq\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:thekelleys:dnsmasq:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"dnsmasq\"",
             "\"https://thekelleys.org.uk/git/dnsmasq.git\":\"dnsmasq\""
@@ -13673,6 +13680,18 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/lhasa": {
+        "VendorProductIDs": [
+            "\"fragglet\":\"lhasa\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:lhasa_project:lhasa:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/fragglet/lhasa"
+        ]
+    },
     "pkg:deb/debian/lib3mf": {
         "VendorProductIDs": [
             "\"n/a\":\"3mf\""
@@ -13973,9 +13992,13 @@
             "\"cacalabs\":\"libcaca\"",
             "\"n/a\":\"libcaca\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:libcaca_project:libcaca:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/cacalabs/libcaca"
+        ]
     },
     "pkg:deb/debian/libcap2": {
         "VendorProductIDs": [
@@ -15972,6 +15995,16 @@
             "pkg:cpan/Net-Whois-Raw"
         ]
     },
+    "pkg:deb/debian/libnetconf2": {
+        "VendorProductIDs": [
+            "\"cesnet\":\"libnetconf2\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/CESNET/libnetconf2"
+        ]
+    },
     "pkg:deb/debian/libnetwork-ipv4addr-perl": {
         "VendorProductIDs": [
             "\"perl\":\"perl\""
@@ -17133,9 +17166,12 @@
     },
     "pkg:deb/debian/libtomcrypt": {
         "VendorProductIDs": [
+            "\"dropbear ssh project\":\"dropbear ssh\"",
             "\"openssl\":\"openssl\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:dropbear_ssh_project:dropbear_ssh:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -17701,7 +17737,9 @@
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"libyang\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/CESNET/libyang"
+        ]
     },
     "pkg:deb/debian/libyang2": {
         "VendorProductIDs": [
@@ -17712,7 +17750,9 @@
             "cpe:2.3:a:cesnet:libyang:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/CESNET/libyang"
+        ]
     },
     "pkg:deb/debian/libytnef": {
         "VendorProductIDs": [
@@ -19993,6 +20033,7 @@
     "pkg:deb/debian/mujs": {
         "VendorProductIDs": [
             "\"artifex software\":\"mujs\"",
+            "\"artifex\":\"mujs\"",
             "\"mujs\":\"mujs\"",
             "\"n/a\":\"mujs\""
         ],
@@ -24687,6 +24728,7 @@
             "\"n/a\":\"java javase:6u131;7u121;8u112;javaseembedded:8u111\"",
             "\"n/a\":\"java javase:6u131;7u121;8u112;javaseembedded:8u111;jrockit:r28.3.12\"",
             "\"oracle corporation\":\"java\"",
+            "\"oracle corporation\":\"oracle java se\"",
             "\"oracle\":\"java se embedded\"",
             "\"oracle\":\"java se\"",
             "\"oracle\":\"jrockit\""
@@ -28742,6 +28784,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/python-django-import-export": {
+        "VendorProductIDs": [
+            "\"django-import-export\":\"django-import-export\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/django-import-export"
+        ]
+    },
     "pkg:deb/debian/python-django-registration": {
         "VendorProductIDs": [
             "\"ubernostrum\":\"django-registration\""
@@ -29151,9 +29203,13 @@
         "VendorProductIDs": [
             "\"bloomberg\":\"memray\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:bloomberg:memray:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/memray"
+        ]
     },
     "pkg:deb/debian/python-mistral-lib": {
         "VendorProductIDs": [
@@ -29339,6 +29395,16 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/python-pymeasure": {
+        "VendorProductIDs": [
+            "\"pymeasure\":\"pymeasure\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/pymeasure"
+        ]
     },
     "pkg:deb/debian/python-pyramid": {
         "VendorProductIDs": [
@@ -36266,11 +36332,15 @@
     },
     "pkg:deb/debian/turbogears2": {
         "VendorProductIDs": [
+            "\"turbogears\":\"crank\"",
             "\"turbogears\":\"tg2\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:turbogears_project:turbogears:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": [
+            "pkg:pypi/crank",
             "pkg:pypi/turbogears2"
         ]
     },
