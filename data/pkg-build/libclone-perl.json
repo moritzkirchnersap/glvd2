@@ -1,0 +1,32 @@
+{
+  "versions": {
+    "0.47-1": {
+      "pkg_name": "libclone-perl",
+      "version": "0.47-1",
+      "purl": "pkg:deb/gardenlinux/libclone-perl",
+      "provenance": "taken-from-testing",
+      "signals": {
+        "built_by_gl": false,
+        "apt_src": false,
+        "salsa_src": false,
+        "upstream_src": false,
+        "has_patches": false
+      }
+    },
+    "0.47-1gl0~bp1877": {
+      "pkg_name": "libclone-perl",
+      "version": "0.47-1gl0~bp1877",
+      "purl": "pkg:deb/gardenlinux/libclone-perl",
+      "repo": "package-libclone-perl",
+      "commit": "0bed5c378fbcb2ca77e11ca56b2f14f1d2ee8ef1",
+      "provenance": "taken-from-testing",
+      "signals": {
+        "built_by_gl": true,
+        "apt_src": true,
+        "salsa_src": false,
+        "upstream_src": false,
+        "has_patches": false
+      }
+    }
+  }
+}
