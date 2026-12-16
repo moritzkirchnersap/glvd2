@@ -6561,9 +6561,13 @@
         "VendorProductIDs": [
             "\"signalwire\":\"freeswitch\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:freeswitch:freeswitch:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/signalwire/freeswitch"
+        ]
     },
     "pkg:deb/debian/freetype": {
         "VendorProductIDs": [
@@ -14767,11 +14771,16 @@
     },
     "pkg:deb/debian/libetpan": {
         "VendorProductIDs": [
+            "\"dinhvh\":\"libetpan\"",
             "\"n/a\":\"libetpan\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:libetpan_project:libetpan:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/dinhvh/libetpan"
+        ]
     },
     "pkg:deb/debian/libevent": {
         "VendorProductIDs": [
@@ -15478,6 +15487,17 @@
         "CPEs": null,
         "PackageIDs": [
             "\"https://mvnrepository.com\":\"org.codehaus.jettison:jettison\""
+        ],
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/libjgroups-java": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jboss-eap-7/eap74-els-openjdk11-openshift-rhel8\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jboss-eap-7/eap74-els-openjdk17-openshift-rhel8\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jboss-eap-7/eap74-els-openjdk8-openshift-rhel8\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jgroups\""
         ],
         "PackageURLs": null
     },
@@ -18815,7 +18835,6 @@
     },
     "pkg:deb/debian/mantis": {
         "VendorProductIDs": [
-            "\"kareadita\":\"kavita\"",
             "\"mantis\":\"mantis\"",
             "\"mantisbt\":\"mantisbt\""
         ],
@@ -19471,6 +19490,14 @@
         "CPEs": [
             "cpe:2.3:a:zlib:zlib:*:*:*:*:*:*:*:*"
         ],
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/minizip-ng": {
+        "VendorProductIDs": [
+            "\"zlib-ng\":\"minizip-ng\""
+        ],
+        "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -20784,6 +20811,7 @@
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"eap8-netty\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"eap8-netty-transport-native-epoll\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-buffer\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-base\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"netty-codec-classes-quic\"",
@@ -20812,6 +20840,7 @@
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jboss-eap-7/eap74-els-openjdk11-openshift-rhel8\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jboss-eap-7/eap74-els-openjdk17-openshift-rhel8\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jboss-eap-7/eap74-els-openjdk8-openshift-rhel8\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-buffer\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec-dns\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec-haproxy\"",
@@ -20824,7 +20853,8 @@
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec-socks\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-codec-stomp\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-handler\"",
-            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-resolver-dns\""
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-resolver-dns\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"netty-transport-classes-kqueue\""
         ],
         "PackageURLs": [
             "pkg:maven/io.netty/netty-codec-classes-quic",
@@ -23819,6 +23849,8 @@
             "\"nvidia\":\"gpu, vgpu, and cloud gaming\"",
             "\"nvidia\":\"gpu_display_driver\"",
             "\"nvidia\":\"guest driver\"",
+            "\"nvidia\":\"igx thor\"",
+            "\"nvidia\":\"jetson thor series\"",
             "\"nvidia\":\"nvidia gpu display driver for linux\"",
             "\"nvidia\":\"nvidia gpu display driver\"",
             "\"nvidia\":\"nvidia gpu display driver, vgpu driver, and cloud gaming driver\"",
@@ -23880,7 +23912,8 @@
     },
     "pkg:deb/debian/oath-toolkit": {
         "VendorProductIDs": [
-            "\"nongnu\":\"oath_toolkit\""
+            "\"nongnu\":\"oath_toolkit\"",
+            "\"oath toolkit\":\"oath toolkit\""
         ],
         "CPEs": [
             "cpe:2.3:a:nongnu:oath_toolkit:*:*:*:*:*:*:*:*"
@@ -30932,6 +30965,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/realmd": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"realmd\""
+        ],
+        "PackageURLs": null
+    },
     "pkg:deb/debian/rebar3": {
         "VendorProductIDs": [
             "\"deadtrickster\":\"ssl_verify_fun\"",
@@ -31651,9 +31692,13 @@
         "VendorProductIDs": [
             "\"premailer\":\"css_parser\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:premailer:css_parser:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:gem/css_parser"
+        ]
     },
     "pkg:deb/debian/ruby-dalli": {
         "VendorProductIDs": [
@@ -36144,22 +36189,6 @@
         "PackageIDs": [
             "\"https://github.com/verdammelt/tnef\":\"tnef\""
         ],
-        "PackageURLs": null
-    },
-    "pkg:deb/debian/tocmat10": {
-        "VendorProductIDs": [
-            "\"apache software foundation\":\"apache tomcat\""
-        ],
-        "CPEs": null,
-        "PackageIDs": null,
-        "PackageURLs": null
-    },
-    "pkg:deb/debian/tocmat11": {
-        "VendorProductIDs": [
-            "\"apache software foundation\":\"apache tomcat\""
-        ],
-        "CPEs": null,
-        "PackageIDs": null,
         "PackageURLs": null
     },
     "pkg:deb/debian/tomcat-native": {
