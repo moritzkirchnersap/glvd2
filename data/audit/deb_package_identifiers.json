@@ -3702,7 +3702,9 @@
             "\"n/a\":\"cryptsetup\""
         ],
         "CPEs": null,
-        "PackageIDs": null,
+        "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"cryptsetup\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/cups": {
@@ -3979,7 +3981,9 @@
             "cpe:2.3:a:offis:dcmtk:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/dcmtk/dcmtk"
+        ]
     },
     "pkg:deb/debian/dcraw": {
         "VendorProductIDs": [
@@ -7074,6 +7078,16 @@
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:golang/github.com/dundee/gdu/v5"
+        ]
+    },
+    "pkg:deb/debian/geany": {
+        "VendorProductIDs": [
+            "\"geany\":\"geany\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/geany/geany"
         ]
     },
     "pkg:deb/debian/geckodriver": {
@@ -14081,6 +14095,14 @@
             "pkg:cpan/Catalyst-Plugin-Static-Simple"
         ]
     },
+    "pkg:deb/debian/libcddb": {
+        "VendorProductIDs": [
+            "\"libcddb\":\"libcddb\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/libcdio": {
         "VendorProductIDs": [
             "\"gnu\":\"libcdio\""
@@ -15089,11 +15111,14 @@
     },
     "pkg:deb/debian/libgwenhywfar": {
         "VendorProductIDs": [
-            "\"libgwenhywfar\":\"libgwenhywfar\""
+            "\"libgwenhywfar\":\"libgwenhywfar\"",
+            "\"martin preuss\":\"gwenhywfar\""
         ],
         "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/aqbanking/gwenhywfar"
+        ]
     },
     "pkg:deb/debian/libgxps": {
         "VendorProductIDs": [
@@ -15880,6 +15905,16 @@
         ],
         "PackageURLs": [
             "pkg:cpan/Mozilla-CA"
+        ]
+    },
+    "pkg:deb/debian/libmpeg3": {
+        "VendorProductIDs": [
+            "\"heroine virtual\":\"libmpeg3\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:deb/debian/libmpeg3"
         ]
     },
     "pkg:deb/debian/libmseed": {
@@ -30750,6 +30785,18 @@
             "pkg:github/radareorg/radare2"
         ]
     },
+    "pkg:deb/debian/radicale": {
+        "VendorProductIDs": [
+            "\"kozea\":\"radicale\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:radicale:radicale:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/radicale"
+        ]
+    },
     "pkg:deb/debian/radsecproxy": {
         "VendorProductIDs": [
             "\"radsecproxy\":\"radsecproxy\""
@@ -30811,6 +30858,14 @@
         "CPEs": [
             "cpe:2.3:a:tencent:rapidjson:*:*:*:*:*:*:*:*"
         ],
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/rapidyaml": {
+        "VendorProductIDs": [
+            "\"biojppm\":\"rapidyaml\""
+        ],
+        "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -30960,6 +31015,14 @@
     "pkg:deb/debian/readest": {
         "VendorProductIDs": [
             "\"readest\":\"readest\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/readsb": {
+        "VendorProductIDs": [
+            "\"wiedehopf\":\"readsb\""
         ],
         "CPEs": null,
         "PackageIDs": null,
@@ -35065,7 +35128,8 @@
     },
     "pkg:deb/debian/sstp-client": {
         "VendorProductIDs": [
-            "\"sstp project\":\"sstp-client\""
+            "\"sstp project\":\"sstp-client\"",
+            "\"sstp-project\":\"sstp-client\""
         ],
         "CPEs": null,
         "PackageIDs": [
@@ -37778,6 +37842,16 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/wide-dhcpv6": {
+        "VendorProductIDs": [
+            "\"wide project\":\"wide-dhcpv6\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:deb/debian/wide-dhcpv6"
+        ]
     },
     "pkg:deb/debian/wildfly": {
         "VendorProductIDs": [
