@@ -3468,7 +3468,9 @@
             "\"moby\":\"moby\""
         ],
         "CPEs": null,
-        "PackageIDs": null,
+        "PackageIDs": [
+            "\"https://pkg.go.dev\":\"github.com/containerd/containerd/v2\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/cookiecutter": {
@@ -3703,7 +3705,8 @@
         ],
         "CPEs": null,
         "PackageIDs": [
-            "\"https://access.redhat.com/downloads/content/package-browser/\":\"cryptsetup\""
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"cryptsetup\"",
+            "\"https://catalog.redhat.com/software/containers/\":\"cryptsetup-main\""
         ],
         "PackageURLs": null
     },
@@ -3942,7 +3945,9 @@
             "\"n/a\":\"dbus-1.10.x and older branches (eol)\"",
             "\"n/a\":\"dbus-1.12.x stable branch\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"dbus\"",
             "\"https://catalog.redhat.com/software/containers/\":\"dbus-main\""
@@ -10857,7 +10862,11 @@
             "\"haproxy technologies\":\"haproxy kubernetes ingress controller\"",
             "\"haproxy technologies\":\"haproxy\"",
             "\"haproxy technologies\":\"kubernetes ingress controller enterprise\"",
+            "\"haproxy\":\"haproxy aloha\"",
             "\"haproxy\":\"haproxy enterprise edition\"",
+            "\"haproxy\":\"haproxy enterprise\"",
+            "\"haproxy\":\"haproxy kubernetes ingress controller\"",
+            "\"haproxy\":\"haproxy unified gateway for kubernetes\"",
             "\"haproxy\":\"haproxy\"",
             "\"haproxy\":\"kubernetes ingress controller enterprise\"",
             "\"haproxy\":\"kubernetes ingress controller\"",
@@ -19273,13 +19282,21 @@
             "\"wikimedia foundation\":\"echo\"",
             "\"wikimedia foundation\":\"luasandbox\"",
             "\"wikimedia foundation\":\"mediawiki - abusefilter extension\"",
+            "\"wikimedia foundation\":\"mediawiki - campaignevents extension\"",
             "\"wikimedia foundation\":\"mediawiki - centralauth extension\"",
             "\"wikimedia foundation\":\"mediawiki - checkuser extension\"",
             "\"wikimedia foundation\":\"mediawiki - echo extension\"",
+            "\"wikimedia foundation\":\"mediawiki - eventbus extension\"",
+            "\"wikimedia foundation\":\"mediawiki - globaluserpage extension\"",
             "\"wikimedia foundation\":\"mediawiki - math extension\"",
             "\"wikimedia foundation\":\"mediawiki - minervaneue skin\"",
             "\"wikimedia foundation\":\"mediawiki - mobilefrontend extension\"",
+            "\"wikimedia foundation\":\"mediawiki - nuke extension\"",
             "\"wikimedia foundation\":\"mediawiki - oathauth extension\"",
+            "\"wikimedia foundation\":\"mediawiki - oauth extension\"",
+            "\"wikimedia foundation\":\"mediawiki - readinglists extension\"",
+            "\"wikimedia foundation\":\"mediawiki - sitematrix extension\"",
+            "\"wikimedia foundation\":\"mediawiki - syntaxhighlight_geshi extension\"",
             "\"wikimedia foundation\":\"mediawiki - translate extension\"",
             "\"wikimedia foundation\":\"mediawiki - visualeditor extension\"",
             "\"wikimedia foundation\":\"mediawiki - wikimediamessages extension\"",
@@ -21063,7 +21080,8 @@
     "pkg:deb/debian/nfdump": {
         "VendorProductIDs": [
             "\"n/a\":\"nfdump\"",
-            "\"nfdump\":\"nfdump\""
+            "\"nfdump\":\"nfdump\"",
+            "\"phaag\":\"nfdump\""
         ],
         "CPEs": [
             "cpe:2.3:a:nfdump:nfdump:*:*:*:*:*:*:*:*"
@@ -30790,7 +30808,8 @@
     "pkg:deb/debian/racktables": {
         "VendorProductIDs": [
             "\"dedecms\":\"dedecms\"",
-            "\"n/a\":\"racktables\""
+            "\"n/a\":\"racktables\"",
+            "\"racktables development team\":\"racktables\""
         ],
         "CPEs": [
             "cpe:2.3:a:dedecms:dedecms:*:*:*:*:*:*:*:*",
@@ -33864,6 +33883,7 @@
             "\"redhat\":\"storage\"",
             "\"samba\":\"libldb\"",
             "\"samba\":\"samba\"",
+            "\"samba\":\"talloc\"",
             "\"the samba project\":\"samba\"",
             "\"the samba team\":\"samba\""
         ],
@@ -33878,6 +33898,7 @@
             "\"https://github.com/samba-team/samba\":\"samba\"",
             "\"https://gitlab.com/samba-team/samba\":\"libldb\"",
             "\"https://gitlab.com/samba-team/samba\":\"samba\"",
+            "\"https://gitlab.com/samba-team/samba\":\"talloc\"",
             "\"https://packages.fedoraproject.org/\":\"samba\"",
             "\"https://www.samba.org/\":\"samba\""
         ],
@@ -35518,6 +35539,7 @@
             "\"symfony\":\"symfony/serializer\"",
             "\"symfony\":\"symfony/smsense-notifier\"",
             "\"symfony\":\"symfony/symfony\"",
+            "\"symfony\":\"symfony/validator\"",
             "\"symfony\":\"symfony/webhook\"",
             "\"symfony\":\"twig-bridge\"",
             "\"symfony\":\"twilio-notifier\"",
@@ -35558,6 +35580,7 @@
             "\"https://packagist.org\":\"symfony/serializer\"",
             "\"https://packagist.org\":\"symfony/smsense-notifier\"",
             "\"https://packagist.org\":\"symfony/symfony\"",
+            "\"https://packagist.org\":\"symfony/validator\"",
             "\"https://packagist.org\":\"symfony/webhook\"",
             "\"https://packagist.org/packages/symfony/config\":\"symfony/config\"",
             "\"https://packagist.org/packages/symfony/expression-language\":\"symfony/expression-language\"",

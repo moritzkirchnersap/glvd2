@@ -1709,7 +1709,7 @@
             "pkg:deb/debian/lucene-solr": 27
         },
         "\"apache software foundation\":\"apache spamassassin\"": {
-            "pkg:deb/debian/spamassassin": 6
+            "pkg:deb/debian/spamassassin": 66
         },
         "\"apache software foundation\":\"apache spark\"": {
             "pkg:deb/debian/apache-spark": 13
@@ -1760,7 +1760,7 @@
             "pkg:deb/debian/tomcat9": 142
         },
         "\"apache software foundation\":\"apache traffic server\"": {
-            "pkg:deb/debian/trafficserver": 111
+            "pkg:deb/debian/trafficserver": 150
         },
         "\"apache software foundation\":\"apache uima\"": {
             "pkg:deb/debian/uimaj": 1
@@ -3399,7 +3399,7 @@
             "pkg:deb/debian/rust-bit-vec": 1
         },
         "\"containerd\":\"containerd\"": {
-            "pkg:deb/debian/containerd": 27,
+            "pkg:deb/debian/containerd": 30,
             "pkg:deb/debian/docker.io": 2
         },
         "\"containers\":\"aardvark-dns\"": {
@@ -4625,7 +4625,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "\"ffmpeg\":\"ffmpeg\"": {
-            "pkg:deb/debian/ffmpeg": 292
+            "pkg:deb/debian/ffmpeg": 301
         },
         "\"ffuf\":\"ffuf\"": {
             "pkg:deb/debian/ffuf": 1
@@ -4826,7 +4826,7 @@
             "pkg:deb/debian/spice-gtk": 1
         },
         "\"freediameter\":\"freediameter\"": {
-            "pkg:deb/debian/freediameter": 2
+            "pkg:deb/debian/freediameter": 3
         },
         "\"freeimage\":\"freeimage\"": {
             "pkg:deb/debian/freeimage": 1
@@ -6794,11 +6794,23 @@
         "\"haproxy technologies\":\"kubernetes ingress controller enterprise\"": {
             "pkg:deb/debian/haproxy": 1
         },
+        "\"haproxy\":\"haproxy aloha\"": {
+            "pkg:deb/debian/haproxy": 2
+        },
         "\"haproxy\":\"haproxy enterprise edition\"": {
             "pkg:deb/debian/haproxy": 2
         },
+        "\"haproxy\":\"haproxy enterprise\"": {
+            "pkg:deb/debian/haproxy": 2
+        },
+        "\"haproxy\":\"haproxy kubernetes ingress controller\"": {
+            "pkg:deb/debian/haproxy": 2
+        },
+        "\"haproxy\":\"haproxy unified gateway for kubernetes\"": {
+            "pkg:deb/debian/haproxy": 2
+        },
         "\"haproxy\":\"haproxy\"": {
-            "pkg:deb/debian/haproxy": 11
+            "pkg:deb/debian/haproxy": 13
         },
         "\"haproxy\":\"kubernetes ingress controller enterprise\"": {
             "pkg:deb/debian/haproxy": 1
@@ -7929,7 +7941,7 @@
             "pkg:deb/debian/ruby-kaminari": 1
         },
         "\"kanboard\":\"kanboard\"": {
-            "pkg:deb/debian/kanboard": 28
+            "pkg:deb/debian/kanboard": 29
         },
         "\"kaspersky\":\"libvnc\"": {
             "pkg:deb/debian/italc": 1,
@@ -8066,7 +8078,7 @@
             "pkg:deb/debian/keycloak": 15
         },
         "\"keycloak\":\"keycloak-services\"": {
-            "pkg:deb/debian/keycloak": 3
+            "pkg:deb/debian/keycloak": 4
         },
         "\"keystone\":\"keystone\"": {
             "pkg:deb/debian/keystone": 1
@@ -12867,7 +12879,7 @@
             "pkg:deb/debian/libuv1": 2,
             "pkg:deb/debian/llhttp": 6,
             "pkg:deb/debian/node-undici": 1,
-            "pkg:deb/debian/nodejs": 157
+            "pkg:deb/debian/nodejs": 158
         },
         "\"nodejs\":\"node.js\"": {
             "pkg:deb/debian/nodejs": 2
@@ -14656,6 +14668,9 @@
         "\"pgrouting\":\"pgrouting\"": {
             "pkg:deb/debian/pgrouting": 1
         },
+        "\"phaag\":\"nfdump\"": {
+            "pkg:deb/debian/nfdump": 1
+        },
         "\"philip hazel\":\"sdop\"": {
             "pkg:deb/debian/sdop": 1
         },
@@ -15661,6 +15676,9 @@
         "\"racket\":\"racket\"": {
             "pkg:deb/debian/racket": 1
         },
+        "\"racktables development team\":\"racktables\"": {
+            "pkg:deb/debian/racktables": 1
+        },
         "\"radare\":\"radare2\"": {
             "pkg:deb/debian/radare2": 3
         },
@@ -16296,7 +16314,7 @@
             "pkg:deb/debian/node-rollup": 2
         },
         "\"ronf\":\"asyncssh\"": {
-            "pkg:deb/debian/python-asyncssh": 11
+            "pkg:deb/debian/python-asyncssh": 12
         },
         "\"rordenlab\":\"dcm2niix\"": {
             "pkg:deb/debian/dcm2niix": 1
@@ -16628,6 +16646,9 @@
             "pkg:deb/debian/cifs-utils": 1,
             "pkg:deb/debian/heimdal": 2,
             "pkg:deb/debian/samba": 29
+        },
+        "\"samba\":\"talloc\"": {
+            "pkg:deb/debian/samba": 1
         },
         "\"samboy\":\"maradns\"": {
             "pkg:deb/debian/maradns": 1
@@ -18385,7 +18406,7 @@
             "pkg:deb/debian/sqlite3": 1
         },
         "\"sqlite\":\"sqlite\"": {
-            "pkg:deb/debian/sqlite3": 21
+            "pkg:deb/debian/sqlite3": 25
         },
         "\"sqlite\":\"sqlite3\"": {
             "pkg:deb/debian/sqlite3": 1
@@ -18808,7 +18829,10 @@
             "pkg:deb/debian/symfony": 1
         },
         "\"symfony\":\"symfony/symfony\"": {
-            "pkg:deb/debian/symfony": 92
+            "pkg:deb/debian/symfony": 93
+        },
+        "\"symfony\":\"symfony/validator\"": {
+            "pkg:deb/debian/symfony": 1
         },
         "\"symfony\":\"symfony/webhook\"": {
             "pkg:deb/debian/symfony": 1
@@ -20337,11 +20361,11 @@
             "pkg:deb/debian/webauth": 1
         },
         "\"webkit\":\"webkit\"": {
-            "pkg:deb/debian/webkit2gtk": 4,
+            "pkg:deb/debian/webkit2gtk": 5,
             "pkg:deb/debian/wpewebkit": 3
         },
         "\"webkitgtk\":\"webkitgtk\"": {
-            "pkg:deb/debian/webkit2gtk": 4,
+            "pkg:deb/debian/webkit2gtk": 5,
             "pkg:deb/debian/wpewebkit": 3
         },
         "\"webkitgtk+\":\"webkitgtk+\"": {
@@ -20456,15 +20480,24 @@
             "pkg:deb/debian/mediawiki": 1
         },
         "\"wikimedia foundation\":\"mediawiki - abusefilter extension\"": {
-            "pkg:deb/debian/mediawiki": 6
+            "pkg:deb/debian/mediawiki": 11
         },
-        "\"wikimedia foundation\":\"mediawiki - centralauth extension\"": {
+        "\"wikimedia foundation\":\"mediawiki - campaignevents extension\"": {
             "pkg:deb/debian/mediawiki": 1
         },
+        "\"wikimedia foundation\":\"mediawiki - centralauth extension\"": {
+            "pkg:deb/debian/mediawiki": 2
+        },
         "\"wikimedia foundation\":\"mediawiki - checkuser extension\"": {
-            "pkg:deb/debian/mediawiki": 9
+            "pkg:deb/debian/mediawiki": 12
         },
         "\"wikimedia foundation\":\"mediawiki - echo extension\"": {
+            "pkg:deb/debian/mediawiki": 1
+        },
+        "\"wikimedia foundation\":\"mediawiki - eventbus extension\"": {
+            "pkg:deb/debian/mediawiki": 1
+        },
+        "\"wikimedia foundation\":\"mediawiki - globaluserpage extension\"": {
             "pkg:deb/debian/mediawiki": 1
         },
         "\"wikimedia foundation\":\"mediawiki - math extension\"": {
@@ -20476,8 +20509,23 @@
         "\"wikimedia foundation\":\"mediawiki - mobilefrontend extension\"": {
             "pkg:deb/debian/mediawiki": 1
         },
+        "\"wikimedia foundation\":\"mediawiki - nuke extension\"": {
+            "pkg:deb/debian/mediawiki": 1
+        },
         "\"wikimedia foundation\":\"mediawiki - oathauth extension\"": {
             "pkg:deb/debian/mediawiki": 3
+        },
+        "\"wikimedia foundation\":\"mediawiki - oauth extension\"": {
+            "pkg:deb/debian/mediawiki": 1
+        },
+        "\"wikimedia foundation\":\"mediawiki - readinglists extension\"": {
+            "pkg:deb/debian/mediawiki": 1
+        },
+        "\"wikimedia foundation\":\"mediawiki - sitematrix extension\"": {
+            "pkg:deb/debian/mediawiki": 1
+        },
+        "\"wikimedia foundation\":\"mediawiki - syntaxhighlight_geshi extension\"": {
+            "pkg:deb/debian/mediawiki": 1
         },
         "\"wikimedia foundation\":\"mediawiki - translate extension\"": {
             "pkg:deb/debian/mediawiki": 1
@@ -20489,7 +20537,7 @@
             "pkg:deb/debian/mediawiki": 1
         },
         "\"wikimedia foundation\":\"mediawiki\"": {
-            "pkg:deb/debian/mediawiki": 76
+            "pkg:deb/debian/mediawiki": 81
         },
         "\"wikimedia foundation\":\"mediawiki/services/parsoid\"": {
             "pkg:deb/debian/mediawiki": 4
@@ -22141,7 +22189,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "cpe:2.3:a:ffmpeg:ffmpeg:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/ffmpeg": 245
+            "pkg:deb/debian/ffmpeg": 254
         },
         "cpe:2.3:a:filezilla-project:filezilla_client:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/filezilla": 1
@@ -22206,7 +22254,7 @@
             "pkg:deb/debian/xdg-utils": 1
         },
         "cpe:2.3:a:freediameter:freediameter:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/freediameter": 2
+            "pkg:deb/debian/freediameter": 3
         },
         "cpe:2.3:a:freeimage:freeimage:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/freeimage": 1
@@ -22986,7 +23034,7 @@
             "pkg:deb/debian/ruby-kaminari": 1
         },
         "cpe:2.3:a:kanboard:kanboard:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/kanboard": 8
+            "pkg:deb/debian/kanboard": 9
         },
         "cpe:2.3:a:katex:katex:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/node-katex": 1
@@ -24738,6 +24786,7 @@
             "pkg:deb/debian/undertow": 7
         },
         "cpe:2.3:a:redhat:cost_management_on_premise:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/dbus": 1,
             "pkg:deb/debian/gcc-11": 4,
             "pkg:deb/debian/gcc-12": 4,
             "pkg:deb/debian/gcc-13": 4,
@@ -24751,7 +24800,7 @@
             "pkg:deb/debian/libarchive": 1,
             "pkg:deb/debian/libmodulemd": 3,
             "pkg:deb/debian/libxml2": 1,
-            "pkg:deb/debian/rpm": 4,
+            "pkg:deb/debian/rpm": 8,
             "pkg:deb/debian/rust-sequoia-openpgp": 1,
             "pkg:deb/debian/util-linux": 3
         },
@@ -25079,7 +25128,7 @@
             "pkg:deb/debian/libspring-java": 1
         },
         "cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/sqlite3": 18
+            "pkg:deb/debian/sqlite3": 22
         },
         "cpe:2.3:a:sqlitedict:sqlitedict:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/sqlitedict": 1
@@ -26345,7 +26394,7 @@
             "pkg:deb/debian/giflib": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"gimp\"": {
-            "pkg:deb/debian/gimp": 78
+            "pkg:deb/debian/gimp": 79
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"gimp:2.8\"": {
             "pkg:deb/debian/gimp": 21
@@ -26495,7 +26544,7 @@
             "pkg:deb/debian/keycloak": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-services\"": {
-            "pkg:deb/debian/keycloak": 172
+            "pkg:deb/debian/keycloak": 174
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"krb5\"": {
             "pkg:deb/debian/krb5": 13
@@ -26558,7 +26607,7 @@
             "pkg:deb/debian/libreoffice": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"librepo\"": {
-            "pkg:deb/debian/librepo": 1
+            "pkg:deb/debian/librepo": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"librsvg2\"": {
             "pkg:deb/debian/librsvg": 1
@@ -27245,10 +27294,10 @@
             "pkg:deb/debian/pyasn1": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"qemu-kvm\"": {
-            "pkg:deb/debian/qemu": 109
+            "pkg:deb/debian/qemu": 112
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"qemu-kvm-ma\"": {
-            "pkg:deb/debian/qemu": 98
+            "pkg:deb/debian/qemu": 101
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"qemu-kvm-rhev\"": {
             "pkg:deb/debian/qemu": 5
@@ -28159,13 +28208,16 @@
             "pkg:deb/debian/binutils": 7
         },
         "\"https://catalog.redhat.com/software/containers/\":\"busybox-main\"": {
-            "pkg:deb/debian/busybox": 13
+            "pkg:deb/debian/busybox": 14
         },
         "\"https://catalog.redhat.com/software/containers/\":\"cpio-main\"": {
             "pkg:deb/debian/cpio": 1
         },
         "\"https://catalog.redhat.com/software/containers/\":\"crun-main\"": {
             "pkg:deb/debian/crun": 2
+        },
+        "\"https://catalog.redhat.com/software/containers/\":\"cryptsetup-main\"": {
+            "pkg:deb/debian/cryptsetup": 8
         },
         "\"https://catalog.redhat.com/software/containers/\":\"cups-main\"": {
             "pkg:deb/debian/cups": 5
@@ -28273,7 +28325,7 @@
             "pkg:deb/debian/python-urllib3": 1
         },
         "\"https://catalog.redhat.com/software/containers/\":\"rpm-main\"": {
-            "pkg:deb/debian/rpm": 8
+            "pkg:deb/debian/rpm": 10
         },
         "\"https://catalog.redhat.com/software/containers/\":\"runc\"": {
             "pkg:deb/debian/runc": 1
@@ -28282,7 +28334,7 @@
             "pkg:deb/debian/rust-rpm-sequoia": 1
         },
         "\"https://catalog.redhat.com/software/containers/\":\"shadow-utils-main\"": {
-            "pkg:deb/debian/shadow": 1
+            "pkg:deb/debian/shadow": 2
         },
         "\"https://catalog.redhat.com/software/containers/\":\"sudo-main\"": {
             "pkg:deb/debian/sudo": 1
@@ -28669,7 +28721,7 @@
             "pkg:deb/debian/libsub-handlesvia-perl": 1
         },
         "\"https://cpan.org/modules\":\"Template-Toolkit\"": {
-            "pkg:deb/debian/libtemplate-perl": 1
+            "pkg:deb/debian/libtemplate-perl": 13
         },
         "\"https://cpan.org/modules\":\"Text-CSV_XS\"": {
             "pkg:deb/debian/libtext-csv-xs-perl": 9
@@ -29148,7 +29200,7 @@
             "pkg:deb/debian/keycloak": 3
         },
         "\"https://github.com/keycloak/keycloak\":\"org.keycloak:keycloak-services\"": {
-            "pkg:deb/debian/keycloak": 5
+            "pkg:deb/debian/keycloak": 6
         },
         "\"https://github.com/keycloak/keycloak/\":\"keycloak\"": {
             "pkg:deb/debian/keycloak": 4
@@ -29426,6 +29478,9 @@
         },
         "\"https://gitlab.com/samba-team/samba\":\"samba\"": {
             "pkg:deb/debian/samba": 14
+        },
+        "\"https://gitlab.com/samba-team/samba\":\"talloc\"": {
+            "pkg:deb/debian/samba": 1
         },
         "\"https://gitlab.com/sstp-project/sstp-client\":\"sstp-client\"": {
             "pkg:deb/debian/sstp-client": 1
@@ -29902,7 +29957,10 @@
             "pkg:deb/debian/symfony": 1
         },
         "\"https://packagist.org\":\"symfony/symfony\"": {
-            "pkg:deb/debian/symfony": 92
+            "pkg:deb/debian/symfony": 93
+        },
+        "\"https://packagist.org\":\"symfony/validator\"": {
+            "pkg:deb/debian/symfony": 1
         },
         "\"https://packagist.org\":\"symfony/webhook\"": {
             "pkg:deb/debian/symfony": 1
@@ -30125,6 +30183,9 @@
         },
         "\"https://pkg.go.dev\":\"github.com/buger/jsonparser\"": {
             "pkg:deb/debian/golang-github-buger-jsonparser": 1
+        },
+        "\"https://pkg.go.dev\":\"github.com/containerd/containerd/v2\"": {
+            "pkg:deb/debian/containerd": 3
         },
         "\"https://pkg.go.dev\":\"github.com/flynn/noise\"": {
             "pkg:deb/debian/golang-github-flynn-noise": 1
@@ -31434,11 +31495,11 @@
             "pkg:deb/debian/krb5": 1
         },
         "\"https://webkit.org/\":\"webkit\"": {
-            "pkg:deb/debian/webkit2gtk": 3,
+            "pkg:deb/debian/webkit2gtk": 4,
             "pkg:deb/debian/wpewebkit": 2
         },
         "\"https://webkitgtk.org/\":\"webkitgtk\"": {
-            "pkg:deb/debian/webkit2gtk": 3,
+            "pkg:deb/debian/webkit2gtk": 4,
             "pkg:deb/debian/wpewebkit": 2
         },
         "\"https://wordpress.org/plugins\":\"gutenberg\"": {
@@ -32069,7 +32130,7 @@
             "pkg:deb/debian/starman": 4
         },
         "pkg:cpan/Template-Toolkit": {
-            "pkg:deb/debian/libtemplate-perl": 1
+            "pkg:deb/debian/libtemplate-perl": 13
         },
         "pkg:cpan/Text-CSV_XS": {
             "pkg:deb/debian/libtext-csv-xs-perl": 8
@@ -32451,7 +32512,7 @@
             "pkg:deb/debian/elixir-ex-aws": 1
         },
         "pkg:github/ffmpeg/ffmpeg": {
-            "pkg:deb/debian/ffmpeg": 185
+            "pkg:deb/debian/ffmpeg": 194
         },
         "pkg:github/fltk/fltk": {
             "pkg:deb/debian/fltk1.1": 3,
@@ -32468,7 +32529,7 @@
             "pkg:deb/debian/lhasa": 1
         },
         "pkg:github/freeDiameter/freeDiameter": {
-            "pkg:deb/debian/freediameter": 2
+            "pkg:deb/debian/freediameter": 3
         },
         "pkg:github/freerdp/freerdp": {
             "pkg:deb/debian/freerdp2": 1,
@@ -32580,7 +32641,7 @@
             "pkg:deb/debian/kore": 1
         },
         "pkg:github/kanboard/kanboard": {
-            "pkg:deb/debian/kanboard": 2
+            "pkg:deb/debian/kanboard": 3
         },
         "pkg:github/kisli/vmime": {
             "pkg:deb/debian/libvmime": 2
@@ -32880,7 +32941,7 @@
             "pkg:deb/debian/electrum": 1
         },
         "pkg:github/sqlite/sqlite": {
-            "pkg:deb/debian/sqlite3": 5
+            "pkg:deb/debian/sqlite3": 9
         },
         "pkg:github/sshock/AFFLIBv3": {
             "pkg:deb/debian/afflib": 1
