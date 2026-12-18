@@ -3544,7 +3544,10 @@
         "CPEs": [
             "cpe:2.3:a:sigstore:cosign:*:*:*:*:*:*:*:*"
         ],
-        "PackageIDs": null,
+        "PackageIDs": [
+            "\"https://pkg.go.dev\":\"github.com/sigstore/cosign/v2\"",
+            "\"https://pkg.go.dev\":\"github.com/sigstore/cosign/v3\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/coturn": {
@@ -13138,7 +13141,6 @@
             "\"n/a\":\"keycloak-services\"",
             "\"n/a\":\"resteasy\"",
             "\"red hat\":\"keycloak\"",
-            "\"red hat\":\"new red hat build of keycloak 26.4.19\"",
             "\"red hat\":\"rhbk 26.0.8\"",
             "\"red hat\":\"rhpam 7.13.5 async\"",
             "\"red hat\":\"rhsso 7.6.8\"",
@@ -15069,7 +15071,9 @@
             "cpe:2.3:a:libgit2:libgit2:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/libgit2/libgit2"
+        ]
     },
     "pkg:deb/debian/libglvnd": {
         "VendorProductIDs": [
@@ -23397,7 +23401,9 @@
         ],
         "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/networkupstools/nut"
+        ]
     },
     "pkg:deb/debian/nvidia-cuda-toolkit": {
         "VendorProductIDs": [
@@ -35541,6 +35547,7 @@
             "\"symfony\":\"symfony/symfony\"",
             "\"symfony\":\"symfony/validator\"",
             "\"symfony\":\"symfony/webhook\"",
+            "\"symfony\":\"symfony/workflow\"",
             "\"symfony\":\"twig-bridge\"",
             "\"symfony\":\"twilio-notifier\"",
             "\"symfony\":\"web-profiler-bundle\"",
@@ -35582,6 +35589,7 @@
             "\"https://packagist.org\":\"symfony/symfony\"",
             "\"https://packagist.org\":\"symfony/validator\"",
             "\"https://packagist.org\":\"symfony/webhook\"",
+            "\"https://packagist.org\":\"symfony/workflow\"",
             "\"https://packagist.org/packages/symfony/config\":\"symfony/config\"",
             "\"https://packagist.org/packages/symfony/expression-language\":\"symfony/expression-language\"",
             "\"https://packagist.org/packages/symfony/html-sanitizer\":\"symfony/html-sanitizer\"",

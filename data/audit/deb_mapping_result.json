@@ -3498,7 +3498,7 @@
         },
         "\"cure53\":\"dompurify\"": {
             "pkg:deb/debian/cacti": 2,
-            "pkg:deb/debian/node-dompurify": 34
+            "pkg:deb/debian/node-dompurify": 35
         },
         "\"curl\":\"curl\"": {
             "pkg:deb/debian/curl": 98
@@ -4625,7 +4625,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "\"ffmpeg\":\"ffmpeg\"": {
-            "pkg:deb/debian/ffmpeg": 301
+            "pkg:deb/debian/ffmpeg": 308
         },
         "\"ffuf\":\"ffuf\"": {
             "pkg:deb/debian/ffuf": 1
@@ -5473,7 +5473,7 @@
             "pkg:deb/debian/global": 1
         },
         "\"gnu\":\"gnu sasl\"": {
-            "pkg:deb/debian/gsasl": 3
+            "pkg:deb/debian/gsasl": 4
         },
         "\"gnu\":\"gnu_scientific_library\"": {
             "pkg:deb/debian/gsl": 1
@@ -8397,7 +8397,7 @@
             "pkg:deb/debian/sshfs-fuse": 2
         },
         "\"libgit2\":\"libgit2\"": {
-            "pkg:deb/debian/libgit2": 11
+            "pkg:deb/debian/libgit2": 14
         },
         "\"libgme\":\"game-music-emu\"": {
             "pkg:deb/debian/game-music-emu": 4
@@ -12688,7 +12688,7 @@
             "pkg:deb/debian/dhcpcd5": 1
         },
         "\"networkupstools\":\"nut\"": {
-            "pkg:deb/debian/nut": 2
+            "pkg:deb/debian/nut": 3
         },
         "\"neutrinolabs\":\"xrdp\"": {
             "pkg:deb/debian/xrdp": 34
@@ -12982,7 +12982,7 @@
             "pkg:deb/debian/ndpi": 4
         },
         "\"ntop\":\"ntopng\"": {
-            "pkg:deb/debian/ntopng": 10
+            "pkg:deb/debian/ntopng": 11
         },
         "\"ntp project\":\"ntp\"": {
             "pkg:deb/debian/ntp": 5
@@ -14392,7 +14392,7 @@
             "pkg:deb/debian/orthanc": 1
         },
         "\"osgeo\":\"gdal\"": {
-            "pkg:deb/debian/gdal": 7
+            "pkg:deb/debian/gdal": 8
         },
         "\"osgeo\":\"geos\"": {
             "pkg:deb/debian/geos": 1
@@ -15916,9 +15916,6 @@
         },
         "\"red hat\":\"libyang\"": {
             "pkg:deb/debian/libyang": 2
-        },
-        "\"red hat\":\"new red hat build of keycloak 26.4.19\"": {
-            "pkg:deb/debian/keycloak": 10
         },
         "\"red hat\":\"newlib\"": {
             "pkg:deb/debian/newlib": 8,
@@ -18048,7 +18045,7 @@
             "pkg:deb/debian/freeswitch": 41
         },
         "\"sigstore\":\"cosign\"": {
-            "pkg:deb/debian/cosign": 9,
+            "pkg:deb/debian/cosign": 10,
             "pkg:deb/debian/golang-github-sigstore-cosign-v2": 1
         },
         "\"sigstore\":\"fulcio\"": {
@@ -18781,13 +18778,13 @@
             "pkg:deb/debian/symfony": 7
         },
         "\"symfony\":\"symfony/http-client\"": {
-            "pkg:deb/debian/symfony": 12
+            "pkg:deb/debian/symfony": 15
         },
         "\"symfony\":\"symfony/http-foundation\"": {
             "pkg:deb/debian/symfony": 11
         },
         "\"symfony\":\"symfony/http-kernel\"": {
-            "pkg:deb/debian/symfony": 8
+            "pkg:deb/debian/symfony": 9
         },
         "\"symfony\":\"symfony/json-path\"": {
             "pkg:deb/debian/symfony": 4
@@ -18814,13 +18811,13 @@
             "pkg:deb/debian/symfony": 5
         },
         "\"symfony\":\"symfony/security-core\"": {
-            "pkg:deb/debian/symfony": 3
+            "pkg:deb/debian/symfony": 4
         },
         "\"symfony\":\"symfony/security-guard\"": {
             "pkg:deb/debian/symfony": 1
         },
         "\"symfony\":\"symfony/security-http\"": {
-            "pkg:deb/debian/symfony": 4
+            "pkg:deb/debian/symfony": 5
         },
         "\"symfony\":\"symfony/serializer\"": {
             "pkg:deb/debian/symfony": 9
@@ -18829,12 +18826,15 @@
             "pkg:deb/debian/symfony": 1
         },
         "\"symfony\":\"symfony/symfony\"": {
-            "pkg:deb/debian/symfony": 93
+            "pkg:deb/debian/symfony": 100
         },
         "\"symfony\":\"symfony/validator\"": {
-            "pkg:deb/debian/symfony": 1
+            "pkg:deb/debian/symfony": 2
         },
         "\"symfony\":\"symfony/webhook\"": {
+            "pkg:deb/debian/symfony": 1
+        },
+        "\"symfony\":\"symfony/workflow\"": {
             "pkg:deb/debian/symfony": 1
         },
         "\"symfony\":\"twig\"": {
@@ -20182,7 +20182,7 @@
             "pkg:deb/debian/vifm": 2
         },
         "\"vim\":\"vim\"": {
-            "pkg:deb/debian/vim": 75
+            "pkg:deb/debian/vim": 76
         },
         "\"vim\":\"vim/vim\"": {
             "pkg:deb/debian/vim": 159
@@ -20216,7 +20216,7 @@
             "pkg:deb/debian/vllm": 2
         },
         "\"vllm-project\":\"vllm\"": {
-            "pkg:deb/debian/vllm": 141
+            "pkg:deb/debian/vllm": 142
         },
         "\"vllm-project\":\"vllm-project/vllm\"": {
             "pkg:deb/debian/vllm": 4
@@ -21765,7 +21765,7 @@
             "pkg:deb/debian/libyang2": 3
         },
         "cpe:2.3:a:checkmk:checkmk:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/check-mk": 44,
+            "pkg:deb/debian/check-mk": 45,
             "pkg:deb/debian/ckeck-mk": 1
         },
         "cpe:2.3:a:cherrytree_project:cherrytree:*:*:*:*:*:*:*:*": {
@@ -21881,7 +21881,7 @@
         },
         "cpe:2.3:a:cure53:dompurify:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/cacti": 1,
-            "pkg:deb/debian/node-dompurify": 24
+            "pkg:deb/debian/node-dompurify": 25
         },
         "cpe:2.3:a:curl:curl:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/curl": 4
@@ -22189,7 +22189,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "cpe:2.3:a:ffmpeg:ffmpeg:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/ffmpeg": 254
+            "pkg:deb/debian/ffmpeg": 261
         },
         "cpe:2.3:a:filezilla-project:filezilla_client:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/filezilla": 1
@@ -23180,7 +23180,7 @@
             "pkg:deb/debian/libfwsi": 2
         },
         "cpe:2.3:a:libgit2:libgit2:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libgit2": 1
+            "pkg:deb/debian/libgit2": 4
         },
         "cpe:2.3:a:libgme:game_music_emu:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/game-music-emu": 2
@@ -23847,7 +23847,7 @@
             "pkg:deb/debian/ndpi": 4
         },
         "cpe:2.3:a:ntop:ntopng:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/ntopng": 3
+            "pkg:deb/debian/ntopng": 4
         },
         "cpe:2.3:a:nullsoft:nullsoft_scriptable_install_system:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/nsis": 2
@@ -24280,7 +24280,7 @@
             "pkg:deb/debian/orthanc": 1
         },
         "cpe:2.3:a:osgeo:gdal:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/gdal": 6
+            "pkg:deb/debian/gdal": 7
         },
         "cpe:2.3:a:osgeo:libgeotiff:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libgeotiff": 2
@@ -25489,7 +25489,7 @@
             "pkg:deb/debian/vllm": 12
         },
         "cpe:2.3:a:vllm:vllm:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/vllm": 61
+            "pkg:deb/debian/vllm": 62
         },
         "cpe:2.3:a:vmware:spring:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libspring-java": 1
@@ -29909,13 +29909,13 @@
             "pkg:deb/debian/symfony": 7
         },
         "\"https://packagist.org\":\"symfony/http-client\"": {
-            "pkg:deb/debian/symfony": 12
+            "pkg:deb/debian/symfony": 15
         },
         "\"https://packagist.org\":\"symfony/http-foundation\"": {
             "pkg:deb/debian/symfony": 11
         },
         "\"https://packagist.org\":\"symfony/http-kernel\"": {
-            "pkg:deb/debian/symfony": 8
+            "pkg:deb/debian/symfony": 9
         },
         "\"https://packagist.org\":\"symfony/json-path\"": {
             "pkg:deb/debian/symfony": 4
@@ -29942,13 +29942,13 @@
             "pkg:deb/debian/symfony": 5
         },
         "\"https://packagist.org\":\"symfony/security-core\"": {
-            "pkg:deb/debian/symfony": 3
+            "pkg:deb/debian/symfony": 4
         },
         "\"https://packagist.org\":\"symfony/security-guard\"": {
             "pkg:deb/debian/symfony": 1
         },
         "\"https://packagist.org\":\"symfony/security-http\"": {
-            "pkg:deb/debian/symfony": 4
+            "pkg:deb/debian/symfony": 5
         },
         "\"https://packagist.org\":\"symfony/serializer\"": {
             "pkg:deb/debian/symfony": 9
@@ -29957,12 +29957,15 @@
             "pkg:deb/debian/symfony": 1
         },
         "\"https://packagist.org\":\"symfony/symfony\"": {
-            "pkg:deb/debian/symfony": 93
+            "pkg:deb/debian/symfony": 100
         },
         "\"https://packagist.org\":\"symfony/validator\"": {
-            "pkg:deb/debian/symfony": 1
+            "pkg:deb/debian/symfony": 2
         },
         "\"https://packagist.org\":\"symfony/webhook\"": {
+            "pkg:deb/debian/symfony": 1
+        },
+        "\"https://packagist.org\":\"symfony/workflow\"": {
             "pkg:deb/debian/symfony": 1
         },
         "\"https://packagist.org\":\"twig/html-extra\"": {
@@ -30230,6 +30233,12 @@
         },
         "\"https://pkg.go.dev\":\"github.com/rs/cors\"": {
             "pkg:deb/debian/golang-github-rs-cors": 1
+        },
+        "\"https://pkg.go.dev\":\"github.com/sigstore/cosign/v2\"": {
+            "pkg:deb/debian/cosign": 1
+        },
+        "\"https://pkg.go.dev\":\"github.com/sigstore/cosign/v3\"": {
+            "pkg:deb/debian/cosign": 1
         },
         "\"https://pkg.go.dev\":\"github.com/tendermint/tendermint/rpc/lib/client\"": {
             "pkg:deb/debian/tendermint-go-common": 1
@@ -32512,7 +32521,7 @@
             "pkg:deb/debian/elixir-ex-aws": 1
         },
         "pkg:github/ffmpeg/ffmpeg": {
-            "pkg:deb/debian/ffmpeg": 194
+            "pkg:deb/debian/ffmpeg": 201
         },
         "pkg:github/fltk/fltk": {
             "pkg:deb/debian/fltk1.1": 3,
@@ -32667,6 +32676,9 @@
         "pkg:github/libgeos/geos": {
             "pkg:deb/debian/geos": 1
         },
+        "pkg:github/libgit2/libgit2": {
+            "pkg:deb/debian/libgit2": 3
+        },
         "pkg:github/libgme/game-music-emu": {
             "pkg:deb/debian/game-music-emu": 4
         },
@@ -32789,6 +32801,9 @@
         "pkg:github/netsurf-browser/libnsbmp": {
             "pkg:deb/debian/libnsbmp": 2
         },
+        "pkg:github/networkupstools/nut": {
+            "pkg:deb/debian/nut": 1
+        },
         "pkg:github/nfs-ganesha/nfs-ganesha": {
             "pkg:deb/debian/nfs-ganesha": 1
         },
@@ -32816,7 +32831,7 @@
             "pkg:deb/debian/ndpi": 2
         },
         "pkg:github/ntop/ntopng": {
-            "pkg:deb/debian/ntopng": 2
+            "pkg:deb/debian/ntopng": 3
         },
         "pkg:github/ntpsec/gpsd": {
             "pkg:deb/debian/gpsd": 2
@@ -33580,7 +33595,7 @@
             "pkg:deb/debian/node-diff": 1
         },
         "pkg:npm/dompurify": {
-            "pkg:deb/debian/node-dompurify": 20
+            "pkg:deb/debian/node-dompurify": 21
         },
         "pkg:npm/domutils": {
             "pkg:deb/debian/node-domutils": 6
@@ -34047,7 +34062,7 @@
             "pkg:deb/debian/uv": 4
         },
         "pkg:pypi/vllm": {
-            "pkg:deb/debian/vllm": 59
+            "pkg:deb/debian/vllm": 60
         },
         "pkg:pypi/wcmatch": {
             "pkg:deb/debian/python-wcmatch": 1
