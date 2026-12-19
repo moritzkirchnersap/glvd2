@@ -4996,7 +4996,7 @@
         },
         "\"ggml-org\":\"llama.cpp\"": {
             "pkg:deb/debian/ggml": 1,
-            "pkg:deb/debian/llama.cpp": 41
+            "pkg:deb/debian/llama.cpp": 42
         },
         "\"ggml-org\":\"whisper.cpp\"": {
             "pkg:deb/debian/whisper.cpp": 6
@@ -7932,7 +7932,7 @@
             "pkg:deb/debian/rust-kamadak-exif": 1
         },
         "\"kamailio\":\"kamailio\"": {
-            "pkg:deb/debian/kamailio": 2
+            "pkg:deb/debian/kamailio": 3
         },
         "\"kaminari\":\"kaminari\"": {
             "pkg:deb/debian/ruby-kaminari": 2
@@ -8114,7 +8114,7 @@
             "pkg:deb/debian/python-multipart": 9
         },
         "\"kludex\":\"starlette\"": {
-            "pkg:deb/debian/starlette": 6
+            "pkg:deb/debian/starlette": 8
         },
         "\"knplabs\":\"snappy\"": {
             "pkg:deb/debian/civicrm": 1
@@ -9339,6 +9339,9 @@
         "\"mikebrady\":\"shairport-sync\"": {
             "pkg:deb/debian/shairport-sync": 2
         },
+        "\"mikefarah\":\"yq\"": {
+            "pkg:deb/debian/yq": 1
+        },
         "\"mikel\":\"mail\"": {
             "pkg:deb/debian/ruby-mail": 1
         },
@@ -9407,7 +9410,7 @@
             "pkg:deb/debian/krb5": 1
         },
         "\"mit\":\"krb5\"": {
-            "pkg:deb/debian/krb5": 17
+            "pkg:deb/debian/krb5": 18
         },
         "\"mitmproxy\":\"mitmproxy\"": {
             "pkg:deb/debian/mitmproxy": 4
@@ -12700,7 +12703,8 @@
             "pkg:deb/debian/open5gs": 3
         },
         "\"nextcloud\":\"nextcloud server\"": {
-            "pkg:deb/debian/nextcloud": 15
+            "pkg:deb/debian/nextcloud": 15,
+            "pkg:deb/debian/nextcloud-server": 1
         },
         "\"nextcloud\":\"nextcloud\"": {
             "pkg:deb/debian/nextcloud-server": 1
@@ -18545,7 +18549,7 @@
             "pkg:deb/debian/sudo": 5
         },
         "\"sudo-project\":\"sudo\"": {
-            "pkg:deb/debian/sudo": 1
+            "pkg:deb/debian/sudo": 2
         },
         "\"suphp\":\"suphp\"": {
             "pkg:deb/debian/suphp": 1
@@ -19063,7 +19067,7 @@
         },
         "\"the document foundation\":\"libreoffice\"": {
             "pkg:deb/debian/hsqldb1.8.0": 2,
-            "pkg:deb/debian/libreoffice": 76
+            "pkg:deb/debian/libreoffice": 78
         },
         "\"the document foundation\":\"libvisio\"": {
             "pkg:deb/debian/libvisio": 1
@@ -22335,7 +22339,7 @@
             "pkg:deb/debian/whisper.cpp": 5
         },
         "cpe:2.3:a:ggml:llama.cpp:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/llama.cpp": 22
+            "pkg:deb/debian/llama.cpp": 23
         },
         "cpe:2.3:a:ghost:ghost:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ghost": 49
@@ -23028,7 +23032,7 @@
             "pkg:deb/debian/tsmuxer": 8
         },
         "cpe:2.3:a:kamailio:kamailio:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/kamailio": 7
+            "pkg:deb/debian/kamailio": 8
         },
         "cpe:2.3:a:kaminari_project:kaminari:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ruby-kaminari": 1
@@ -23743,6 +23747,9 @@
             "pkg:deb/debian/open5gs": 2
         },
         "cpe:2.3:a:nextcloud:nextcloud:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/nextcloud-server": 1
+        },
+        "cpe:2.3:a:nextcloud:nextcloud_server:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/nextcloud-server": 1
         },
         "cpe:2.3:a:nextcloud:server:*:*:*:*:*:*:*:*": {
@@ -25180,7 +25187,7 @@
             "pkg:deb/debian/sublime-text": 1
         },
         "cpe:2.3:a:sudo_project:sudo:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/sudo": 5
+            "pkg:deb/debian/sudo": 6
         },
         "cpe:2.3:a:svaarala:duktape:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/duktape": 1
@@ -25976,7 +25983,7 @@
             "pkg:deb/debian/aardvark-dns": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"accountsservice\"": {
-            "pkg:deb/debian/accountsservice": 1
+            "pkg:deb/debian/accountsservice": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"acl\"": {
             "pkg:deb/debian/acl": 1
@@ -27387,7 +27394,7 @@
             "pkg:deb/debian/shadow": 3
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"shim\"": {
-            "pkg:deb/debian/shim": 7
+            "pkg:deb/debian/shim": 9
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"shim-signed\"": {
             "pkg:deb/debian/shim": 7
@@ -27403,6 +27410,9 @@
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"sox\"": {
             "pkg:deb/debian/sox": 4
+        },
+        "\"https://access.redhat.com/downloads/content/package-browser/\":\"speech-tools\"": {
+            "pkg:deb/debian/speech-tools": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"spice\"": {
             "pkg:deb/debian/spice": 3
@@ -30653,6 +30663,9 @@
         "\"https://pypi.org\":\"pydantic\"": {
             "pkg:deb/debian/pydantic": 7
         },
+        "\"https://pypi.org\":\"starlette\"": {
+            "pkg:deb/debian/starlette": 2
+        },
         "\"https://pypi.org/\":\"pyarrow\"": {
             "pkg:deb/debian/apache-arrow": 1
         },
@@ -32572,7 +32585,7 @@
             "pkg:deb/debian/geany": 1
         },
         "pkg:github/ggml-org/llama.cpp": {
-            "pkg:deb/debian/llama.cpp": 12
+            "pkg:deb/debian/llama.cpp": 13
         },
         "pkg:github/giuspen/cherrytree": {
             "pkg:deb/debian/cherrytree": 2
@@ -32654,6 +32667,9 @@
         },
         "pkg:github/jorisvink/kore": {
             "pkg:deb/debian/kore": 1
+        },
+        "pkg:github/kamailio/kamailio": {
+            "pkg:deb/debian/kamailio": 1
         },
         "pkg:github/kanboard/kanboard": {
             "pkg:deb/debian/kanboard": 3
@@ -32809,6 +32825,9 @@
         },
         "pkg:github/networkupstools/nut": {
             "pkg:deb/debian/nut": 1
+        },
+        "pkg:github/nextcloud/server": {
+            "pkg:deb/debian/nextcloud-server": 1
         },
         "pkg:github/nfs-ganesha/nfs-ganesha": {
             "pkg:deb/debian/nfs-ganesha": 1
@@ -32977,7 +32996,7 @@
             "pkg:deb/debian/libheif": 12
         },
         "pkg:github/sudo-project/sudo": {
-            "pkg:deb/debian/sudo": 2
+            "pkg:deb/debian/sudo": 3
         },
         "pkg:github/svarshavchik/courier": {
             "pkg:deb/debian/courier": 1
@@ -33125,6 +33144,9 @@
         },
         "pkg:golang/github.com/lxc/incus/v7/cmd/incusd": {
             "pkg:deb/debian/incus": 69
+        },
+        "pkg:golang/github.com/mikefarah/yq/v4": {
+            "pkg:deb/debian/yq": 1
         },
         "pkg:golang/github.com/oauth2-proxy/oauth2-proxy/v7": {
             "pkg:deb/debian/oauth2-proxy": 1
