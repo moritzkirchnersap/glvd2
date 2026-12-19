@@ -1560,7 +1560,7 @@
             "pkg:deb/debian/apache-mime4j": 1
         },
         "\"apache software foundation\":\"apache jena fuseki\"": {
-            "pkg:deb/debian/apache-jena": 5
+            "pkg:deb/debian/apache-jena": 7
         },
         "\"apache software foundation\":\"apache jena sdb\"": {
             "pkg:deb/debian/apache-jena": 1
@@ -2018,8 +2018,8 @@
         },
         "\"apple\":\"ios and ipados\"": {
             "pkg:deb/debian/libxslt": 1,
-            "pkg:deb/debian/webkit2gtk": 302,
-            "pkg:deb/debian/wpewebkit": 299
+            "pkg:deb/debian/webkit2gtk": 305,
+            "pkg:deb/debian/wpewebkit": 302
         },
         "\"apple\":\"ios\"": {
             "pkg:deb/debian/firmware-nonfree": 1,
@@ -2035,8 +2035,8 @@
             "pkg:deb/debian/wpewebkit": 9
         },
         "\"apple\":\"ipados\"": {
-            "pkg:deb/debian/webkit2gtk": 20,
-            "pkg:deb/debian/wpewebkit": 20
+            "pkg:deb/debian/webkit2gtk": 21,
+            "pkg:deb/debian/wpewebkit": 21
         },
         "\"apple\":\"iphone_os\"": {
             "pkg:deb/debian/webkit2gtk": 11,
@@ -2060,8 +2060,8 @@
         "\"apple\":\"safari\"": {
             "pkg:deb/debian/chromium-browser": 2,
             "pkg:deb/debian/webkit": 2,
-            "pkg:deb/debian/webkit2gtk": 383,
-            "pkg:deb/debian/wpewebkit": 296
+            "pkg:deb/debian/webkit2gtk": 386,
+            "pkg:deb/debian/wpewebkit": 299
         },
         "\"apple\":\"security update - catalina\"": {
             "pkg:deb/debian/webkit2gtk": 1,
@@ -2073,12 +2073,12 @@
         },
         "\"apple\":\"tvos\"": {
             "pkg:deb/debian/libxslt": 1,
-            "pkg:deb/debian/webkit2gtk": 322,
-            "pkg:deb/debian/wpewebkit": 231
+            "pkg:deb/debian/webkit2gtk": 323,
+            "pkg:deb/debian/wpewebkit": 232
         },
         "\"apple\":\"visionos\"": {
-            "pkg:deb/debian/webkit2gtk": 188,
-            "pkg:deb/debian/wpewebkit": 188
+            "pkg:deb/debian/webkit2gtk": 191,
+            "pkg:deb/debian/wpewebkit": 191
         },
         "\"apple\":\"watch_os\"": {
             "pkg:deb/debian/webkit2gtk": 1,
@@ -2086,8 +2086,8 @@
         },
         "\"apple\":\"watchos\"": {
             "pkg:deb/debian/libxslt": 1,
-            "pkg:deb/debian/webkit2gtk": 277,
-            "pkg:deb/debian/wpewebkit": 241
+            "pkg:deb/debian/webkit2gtk": 278,
+            "pkg:deb/debian/wpewebkit": 242
         },
         "\"appneta\":\"tcpreplay\"": {
             "pkg:deb/debian/tcpreplay": 6
@@ -2928,7 +2928,7 @@
         },
         "\"canonical\":\"lxd\"": {
             "pkg:deb/debian/incus": 30,
-            "pkg:deb/debian/lxd": 88
+            "pkg:deb/debian/lxd": 110
         },
         "\"canonical\":\"ppp\"": {
             "pkg:deb/debian/ppp": 1
@@ -3501,7 +3501,7 @@
             "pkg:deb/debian/node-dompurify": 35
         },
         "\"curl\":\"curl\"": {
-            "pkg:deb/debian/curl": 98
+            "pkg:deb/debian/curl": 116
         },
         "\"curl\":\"libcurl\"": {
             "pkg:deb/debian/curl": 2
@@ -3700,7 +3700,7 @@
             "pkg:deb/debian/racktables": 1
         },
         "\"deeplook\":\"svglib\"": {
-            "pkg:deb/debian/python-svglib": 2
+            "pkg:deb/debian/python-svglib": 3
         },
         "\"defnull\":\"multipart\"": {
             "pkg:deb/debian/multipart": 1
@@ -4524,7 +4524,7 @@
             "pkg:deb/debian/jackson3-core": 1
         },
         "\"fasterxml\":\"jackson-databind\"": {
-            "pkg:deb/debian/jackson-databind": 30,
+            "pkg:deb/debian/jackson-databind": 31,
             "pkg:deb/debian/libjackson-json-java": 2
         },
         "\"fasterxml\":\"jackson-dataformat-cbor\"": {
@@ -4625,7 +4625,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "\"ffmpeg\":\"ffmpeg\"": {
-            "pkg:deb/debian/ffmpeg": 308
+            "pkg:deb/debian/ffmpeg": 321
         },
         "\"ffuf\":\"ffuf\"": {
             "pkg:deb/debian/ffuf": 1
@@ -14669,7 +14669,7 @@
             "pkg:deb/debian/pgrouting": 1
         },
         "\"phaag\":\"nfdump\"": {
-            "pkg:deb/debian/nfdump": 1
+            "pkg:deb/debian/nfdump": 5
         },
         "\"philip hazel\":\"sdop\"": {
             "pkg:deb/debian/sdop": 1
@@ -20182,7 +20182,7 @@
             "pkg:deb/debian/vifm": 2
         },
         "\"vim\":\"vim\"": {
-            "pkg:deb/debian/vim": 76
+            "pkg:deb/debian/vim": 80
         },
         "\"vim\":\"vim/vim\"": {
             "pkg:deb/debian/vim": 159
@@ -20362,11 +20362,11 @@
         },
         "\"webkit\":\"webkit\"": {
             "pkg:deb/debian/webkit2gtk": 5,
-            "pkg:deb/debian/wpewebkit": 3
+            "pkg:deb/debian/wpewebkit": 5
         },
         "\"webkitgtk\":\"webkitgtk\"": {
             "pkg:deb/debian/webkit2gtk": 5,
-            "pkg:deb/debian/wpewebkit": 3
+            "pkg:deb/debian/wpewebkit": 5
         },
         "\"webkitgtk+\":\"webkitgtk+\"": {
             "pkg:deb/debian/webkitgtk": 1
@@ -20415,7 +20415,7 @@
             "pkg:deb/debian/node-ws": 5
         },
         "\"weechat\":\"weechat\"": {
-            "pkg:deb/debian/weechat": 3
+            "pkg:deb/debian/weechat": 4
         },
         "\"wekan team\":\"wekan\"": {
             "pkg:deb/debian/wekan": 1
@@ -22189,7 +22189,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "cpe:2.3:a:ffmpeg:ffmpeg:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/ffmpeg": 261
+            "pkg:deb/debian/ffmpeg": 274
         },
         "cpe:2.3:a:filezilla-project:filezilla_client:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/filezilla": 1
@@ -25186,7 +25186,7 @@
             "pkg:deb/debian/duktape": 1
         },
         "cpe:2.3:a:svglib_project:svglib:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/python-svglib": 1
+            "pkg:deb/debian/python-svglib": 2
         },
         "cpe:2.3:a:swftools:swftools:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/swftools": 5
@@ -26157,7 +26157,7 @@
             "pkg:deb/debian/dnsmasq": 14
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"dogtag-pki\"": {
-            "pkg:deb/debian/dogtag-pki": 9
+            "pkg:deb/debian/dogtag-pki": 12
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"dovecot\"": {
             "pkg:deb/debian/dovecot": 7
@@ -27387,7 +27387,7 @@
             "pkg:deb/debian/shadow": 3
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"shim\"": {
-            "pkg:deb/debian/shim": 6
+            "pkg:deb/debian/shim": 7
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"shim-signed\"": {
             "pkg:deb/debian/shim": 7
@@ -28199,7 +28199,7 @@
         },
         "\"https://canonical.com/lxd\":\"lxd\"": {
             "pkg:deb/debian/incus": 2,
-            "pkg:deb/debian/lxd": 5
+            "pkg:deb/debian/lxd": 25
         },
         "\"https://catalog.redhat.com/software/containers/\":\"aom-main\"": {
             "pkg:deb/debian/aom": 4
@@ -28659,6 +28659,9 @@
         },
         "\"https://cpan.org/modules\":\"Net-SAML2\"": {
             "pkg:deb/debian/znuny": 3
+        },
+        "\"https://cpan.org/modules\":\"Net-SSLeay\"": {
+            "pkg:deb/debian/libnet-ssleay-perl": 1
         },
         "\"https://cpan.org/modules\":\"Net-Server\"": {
             "pkg:deb/debian/libnet-server-perl": 18
@@ -31505,11 +31508,11 @@
         },
         "\"https://webkit.org/\":\"webkit\"": {
             "pkg:deb/debian/webkit2gtk": 4,
-            "pkg:deb/debian/wpewebkit": 2
+            "pkg:deb/debian/wpewebkit": 4
         },
         "\"https://webkitgtk.org/\":\"webkitgtk\"": {
             "pkg:deb/debian/webkit2gtk": 4,
-            "pkg:deb/debian/wpewebkit": 2
+            "pkg:deb/debian/wpewebkit": 4
         },
         "\"https://wordpress.org/plugins\":\"gutenberg\"": {
             "pkg:deb/debian/wordpress": 1
@@ -32108,6 +32111,9 @@
         "pkg:cpan/Net-OAuth": {
             "pkg:deb/debian/libnet-oauth-perl": 4
         },
+        "pkg:cpan/Net-SSLeay": {
+            "pkg:deb/debian/libnet-ssleay-perl": 1
+        },
         "pkg:cpan/Net-Server": {
             "pkg:deb/debian/libnet-server-perl": 18
         },
@@ -32521,7 +32527,7 @@
             "pkg:deb/debian/elixir-ex-aws": 1
         },
         "pkg:github/ffmpeg/ffmpeg": {
-            "pkg:deb/debian/ffmpeg": 201
+            "pkg:deb/debian/ffmpeg": 214
         },
         "pkg:github/fltk/fltk": {
             "pkg:deb/debian/fltk1.1": 3,
@@ -34035,7 +34041,7 @@
             "pkg:deb/debian/strawberry-graphql": 1
         },
         "pkg:pypi/svglib": {
-            "pkg:deb/debian/python-svglib": 1
+            "pkg:deb/debian/python-svglib": 2
         },
         "pkg:pypi/tablib": {
             "pkg:deb/debian/python-tablib": 2
