@@ -2352,6 +2352,18 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/buildbot": {
+        "VendorProductIDs": [
+            "\"buildbot\":\"buildbot\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:buildbot:buildbot:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/buildbot"
+        ]
+    },
     "pkg:deb/debian/buildstream": {
         "VendorProductIDs": [
             "\"apache software foundation\":\"apache buildstream\""
@@ -2408,7 +2420,8 @@
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"busybox\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"busybox-main\"",
-            "\"https://catalog.redhat.com/software/containers/\":\"busybox-main\""
+            "\"https://catalog.redhat.com/software/containers/\":\"busybox-main\"",
+            "\"https://git.busybox.net/busybox/\":\"busybox\""
         ],
         "PackageURLs": null
     },
@@ -3744,7 +3757,6 @@
     },
     "pkg:deb/debian/cups-filters": {
         "VendorProductIDs": [
-            "\"cups\":\"cups\"",
             "\"openprinting\":\"cups\"",
             "\"openprinting\":\"cups-browsed\"",
             "\"openprinting\":\"cups-filters\"",
@@ -3752,7 +3764,6 @@
             "\"openprinting\":\"libppd\""
         ],
         "CPEs": [
-            "cpe:2.3:a:cups:cups:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:openprinting:cups:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:openprinting:libcupsfilters:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:openprinting:libppd:*:*:*:*:*:*:*:*"
@@ -6802,6 +6813,16 @@
         ],
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/galpy": {
+        "VendorProductIDs": [
+            "\"jobovy\":\"galpy\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/galpy"
+        ]
     },
     "pkg:deb/debian/gambas2": {
         "VendorProductIDs": [
@@ -11387,6 +11408,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/iceoryx": {
+        "VendorProductIDs": [
+            "\"eclipse foundation\":\"eclipse iceoryx™\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/icinga-php-library": {
         "VendorProductIDs": [
             "\"icinga\":\"ipl-web\""
@@ -13361,8 +13390,17 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/knot": {
+        "VendorProductIDs": [
+            "\"cz.nic\":\"knot dns\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/knot-resolver": {
         "VendorProductIDs": [
+            "\"cz.nic\":\"knot resolver\"",
             "\"cz.nic\":\"knot-resolver\"",
             "\"n/a\":\"knot-resolver\"",
             "\"nic\":\"knot resolver\"",
@@ -14057,6 +14095,16 @@
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:github/cacalabs/libcaca"
+        ]
+    },
+    "pkg:deb/debian/libcache-cache-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"Cache-Cache\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/Cache-Cache"
         ]
     },
     "pkg:deb/debian/libcap2": {
@@ -18380,6 +18428,18 @@
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:github/ggml-org/llama.cpp"
+        ]
+    },
+    "pkg:deb/debian/lldap": {
+        "VendorProductIDs": [
+            "\"lldap\":\"lldap\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:lldap:lldap:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/lldap/lldap"
         ]
     },
     "pkg:deb/debian/lldpad": {
@@ -23222,6 +23282,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/nomarch": {
+        "VendorProductIDs": [
+            "\"russell marks\":\"nomarch\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:deb/debian/nomarch"
+        ]
+    },
     "pkg:deb/debian/nordvpn": {
         "VendorProductIDs": [
             "\"nordvpn\":\"nordvpn\""
@@ -25867,6 +25937,16 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/pappl": {
+        "VendorProductIDs": [
+            "\"michaelrsweet\":\"pappl\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/michaelrsweet/pappl"
+        ]
     },
     "pkg:deb/debian/paramiko": {
         "VendorProductIDs": [
@@ -30066,6 +30146,16 @@
         ],
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/python3-onelogin-saml2": {
+        "VendorProductIDs": [
+            "\"saml-toolkits\":\"python3-saml\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/python3-saml"
+        ]
     },
     "pkg:deb/debian/python3.10": {
         "VendorProductIDs": [
@@ -36980,23 +37070,47 @@
             "cpe:2.3:a:redhat:support_for_springboot:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"camel-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"camel-undertow-spring-security\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"camel-undertow-spring-security-starter\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"camel-undertow-starter\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"cxf-rt-transports-http-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"cxf-systests-rs-sse-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"cxf-systests-transport-undertow\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"eap7-undertow\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"eap7-undertow-jastow\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"eap8-jbossws-jaxws-undertow-httpspi\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"eap8-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"jbossws-cxf-transports-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-pax-web-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-undertow-adapter\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-undertow-adapter-spi\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"pax-web-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"pax-web-undertow-websocket\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"quarkus-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"quarkus-undertow-deployment\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"quarkus-undertow-spi\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"spring-boot-starter-undertow\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"undertow\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"undertow-core\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"undertow-parent\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"undertow-servlet\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"undertow-websockets-jsr\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"wildfly-camel-cxf-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"wildfly-camel-subsystem-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"wildfly-clustering-web-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"wildfly-mod_cluster-undertow\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"wildfly-undertow\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"eap74-els-openjdk11-openshift-rhel8/eap74-els-openjdk11-openshift-rhel8\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"eap74-els-openjdk17-openshift-rhel8/eap74-els-openjdk17-openshift-rhel8\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"eap74-els-openjdk8-openshift-rhel8/eap74-els-openjdk8-openshift-rhel8\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"io.undertow/undertow-core\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jastow\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jaxws-undertow-httpspi\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jboss-eap-7/eap74-els-openjdk11-openshift-rhel8\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jboss-eap-7/eap74-els-openjdk17-openshift-rhel8\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jboss-eap-7/eap74-els-openjdk8-openshift-rhel8\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"jbossws-cxf-transports-undertow\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"org.jberet-jberet-parent\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"org.jboss.eap-jboss-eap-xp\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"undertow\"",
@@ -37004,9 +37118,15 @@
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"undertow-core-2.3.10.Final.jar\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"undertow-core-2.3.18.Final.jar\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"undertow-core-2.3.23.SP3-redhat-00001.jar\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"undertow-js\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"undertow-parent\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"undertow-server\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"undertow-server-servlet\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"undertow-servlet\"",
             "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"undertow-websockets-jsr\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"wildfly-clustering-web-undertow\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"wildfly-mod_cluster-undertow\"",
+            "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"wildfly-undertow\"",
             "\"https://github.com/undertow-io/undertow\":\"io.undertow:undertow-core\"",
             "\"https://github.com/undertow-io/undertow\":\"undertow\"",
             "\"https://github.com/undertow-io/undertow/\":\"undertow\""
@@ -38255,6 +38375,7 @@
         "PackageIDs": [
             "\"https://github.com/wolfSSL/wolfssl\":\"wolfSSL\"",
             "\"https://github.com/wolfSSL/wolfssl\":\"wolfssl\"",
+            "\"https://github.com/wolfSSL/wolfssl/releases\":\"wolfssl\"",
             "\"https://www.wolfssl.com/download\":\"wolfssl\"",
             "\"https://www.wolfssl.com/download/\":\"wolfSSL\"",
             "\"https://www.wolfssl.com/download/\":\"wolfssl\""
