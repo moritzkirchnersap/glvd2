@@ -3534,7 +3534,7 @@
             "pkg:deb/debian/cyrus-sasl2": 1
         },
         "\"cz.nic\":\"knot dns\"": {
-            "pkg:deb/debian/knot": 1
+            "pkg:deb/debian/knot": 4
         },
         "\"cz.nic\":\"knot resolver\"": {
             "pkg:deb/debian/knot-resolver": 1
@@ -4784,7 +4784,7 @@
             "pkg:deb/debian/foreman": 1
         },
         "\"forgejo\":\"forgejo\"": {
-            "pkg:deb/debian/forgejo": 9
+            "pkg:deb/debian/forgejo": 11
         },
         "\"form-data\":\"form-data\"": {
             "pkg:deb/debian/node-form-data": 2
@@ -8634,7 +8634,7 @@
             "pkg:deb/debian/lnd": 1
         },
         "\"lighttpd\":\"lighttpd\"": {
-            "pkg:deb/debian/lighttpd": 2
+            "pkg:deb/debian/lighttpd": 3
         },
         "\"lilo\":\"lilo\"": {
             "pkg:deb/debian/lilo": 1
@@ -8692,7 +8692,7 @@
             "pkg:deb/debian/xen": 4
         },
         "\"linux\":\"linux_kernel\"": {
-            "pkg:deb/debian/linux": 166
+            "pkg:deb/debian/linux": 165
         },
         "\"linux\":\"ofono\"": {
             "pkg:deb/debian/ofono": 2
@@ -8938,6 +8938,9 @@
         },
         "\"markedjs\":\"marked\"": {
             "pkg:deb/debian/node-marked": 4
+        },
+        "\"markokr\":\"rarfile\"": {
+            "pkg:deb/debian/python-rarfile": 1
         },
         "\"markstos\":\"cgi::session::id::md5\"": {
             "pkg:deb/debian/libcgi-session-perl": 1
@@ -9654,6 +9657,9 @@
             "pkg:deb/debian/mongo-java-driver": 6
         },
         "\"mongodb\":\"java_driver\"": {
+            "pkg:deb/debian/mongo-java-driver": 1
+        },
+        "\"mongodb\":\"jave driver\"": {
             "pkg:deb/debian/mongo-java-driver": 1
         },
         "\"mongodb\":\"libmongocrypt driver\"": {
@@ -14617,7 +14623,7 @@
             "pkg:deb/debian/pdfsam": 5
         },
         "\"pdm-project\":\"pdm\"": {
-            "pkg:deb/debian/pdm": 5
+            "pkg:deb/debian/pdm": 6
         },
         "\"peazip\":\"peazip\"": {
             "pkg:deb/debian/peazip": 5
@@ -14705,7 +14711,7 @@
             "pkg:deb/debian/pgrouting": 1
         },
         "\"phaag\":\"nfdump\"": {
-            "pkg:deb/debian/nfdump": 5
+            "pkg:deb/debian/nfdump": 9
         },
         "\"philip hazel\":\"sdop\"": {
             "pkg:deb/debian/sdop": 1
@@ -16293,7 +16299,7 @@
             "pkg:deb/debian/arm-trusted-firmware": 4
         },
         "\"reportlab\":\"reportlab\"": {
-            "pkg:deb/debian/python-reportlab": 3
+            "pkg:deb/debian/python-reportlab": 4
         },
         "\"request_project\":\"request\"": {
             "pkg:deb/debian/requests": 1
@@ -16681,7 +16687,7 @@
         "\"samba\":\"samba\"": {
             "pkg:deb/debian/cifs-utils": 1,
             "pkg:deb/debian/heimdal": 2,
-            "pkg:deb/debian/samba": 30
+            "pkg:deb/debian/samba": 32
         },
         "\"samba\":\"talloc\"": {
             "pkg:deb/debian/samba": 1
@@ -16894,6 +16900,9 @@
         },
         "\"shopify\":\"shopify.ruby-lsp\"": {
             "pkg:deb/debian/ruby-ruby-lsp": 1
+        },
+        "\"shrinerb\":\"shrine\"": {
+            "pkg:deb/debian/ruby-shrine": 1
         },
         "\"sidekiq\":\"sidekiq\"": {
             "pkg:deb/debian/ruby-sidekiq": 1
@@ -18917,7 +18926,7 @@
             "pkg:deb/debian/syscp": 1
         },
         "\"syslog-ng\":\"syslog-ng\"": {
-            "pkg:deb/debian/syslog-ng": 2
+            "pkg:deb/debian/syslog-ng": 3
         },
         "\"sysown\":\"proxysql\"": {
             "pkg:deb/debian/proxysql": 3
@@ -20326,7 +20335,7 @@
             "pkg:deb/debian/vtk9": 6
         },
         "\"w1.fi\":\"hostapd\"": {
-            "pkg:deb/debian/wpa": 2
+            "pkg:deb/debian/wpa": 9
         },
         "\"w1.fi\":\"wpa_supplicant\"": {
             "pkg:deb/debian/wpa": 3
@@ -22279,7 +22288,7 @@
             "pkg:deb/debian/fontforge": 1
         },
         "cpe:2.3:a:forgejo:forgejo:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/forgejo": 10
+            "pkg:deb/debian/forgejo": 12
         },
         "cpe:2.3:a:fort_validator_project:fort_validator:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/fort-validator": 4
@@ -23113,6 +23122,9 @@
         "cpe:2.3:a:kludex:python-multipart:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/python-multipart": 1
         },
+        "cpe:2.3:a:knot-dns:knot_dns:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/knot": 3
+        },
         "cpe:2.3:a:koha-community:koha_library_software:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/koha": 2
         },
@@ -23322,7 +23334,7 @@
             "pkg:deb/debian/lnd": 1
         },
         "cpe:2.3:a:lighttpd:lighttpd:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/lighttpd": 2
+            "pkg:deb/debian/lighttpd": 3
         },
         "cpe:2.3:a:limesurvey:limesurvey:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/limesurvey": 16
@@ -24038,6 +24050,9 @@
         },
         "cpe:2.3:a:omniauth:omniauth-saml:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ruby-saml": 1
+        },
+        "cpe:2.3:a:oneidentity:syslog-ng:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/syslog-ng": 1
         },
         "cpe:2.3:a:onelogin:ruby-saml:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ruby-saml": 1
@@ -24929,7 +24944,7 @@
             "pkg:deb/debian/arm-trusted-firmware": 2
         },
         "cpe:2.3:a:reportlab:reportlab:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/python-reportlab": 3
+            "pkg:deb/debian/python-reportlab": 4
         },
         "cpe:2.3:a:request_project:request:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/requests": 1
@@ -25556,7 +25571,7 @@
             "pkg:deb/debian/vsftpd": 2
         },
         "cpe:2.3:a:w1.fi:hostapd:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/wpa": 2
+            "pkg:deb/debian/wpa": 9
         },
         "cpe:2.3:a:w1.fi:wpa_supplicant:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/wpa": 3
@@ -26021,6 +26036,9 @@
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"LibRaw\"": {
             "pkg:deb/debian/libraw": 4
         },
+        "\"https://access.redhat.com/downloads/content/package-browser/\":\"ModemManager\"": {
+            "pkg:deb/debian/modemmanager": 1
+        },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"OpenEXR\"": {
             "pkg:deb/debian/openexr": 9
         },
@@ -26227,7 +26245,7 @@
             "pkg:deb/debian/dhcpcd": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"dnf5\"": {
-            "pkg:deb/debian/dnf5": 1
+            "pkg:deb/debian/dnf5": 3
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"dnsmasq\"": {
             "pkg:deb/debian/dnsmasq": 14
@@ -26533,7 +26551,7 @@
             "pkg:deb/debian/icu": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"iperf3\"": {
-            "pkg:deb/debian/iperf3": 3
+            "pkg:deb/debian/iperf3": 4
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"jackson-core\"": {
             "pkg:deb/debian/jackson-core": 1
@@ -27472,13 +27490,13 @@
             "pkg:deb/debian/rust-sequoia-sq": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"samba\"": {
-            "pkg:deb/debian/samba": 40
+            "pkg:deb/debian/samba": 42
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"samba-winbind\"": {
             "pkg:deb/debian/samba": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"samba4\"": {
-            "pkg:deb/debian/samba": 38
+            "pkg:deb/debian/samba": 40
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"sbc\"": {
             "pkg:deb/debian/sbc": 1
@@ -28369,6 +28387,9 @@
         },
         "\"https://catalog.redhat.com/software/containers/\":\"cups-main\"": {
             "pkg:deb/debian/cups": 5
+        },
+        "\"https://catalog.redhat.com/software/containers/\":\"dbus-broker-main\"": {
+            "pkg:deb/debian/dbus-broker": 1
         },
         "\"https://catalog.redhat.com/software/containers/\":\"dbus-main\"": {
             "pkg:deb/debian/dbus": 3
@@ -29637,7 +29658,7 @@
             "pkg:deb/debian/samba": 1
         },
         "\"https://gitlab.com/samba-team/samba\":\"samba\"": {
-            "pkg:deb/debian/samba": 15
+            "pkg:deb/debian/samba": 17
         },
         "\"https://gitlab.com/samba-team/samba\":\"talloc\"": {
             "pkg:deb/debian/samba": 1
@@ -32430,6 +32451,9 @@
             "pkg:deb/debian/libyang": 1,
             "pkg:deb/debian/libyang2": 1
         },
+        "pkg:github/CZ-NIC/knot": {
+            "pkg:deb/debian/knot": 3
+        },
         "pkg:github/DentonW/DevIL": {
             "pkg:deb/debian/devil": 1
         },
@@ -32897,6 +32921,9 @@
         "pkg:github/libyal/libpff": {
             "pkg:deb/debian/libpff": 1
         },
+        "pkg:github/lighttpd/lighttpd1.4": {
+            "pkg:deb/debian/lighttpd": 1
+        },
         "pkg:github/lldap/lldap": {
             "pkg:deb/debian/lldap": 1
         },
@@ -33169,6 +33196,9 @@
         "pkg:github/syoyo/tinyexr": {
             "pkg:deb/debian/tinyexr": 1
         },
+        "pkg:github/syslog-ng/syslog-ng": {
+            "pkg:deb/debian/syslog-ng": 1
+        },
         "pkg:github/telegramdesktop/tdesktop": {
             "pkg:deb/debian/telegram-desktop": 1
         },
@@ -33258,6 +33288,9 @@
         },
         "pkg:golang/code.gitea.io/gitea": {
             "pkg:deb/debian/gitea": 11
+        },
+        "pkg:golang/forgejo.org": {
+            "pkg:deb/debian/forgejo": 1
         },
         "pkg:golang/github.com/apache/thrift": {
             "pkg:deb/debian/thrift": 5
@@ -34222,7 +34255,7 @@
             "pkg:deb/debian/rembg": 1
         },
         "pkg:pypi/reportlab": {
-            "pkg:deb/debian/python-reportlab": 2
+            "pkg:deb/debian/python-reportlab": 3
         },
         "pkg:pypi/scapy": {
             "pkg:deb/debian/scapy": 2

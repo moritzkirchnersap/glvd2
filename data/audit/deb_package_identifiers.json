@@ -3982,7 +3982,8 @@
         "VendorProductIDs": null,
         "CPEs": null,
         "PackageIDs": [
-            "\"https://access.redhat.com/downloads/content/package-browser/\":\"dbus-broker\""
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"dbus-broker\"",
+            "\"https://catalog.redhat.com/software/containers/\":\"dbus-broker-main\""
         ],
         "PackageURLs": null
     },
@@ -6405,7 +6406,9 @@
             "cpe:2.3:a:forgejo:forgejo:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:golang/forgejo.org"
+        ]
     },
     "pkg:deb/debian/fort-validator": {
         "VendorProductIDs": [
@@ -13394,9 +13397,13 @@
         "VendorProductIDs": [
             "\"cz.nic\":\"knot dns\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:knot-dns:knot_dns:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/CZ-NIC/knot"
+        ]
     },
     "pkg:deb/debian/knot-resolver": {
         "VendorProductIDs": [
@@ -18020,7 +18027,9 @@
             "cpe:2.3:a:lighttpd:lighttpd:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/lighttpd/lighttpd1.4"
+        ]
     },
     "pkg:deb/debian/lilo": {
         "VendorProductIDs": [
@@ -19769,6 +19778,7 @@
         ],
         "CPEs": null,
         "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"ModemManager\"",
             "\"https://gitlab.freedesktop.org/mobile-broadband/ModemManager\":\"ModemManager\""
         ],
         "PackageURLs": null
@@ -19886,6 +19896,7 @@
             "\"mongodb inc.\":\"mongodb-driver-sync\"",
             "\"mongodb\":\"java driver\"",
             "\"mongodb\":\"java_driver\"",
+            "\"mongodb\":\"jave driver\"",
             "\"mongodb\":\"org.mongodb:mongodb-crypt maven package\"",
             "\"mongodb\":\"org.mongodb:mongodb-driver-reactivestreams maven package\""
         ],
@@ -29805,6 +29816,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/python-rarfile": {
+        "VendorProductIDs": [
+            "\"markokr\":\"rarfile\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/python-reportlab": {
         "VendorProductIDs": [
             "\"n/a\":\"reportlab\"",
@@ -32497,6 +32516,14 @@
         "VendorProductIDs": [
             "\"github\":\"secure_headers\"",
             "\"twitter\":\"secure_headers\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/ruby-shrine": {
+        "VendorProductIDs": [
+            "\"shrinerb\":\"shrine\""
         ],
         "CPEs": null,
         "PackageIDs": null,
@@ -35793,9 +35820,13 @@
         "VendorProductIDs": [
             "\"syslog-ng\":\"syslog-ng\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:oneidentity:syslog-ng:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/syslog-ng/syslog-ng"
+        ]
     },
     "pkg:deb/debian/sysstat": {
         "VendorProductIDs": [
