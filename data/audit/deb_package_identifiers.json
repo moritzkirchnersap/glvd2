@@ -2423,7 +2423,9 @@
             "\"https://catalog.redhat.com/software/containers/\":\"busybox-main\"",
             "\"https://git.busybox.net/busybox/\":\"busybox\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/vda-linux/busybox_mirror"
+        ]
     },
     "pkg:deb/debian/bwm-ng": {
         "VendorProductIDs": [
@@ -7506,6 +7508,18 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/gitolite3": {
+        "VendorProductIDs": [
+            "\"sitaramc\":\"gitolite\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:gitolite:gitolite:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/sitaramc/gitolite"
+        ]
     },
     "pkg:deb/debian/gitsign": {
         "VendorProductIDs": [
@@ -14367,6 +14381,14 @@
         "CPEs": null,
         "PackageIDs": [
             "\"https://cpan.org/modules\":\"Compress-Raw-Zlib\""
+        ],
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/libcomps": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"libcomps\""
         ],
         "PackageURLs": null
     },
@@ -25359,6 +25381,7 @@
     "pkg:deb/debian/openssl": {
         "VendorProductIDs": [
             "\"n/a\":\"processors supporting simultaneous multi-threading\"",
+            "\"openssl projects\":\"openssl library\"",
             "\"openssl software foundation\":\"openssl\"",
             "\"openssl\":\"openssl\"",
             "\"the openssl project\":\"openssl\""
@@ -26753,9 +26776,13 @@
         "VendorProductIDs": [
             "\"slimphp\":\"slim-psr7\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:slimframework:slim_psr-7:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:composer/slim/psr7"
+        ]
     },
     "pkg:deb/debian/php-symfony-polyfill": {
         "VendorProductIDs": [

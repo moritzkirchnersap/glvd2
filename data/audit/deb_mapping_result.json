@@ -2796,7 +2796,7 @@
             "pkg:deb/debian/libgd-securityimage-perl": 1
         },
         "\"busybox\":\"busybox\"": {
-            "pkg:deb/debian/busybox": 24
+            "pkg:deb/debian/busybox": 26
         },
         "\"byron\":\"gitoxide\"": {
             "pkg:deb/debian/rust-gitoxide": 4,
@@ -8567,7 +8567,7 @@
             "pkg:deb/debian/libvirt": 7
         },
         "\"libvnc\":\"libvncserver\"": {
-            "pkg:deb/debian/libvncserver": 5
+            "pkg:deb/debian/libvncserver": 6
         },
         "\"libwebsockets\":\"libwebsockets\"": {
             "pkg:deb/debian/libwebsockets": 2
@@ -8688,7 +8688,7 @@
             "pkg:deb/debian/linux": 43
         },
         "\"linux\":\"linux\"": {
-            "pkg:deb/debian/linux": 21367,
+            "pkg:deb/debian/linux": 21915,
             "pkg:deb/debian/xen": 4
         },
         "\"linux\":\"linux_kernel\"": {
@@ -14001,6 +14001,9 @@
         "\"opensource\":\"kernel:\"": {
             "pkg:deb/debian/linux": 1
         },
+        "\"openssl projects\":\"openssl library\"": {
+            "pkg:deb/debian/openssl": 3
+        },
         "\"openssl software foundation\":\"openssl\"": {
             "pkg:deb/debian/openssl": 4,
             "pkg:deb/debian/openssl1.0": 4
@@ -14011,7 +14014,7 @@
         "\"openssl\":\"openssl\"": {
             "pkg:deb/debian/edk2": 1,
             "pkg:deb/debian/libtomcrypt": 1,
-            "pkg:deb/debian/openssl": 159,
+            "pkg:deb/debian/openssl": 157,
             "pkg:deb/debian/openssl1.0": 30
         },
         "\"openstack foundation\":\"openstack-cinder\"": {
@@ -18160,6 +18163,9 @@
         "\"sipwise\":\"rtpengine\"": {
             "pkg:deb/debian/rtpengine": 1
         },
+        "\"sitaramc\":\"gitolite\"": {
+            "pkg:deb/debian/gitolite3": 1
+        },
         "\"six apart ltd\":\"movable type series\"": {
             "pkg:deb/debian/movabletype-opensource": 2
         },
@@ -18270,7 +18276,7 @@
             "pkg:deb/debian/php-slim": 1
         },
         "\"slimphp\":\"slim-psr7\"": {
-            "pkg:deb/debian/php-slim-psr7": 1
+            "pkg:deb/debian/php-slim-psr7": 2
         },
         "\"slirp\":\"libslirp\"": {
             "pkg:deb/debian/libslirp": 1,
@@ -20532,7 +20538,7 @@
             "pkg:deb/debian/mediawiki": 1
         },
         "\"wikimedia foundation\":\"mediawiki - abusefilter extension\"": {
-            "pkg:deb/debian/mediawiki": 11
+            "pkg:deb/debian/mediawiki": 12
         },
         "\"wikimedia foundation\":\"mediawiki - campaignevents extension\"": {
             "pkg:deb/debian/mediawiki": 1
@@ -21752,7 +21758,7 @@
             "pkg:deb/debian/buildbot": 1
         },
         "cpe:2.3:a:busybox:busybox:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/busybox": 8
+            "pkg:deb/debian/busybox": 10
         },
         "cpe:2.3:a:byron:gitoxide:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/rust-gitoxide": 4,
@@ -22443,6 +22449,9 @@
             "pkg:deb/debian/gitlab": 501,
             "pkg:deb/debian/ruby3.1": 4,
             "pkg:deb/debian/ruby3.3": 4
+        },
+        "cpe:2.3:a:gitolite:gitolite:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/gitolite3": 1
         },
         "cpe:2.3:a:gitoxidelabs:gitoxide:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/rust-gix": 5,
@@ -23322,7 +23331,7 @@
             "pkg:deb/debian/vips": 9
         },
         "cpe:2.3:a:libvnc_project:libvncserver:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libvncserver": 2
+            "pkg:deb/debian/libvncserver": 3
         },
         "cpe:2.3:a:libyal:libvmdk:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libvmdk": 2
@@ -25152,6 +25161,9 @@
         "cpe:2.3:a:sleuthkit:the_sleuth_kit:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/sleuthkit": 5
         },
+        "cpe:2.3:a:slimframework:slim_psr-7:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/php-slim-psr7": 1
+        },
         "cpe:2.3:a:smartbear:swagger_ui:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/node-swagger-ui": 1,
             "pkg:deb/debian/swagger-ui": 1
@@ -25996,7 +26008,7 @@
             "pkg:deb/debian/linux": 6
         },
         "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/linux": 21359
+            "pkg:deb/debian/linux": 21907
         },
         "cpe:2.3:o:linux_mint:xreader:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/xreader": 2
@@ -26673,6 +26685,9 @@
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"libblockdev\"": {
             "pkg:deb/debian/libblockdev": 2
         },
+        "\"https://access.redhat.com/downloads/content/package-browser/\":\"libcomps\"": {
+            "pkg:deb/debian/libcomps": 1
+        },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"libcupsfilters\"": {
             "pkg:deb/debian/libcupsfilters": 2
         },
@@ -26886,7 +26901,7 @@
             "pkg:deb/debian/nautilus": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"nbdkit\"": {
-            "pkg:deb/debian/nbdkit": 3
+            "pkg:deb/debian/nbdkit": 4
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"netavark\"": {
             "pkg:deb/debian/netavark": 1
@@ -27406,10 +27421,10 @@
             "pkg:deb/debian/pyasn1": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"qemu-kvm\"": {
-            "pkg:deb/debian/qemu": 112
+            "pkg:deb/debian/qemu": 113
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"qemu-kvm-ma\"": {
-            "pkg:deb/debian/qemu": 101
+            "pkg:deb/debian/qemu": 102
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"qemu-kvm-rhev\"": {
             "pkg:deb/debian/qemu": 5
@@ -27548,7 +27563,7 @@
             "pkg:deb/debian/squid": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"sssd\"": {
-            "pkg:deb/debian/sssd": 44
+            "pkg:deb/debian/sssd": 46
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"stunnel\"": {
             "pkg:deb/debian/stunnel": 2
@@ -28392,7 +28407,7 @@
             "pkg:deb/debian/dbus-broker": 1
         },
         "\"https://catalog.redhat.com/software/containers/\":\"dbus-main\"": {
-            "pkg:deb/debian/dbus": 3
+            "pkg:deb/debian/dbus": 6
         },
         "\"https://catalog.redhat.com/software/containers/\":\"dnf5-main\"": {
             "pkg:deb/debian/dnf5": 1
@@ -32107,6 +32122,9 @@
         "pkg:composer/roundcube/roundcubemail": {
             "pkg:deb/debian/roundcube": 1
         },
+        "pkg:composer/slim/psr7": {
+            "pkg:deb/debian/php-slim-psr7": 1
+        },
         "pkg:composer/smarty/smarty": {
             "pkg:deb/debian/smarty3": 1,
             "pkg:deb/debian/smarty4": 1
@@ -32495,7 +32513,7 @@
             "pkg:deb/debian/libraw": 2
         },
         "pkg:github/LibVNC/libvncserver": {
-            "pkg:deb/debian/libvncserver": 2
+            "pkg:deb/debian/libvncserver": 3
         },
         "pkg:github/LibreCAD/LibreCAD": {
             "pkg:deb/debian/librecad": 4
@@ -33163,6 +33181,9 @@
         "pkg:github/signalwire/freeswitch": {
             "pkg:deb/debian/freeswitch": 1
         },
+        "pkg:github/sitaramc/gitolite": {
+            "pkg:deb/debian/gitolite3": 1
+        },
         "pkg:github/sleuthkit/sleuthkit": {
             "pkg:deb/debian/sleuthkit": 2
         },
@@ -33237,6 +33258,9 @@
         },
         "pkg:github/vbwagner/catdoc": {
             "pkg:deb/debian/catdoc": 2
+        },
+        "pkg:github/vda-linux/busybox_mirror": {
+            "pkg:deb/debian/busybox": 2
         },
         "pkg:github/videolan/vlc": {
             "pkg:deb/debian/vlc": 2
