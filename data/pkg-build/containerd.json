@@ -96,6 +96,22 @@
         "upstream_version": "2.3.7"
       }
     },
+    "2.3.8-0gl0~bp1877": {
+      "pkg_name": "containerd",
+      "version": "2.3.8-0gl0~bp1877",
+      "purl": "pkg:deb/gardenlinux/containerd",
+      "repo": "package-containerd",
+      "commit": "6b377fbde8c22a81f6164ee65476613a50b09dea",
+      "provenance": "patched-from-debian",
+      "signals": {
+        "built_by_gl": true,
+        "apt_src": false,
+        "salsa_src": true,
+        "upstream_src": true,
+        "has_patches": true,
+        "upstream_version": "2.3.8"
+      }
+    },
     "2.3.8-0gl3~bp2150": {
       "pkg_name": "containerd",
       "version": "2.3.8-0gl3~bp2150",

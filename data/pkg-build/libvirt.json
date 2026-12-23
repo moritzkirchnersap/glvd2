@@ -44,6 +44,22 @@
         "upstream_version": "12.7.0"
       }
     },
+    "12.7.0+2612011-1gl0~bp1877": {
+      "pkg_name": "libvirt",
+      "version": "12.7.0+2612011-1gl0~bp1877",
+      "purl": "pkg:deb/gardenlinux/libvirt",
+      "repo": "package-libvirt",
+      "commit": "e0d8e81081c32a7b4041582d5865269324a33f0a",
+      "provenance": "patched-from-debian",
+      "signals": {
+        "built_by_gl": true,
+        "apt_src": false,
+        "salsa_src": true,
+        "upstream_src": true,
+        "has_patches": true,
+        "upstream_version": "12.7.0"
+      }
+    },
     "12.7.0+2612011-1gl0~bp2150": {
       "pkg_name": "libvirt",
       "version": "12.7.0+2612011-1gl0~bp2150",
