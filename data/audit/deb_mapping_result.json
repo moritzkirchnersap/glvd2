@@ -2796,7 +2796,7 @@
             "pkg:deb/debian/libgd-securityimage-perl": 1
         },
         "\"busybox\":\"busybox\"": {
-            "pkg:deb/debian/busybox": 26
+            "pkg:deb/debian/busybox": 32
         },
         "\"byron\":\"gitoxide\"": {
             "pkg:deb/debian/rust-gitoxide": 4,
@@ -4784,7 +4784,7 @@
             "pkg:deb/debian/foreman": 1
         },
         "\"forgejo\":\"forgejo\"": {
-            "pkg:deb/debian/forgejo": 11
+            "pkg:deb/debian/forgejo": 12
         },
         "\"form-data\":\"form-data\"": {
             "pkg:deb/debian/node-form-data": 2
@@ -5016,7 +5016,7 @@
         },
         "\"ggml-org\":\"llama.cpp\"": {
             "pkg:deb/debian/ggml": 1,
-            "pkg:deb/debian/llama.cpp": 42
+            "pkg:deb/debian/llama.cpp": 43
         },
         "\"ggml-org\":\"whisper.cpp\"": {
             "pkg:deb/debian/whisper.cpp": 6
@@ -5351,7 +5351,7 @@
             "pkg:deb/debian/libgsf": 3
         },
         "\"gnome\":\"libgxps\"": {
-            "pkg:deb/debian/libgxps": 1
+            "pkg:deb/debian/libgxps": 3
         },
         "\"gnome\":\"librest\"": {
             "pkg:deb/debian/librest": 1
@@ -6546,7 +6546,7 @@
             "pkg:deb/debian/snipe-it": 1
         },
         "\"grpc\":\"grpc\"": {
-            "pkg:deb/debian/grpc": 5
+            "pkg:deb/debian/grpc": 3
         },
         "\"grpc\":\"grpc-c++\"": {
             "pkg:deb/debian/grpc": 1
@@ -6773,7 +6773,7 @@
             "pkg:deb/debian/srt": 2
         },
         "\"haiwen\":\"seafile-server\"": {
-            "pkg:deb/debian/seafile-server": 2
+            "pkg:deb/debian/seafile-server": 3
         },
         "\"halfgaar\":\"flashmq\"": {
             "pkg:deb/debian/flashmq": 3
@@ -12871,7 +12871,7 @@
             "pkg:deb/debian/nltk": 66
         },
         "\"nltk\":\"nltk/nltk\"": {
-            "pkg:deb/debian/nltk": 11
+            "pkg:deb/debian/nltk": 14
         },
         "\"nm-l2tp\":\"networkmanager-l2tp\"": {
             "pkg:deb/debian/network-manager-l2tp": 2
@@ -14717,7 +14717,7 @@
             "pkg:deb/debian/pgrouting": 1
         },
         "\"phaag\":\"nfdump\"": {
-            "pkg:deb/debian/nfdump": 9
+            "pkg:deb/debian/nfdump": 12
         },
         "\"philip hazel\":\"sdop\"": {
             "pkg:deb/debian/sdop": 1
@@ -22297,7 +22297,7 @@
             "pkg:deb/debian/fontforge": 1
         },
         "cpe:2.3:a:forgejo:forgejo:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/forgejo": 12
+            "pkg:deb/debian/forgejo": 13
         },
         "cpe:2.3:a:fort_validator_project:fort_validator:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/fort-validator": 4
@@ -22399,7 +22399,7 @@
             "pkg:deb/debian/whisper.cpp": 5
         },
         "cpe:2.3:a:ggml:llama.cpp:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/llama.cpp": 23
+            "pkg:deb/debian/llama.cpp": 24
         },
         "cpe:2.3:a:ghost:ghost:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ghost": 49
@@ -22506,7 +22506,7 @@
             "pkg:deb/debian/libgsf": 3
         },
         "cpe:2.3:a:gnome:libgxps:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libgxps": 1
+            "pkg:deb/debian/libgxps": 3
         },
         "cpe:2.3:a:gnome:libsoup:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libsoup2.4": 3,
@@ -22761,7 +22761,7 @@
             "pkg:deb/debian/grocy": 3
         },
         "cpe:2.3:a:grpc:grpc:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/grpc": 5
+            "pkg:deb/debian/grpc": 3
         },
         "cpe:2.3:a:gstreamer:good_plug-ins:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/gst-plugins-good1.0": 2
@@ -25117,7 +25117,7 @@
             "pkg:deb/debian/scylladb": 1
         },
         "cpe:2.3:a:seafile:seafile_server:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/seafile-server": 1
+            "pkg:deb/debian/seafile-server": 2
         },
         "cpe:2.3:a:seaweedfs:seaweedfs:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/seaweedfs": 4
@@ -26245,7 +26245,7 @@
             "pkg:deb/debian/dash": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"dbus\"": {
-            "pkg:deb/debian/dbus": 6
+            "pkg:deb/debian/dbus": 7
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"dbus-broker\"": {
             "pkg:deb/debian/dbus-broker": 1
@@ -26338,7 +26338,7 @@
             "pkg:deb/debian/efivar": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"emacs\"": {
-            "pkg:deb/debian/emacs": 5
+            "pkg:deb/debian/emacs": 6
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"environment-modules\"": {
             "pkg:deb/debian/modules": 1
@@ -26506,7 +26506,7 @@
             "pkg:deb/debian/gimp": 22
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"glib-networking\"": {
-            "pkg:deb/debian/glib-networking": 5
+            "pkg:deb/debian/glib-networking": 6
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"glibc\"": {
             "pkg:deb/debian/glibc": 9
@@ -27530,6 +27530,9 @@
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"shim-unsigned-x64\"": {
             "pkg:deb/debian/shim": 6
+        },
+        "\"https://access.redhat.com/downloads/content/package-browser/\":\"snappy-java\"": {
+            "pkg:deb/debian/snappy-java": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"sos\"": {
             "pkg:deb/debian/sos": 1
@@ -28802,11 +28805,14 @@
         "\"https://cpan.org/modules\":\"JavaScript-Minifier-XS\"": {
             "pkg:deb/debian/libjavascript-minifier-xs-perl": 2
         },
+        "\"https://cpan.org/modules\":\"Lemonldap-NG-Common\"": {
+            "pkg:deb/debian/lemonldap-ng": 1
+        },
         "\"https://cpan.org/modules\":\"Lemonldap-NG-Handler\"": {
             "pkg:deb/debian/lemonldap-ng": 1
         },
         "\"https://cpan.org/modules\":\"Lemonldap-NG-Portal\"": {
-            "pkg:deb/debian/lemonldap-ng": 3
+            "pkg:deb/debian/lemonldap-ng": 13
         },
         "\"https://cpan.org/modules\":\"List-SomeUtils-XS\"": {
             "pkg:deb/debian/liblist-someutils-xs-perl": 1
@@ -29024,7 +29030,7 @@
             "pkg:deb/debian/gleam": 6
         },
         "\"https://git.busybox.net/busybox/\":\"busybox\"": {
-            "pkg:deb/debian/busybox": 1
+            "pkg:deb/debian/busybox": 7
         },
         "\"https://git.dpdk.org/dpdk-stable/\":\"dpdk\"": {
             "pkg:deb/debian/dpdk": 1
@@ -32298,11 +32304,14 @@
         "pkg:cpan/JSON-XS": {
             "pkg:deb/debian/libjson-xs-perl": 7
         },
+        "pkg:cpan/Lemonldap-NG-Common": {
+            "pkg:deb/debian/lemonldap-ng": 1
+        },
         "pkg:cpan/Lemonldap-NG-Handler": {
             "pkg:deb/debian/lemonldap-ng": 1
         },
         "pkg:cpan/Lemonldap-NG-Portal": {
-            "pkg:deb/debian/lemonldap-ng": 3
+            "pkg:deb/debian/lemonldap-ng": 13
         },
         "pkg:cpan/MIME-tools": {
             "pkg:deb/debian/libmime-tools-perl": 10
@@ -32792,7 +32801,7 @@
             "pkg:deb/debian/geany": 1
         },
         "pkg:github/ggml-org/llama.cpp": {
-            "pkg:deb/debian/llama.cpp": 13
+            "pkg:deb/debian/llama.cpp": 14
         },
         "pkg:github/giuspen/cherrytree": {
             "pkg:deb/debian/cherrytree": 2
@@ -32822,7 +32831,7 @@
             "pkg:deb/debian/dsniff": 1
         },
         "pkg:github/haiwen/seafile-server": {
-            "pkg:deb/debian/seafile-server": 1
+            "pkg:deb/debian/seafile-server": 2
         },
         "pkg:github/haproxy/haproxy": {
             "pkg:deb/debian/haproxy": 2
@@ -33326,7 +33335,7 @@
             "pkg:deb/debian/gitea": 11
         },
         "pkg:golang/forgejo.org": {
-            "pkg:deb/debian/forgejo": 1
+            "pkg:deb/debian/forgejo": 2
         },
         "pkg:golang/github.com/apache/thrift": {
             "pkg:deb/debian/thrift": 5

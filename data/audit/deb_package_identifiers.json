@@ -13726,10 +13726,12 @@
             "cpe:2.3:a:lemonldap-ng:lemonldap\\:\\:ng:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": [
+            "\"https://cpan.org/modules\":\"Lemonldap-NG-Common\"",
             "\"https://cpan.org/modules\":\"Lemonldap-NG-Handler\"",
             "\"https://cpan.org/modules\":\"Lemonldap-NG-Portal\""
         ],
         "PackageURLs": [
+            "pkg:cpan/Lemonldap-NG-Common",
             "pkg:cpan/Lemonldap-NG-Handler",
             "pkg:cpan/Lemonldap-NG-Portal"
         ]
@@ -34907,7 +34909,9 @@
         "CPEs": [
             "cpe:2.3:a:xerial:snappy-java:*:*:*:*:*:*:*:*"
         ],
-        "PackageIDs": null,
+        "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"snappy-java\""
+        ],
         "PackageURLs": [
             "pkg:maven/org.xerial.snappy/snappy-java"
         ]
