@@ -10903,7 +10903,9 @@
         ],
         "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/Hamlib/Hamlib"
+        ]
     },
     "pkg:deb/debian/haproxy": {
         "VendorProductIDs": [
@@ -14254,6 +14256,16 @@
             "pkg:github/mackron/dr_libs"
         ]
     },
+    "pkg:deb/debian/libchi-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"CHI\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/CHI"
+        ]
+    },
     "pkg:deb/debian/libclamunrar": {
         "VendorProductIDs": [
             "\"cisco\":\"clamav\"",
@@ -14385,7 +14397,9 @@
         "PackageURLs": null
     },
     "pkg:deb/debian/libcomps": {
-        "VendorProductIDs": null,
+        "VendorProductIDs": [
+            "\"libcomps\":\"libcomps\""
+        ],
         "CPEs": null,
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"libcomps\""
@@ -21685,13 +21699,9 @@
         "VendorProductIDs": [
             "\"kpdecker\":\"jsdiff\""
         ],
-        "CPEs": [
-            "cpe:2.3:a:kpdecker:jsdiff:*:*:*:*:*:*:*:*"
-        ],
+        "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": [
-            "pkg:npm/diff"
-        ]
+        "PackageURLs": null
     },
     "pkg:deb/debian/node-dompurify": {
         "VendorProductIDs": [
@@ -29642,7 +29652,8 @@
         "PackageIDs": [
             "\"https://github.com/Kludex/python-multipart\":\"python-multipart\"",
             "\"https://github.com/encode/starlette\":\"startlette\"",
-            "\"https://github.com/tiangolo/fastapi\":\"fastapi\""
+            "\"https://github.com/tiangolo/fastapi\":\"fastapi\"",
+            "\"https://pypi.org\":\"python-multipart\""
         ],
         "PackageURLs": null
     },

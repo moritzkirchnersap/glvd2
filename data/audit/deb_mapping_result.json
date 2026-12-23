@@ -5533,7 +5533,7 @@
             "pkg:deb/debian/autogen": 1
         },
         "\"gnu\":\"libredwg\"": {
-            "pkg:deb/debian/libredwg": 15
+            "pkg:deb/debian/libredwg": 16
         },
         "\"gnu\":\"m4\"": {
             "pkg:deb/debian/m4": 1
@@ -6779,7 +6779,7 @@
             "pkg:deb/debian/flashmq": 3
         },
         "\"hamlib\":\"hamlib\"": {
-            "pkg:deb/debian/hamlib": 1
+            "pkg:deb/debian/hamlib": 4
         },
         "\"handlebars-lang\":\"handlebars.js\"": {
             "pkg:deb/debian/node-handlebars": 9
@@ -8134,7 +8134,7 @@
             "pkg:deb/debian/klibc": 1
         },
         "\"kludex\":\"python-multipart\"": {
-            "pkg:deb/debian/python-multipart": 9
+            "pkg:deb/debian/python-multipart": 12
         },
         "\"kludex\":\"starlette\"": {
             "pkg:deb/debian/starlette": 9
@@ -8189,7 +8189,7 @@
             "pkg:deb/debian/weasyprint": 5
         },
         "\"kpdecker\":\"jsdiff\"": {
-            "pkg:deb/debian/node-diff": 2
+            "pkg:deb/debian/node-diff": 1
         },
         "\"kriszyp\":\"kriszyp/json-schema\"": {
             "pkg:deb/debian/node-json-schema": 1
@@ -8359,7 +8359,7 @@
             "pkg:deb/debian/libapache2-mod-ruid2": 1
         },
         "\"libarchive\":\"libarchive\"": {
-            "pkg:deb/debian/libarchive": 6
+            "pkg:deb/debian/libarchive": 7
         },
         "\"libass\":\"libass\"": {
             "pkg:deb/debian/libass": 2
@@ -8377,6 +8377,9 @@
             "pkg:deb/debian/libcoap": 3,
             "pkg:deb/debian/libcoap2": 3,
             "pkg:deb/debian/libcoap3": 5
+        },
+        "\"libcomps\":\"libcomps\"": {
+            "pkg:deb/debian/libcomps": 1
         },
         "\"libcsp\":\"libcsp\"": {
             "pkg:deb/debian/libscp": 1
@@ -8688,7 +8691,7 @@
             "pkg:deb/debian/linux": 43
         },
         "\"linux\":\"linux\"": {
-            "pkg:deb/debian/linux": 21915,
+            "pkg:deb/debian/linux": 21919,
             "pkg:deb/debian/xen": 4
         },
         "\"linux\":\"linux_kernel\"": {
@@ -22565,7 +22568,7 @@
             "pkg:deb/debian/libidn": 1
         },
         "cpe:2.3:a:gnu:libredwg:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libredwg": 15
+            "pkg:deb/debian/libredwg": 16
         },
         "cpe:2.3:a:gnu:m4:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/m4": 1
@@ -23151,9 +23154,6 @@
         },
         "cpe:2.3:a:kovidgoyal:kitty:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/kitty": 7
-        },
-        "cpe:2.3:a:kpdecker:jsdiff:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/node-diff": 1
         },
         "cpe:2.3:a:kubernetes:kubelet:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/kubernetes": 2
@@ -26008,7 +26008,7 @@
             "pkg:deb/debian/linux": 6
         },
         "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/linux": 21907
+            "pkg:deb/debian/linux": 21911
         },
         "cpe:2.3:o:linux_mint:xreader:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/xreader": 2
@@ -26040,7 +26040,7 @@
             "pkg:deb/debian/389-ds-base": 53
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"ImageMagick\"": {
-            "pkg:deb/debian/imagemagick": 21
+            "pkg:deb/debian/imagemagick": 22
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"Judy-0:1.0.5-18.module+el8.10.0+21221+7bee72c1.aarch64 (mariadb:10.11)\"": {
             "pkg:deb/debian/mariadb": 1
@@ -27421,10 +27421,10 @@
             "pkg:deb/debian/pyasn1": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"qemu-kvm\"": {
-            "pkg:deb/debian/qemu": 113
+            "pkg:deb/debian/qemu": 118
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"qemu-kvm-ma\"": {
-            "pkg:deb/debian/qemu": 102
+            "pkg:deb/debian/qemu": 107
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"qemu-kvm-rhev\"": {
             "pkg:deb/debian/qemu": 5
@@ -28598,6 +28598,9 @@
         "\"https://cpan.org/modules\":\"CGI-Simple\"": {
             "pkg:deb/debian/libcgi-simple-perl": 1
         },
+        "\"https://cpan.org/modules\":\"CHI\"": {
+            "pkg:deb/debian/libchi-perl": 5
+        },
         "\"https://cpan.org/modules\":\"CPAN-Meta-YAML\"": {
             "pkg:deb/debian/libcpan-meta-yaml-perl": 1,
             "pkg:deb/debian/perl": 1
@@ -28675,7 +28678,7 @@
             "pkg:deb/debian/libcrypt-urandom-perl": 1
         },
         "\"https://cpan.org/modules\":\"CryptX\"": {
-            "pkg:deb/debian/libcryptx-perl": 6
+            "pkg:deb/debian/libcryptx-perl": 8
         },
         "\"https://cpan.org/modules\":\"DBD-Pg\"": {
             "pkg:deb/debian/libdbd-pg-perl": 1
@@ -30846,6 +30849,9 @@
         "\"https://pypi.org\":\"pydantic\"": {
             "pkg:deb/debian/pydantic": 7
         },
+        "\"https://pypi.org\":\"python-multipart\"": {
+            "pkg:deb/debian/python-multipart": 3
+        },
         "\"https://pypi.org\":\"starlette\"": {
             "pkg:deb/debian/starlette": 3
         },
@@ -32189,6 +32195,9 @@
         "pkg:cpan/CGI": {
             "pkg:deb/debian/libcgi-pm-perl": 20
         },
+        "pkg:cpan/CHI": {
+            "pkg:deb/debian/libchi-perl": 5
+        },
         "pkg:cpan/CPAN-Meta-YAML": {
             "pkg:deb/debian/libcpan-meta-yaml-perl": 1,
             "pkg:deb/debian/perl": 1
@@ -32215,7 +32224,7 @@
             "pkg:deb/debian/libcrypt-jwt-perl": 4
         },
         "pkg:cpan/CryptX": {
-            "pkg:deb/debian/libcryptx-perl": 1
+            "pkg:deb/debian/libcryptx-perl": 3
         },
         "pkg:cpan/DBD-Pg": {
             "pkg:deb/debian/libdbd-pg-perl": 1
@@ -32500,6 +32509,9 @@
         "pkg:github/Genymobile/scrcpy": {
             "pkg:deb/debian/scrcpy": 1
         },
+        "pkg:github/Hamlib/Hamlib": {
+            "pkg:deb/debian/hamlib": 3
+        },
         "pkg:github/ImageMagick/ImageMagick": {
             "pkg:deb/debian/imagemagick": 4
         },
@@ -32522,7 +32534,7 @@
             "pkg:deb/debian/librecad": 1
         },
         "pkg:github/LibreDWG/libredwg": {
-            "pkg:deb/debian/libredwg": 3
+            "pkg:deb/debian/libredwg": 4
         },
         "pkg:github/LimeSurvey/LimeSurvey": {
             "pkg:deb/debian/limesurvey": 3
@@ -33840,9 +33852,6 @@
         },
         "pkg:npm/cookies": {
             "pkg:deb/debian/node-cookies": 1
-        },
-        "pkg:npm/diff": {
-            "pkg:deb/debian/node-diff": 1
         },
         "pkg:npm/dompurify": {
             "pkg:deb/debian/node-dompurify": 21
