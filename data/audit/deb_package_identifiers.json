@@ -12088,6 +12088,7 @@
     "pkg:deb/debian/iwd": {
         "VendorProductIDs": [
             "\"intel\":\"inet_wireless_daemon\"",
+            "\"iwd\":\"iwd\"",
             "\"n/a\":\"intel(r) wireless for open source advisory\""
         ],
         "CPEs": [
@@ -23339,6 +23340,18 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/nomacs": {
+        "VendorProductIDs": [
+            "\"nomacs\":\"nomacs\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:nomacs:nomacs:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/nomacs/nomacs"
+        ]
+    },
     "pkg:deb/debian/nomad": {
         "VendorProductIDs": [
             "\"hashicorp\":\"nomad enterprise\"",
@@ -29543,6 +29556,16 @@
         ],
         "CPEs": null,
         "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/python-logfire": {
+        "VendorProductIDs": [
+            "\"pydantic\":\"logfire\""
+        ],
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://pypi.org\":\"logfire\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/python-lupa": {
@@ -38669,6 +38692,16 @@
         ],
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/xastir": {
+        "VendorProductIDs": [
+            "\"xastir\":\"xastir\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/Xastir/Xastir"
+        ]
     },
     "pkg:deb/debian/xbmc": {
         "VendorProductIDs": [

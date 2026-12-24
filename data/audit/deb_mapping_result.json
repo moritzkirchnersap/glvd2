@@ -3053,7 +3053,7 @@
             "pkg:deb/debian/libnetconf2": 2
         },
         "\"cesnet\":\"libyang\"": {
-            "pkg:deb/debian/libyang": 3,
+            "pkg:deb/debian/libyang": 7,
             "pkg:deb/debian/libyang2": 3
         },
         "\"cgal project\":\"libcgal\"": {
@@ -7522,6 +7522,9 @@
         },
         "\"iucode-tool\":\"iucode-tool\"": {
             "pkg:deb/debian/iucode-tool": 1
+        },
+        "\"iwd\":\"iwd\"": {
+            "pkg:deb/debian/iwd": 1
         },
         "\"j6t\":\"git-gui\"": {
             "pkg:deb/debian/git": 2
@@ -12941,6 +12944,9 @@
         "\"noderedis\":\"node-redis\"": {
             "pkg:deb/debian/node-redis": 1
         },
+        "\"nomacs\":\"nomacs\"": {
+            "pkg:deb/debian/nomacs": 2
+        },
         "\"nongnu\":\"oath_toolkit\"": {
             "pkg:deb/debian/oath-toolkit": 1
         },
@@ -15304,6 +15310,9 @@
         "\"pydantic\":\"httpx2\"": {
             "pkg:deb/debian/python-httpx2": 8
         },
+        "\"pydantic\":\"logfire\"": {
+            "pkg:deb/debian/python-logfire": 2
+        },
         "\"pydantic\":\"pydantic\"": {
             "pkg:deb/debian/pydantic": 8
         },
@@ -16800,7 +16809,7 @@
             "pkg:deb/debian/libstb": 1
         },
         "\"seaweedfs\":\"seaweedfs\"": {
-            "pkg:deb/debian/seaweedfs": 17
+            "pkg:deb/debian/seaweedfs": 19
         },
         "\"sebastianbergmann\":\"phpunit\"": {
             "pkg:deb/debian/phpunit": 3
@@ -19063,7 +19072,7 @@
             "pkg:deb/debian/libid3tag": 1
         },
         "\"tencent\":\"rapidjson\"": {
-            "pkg:deb/debian/rapidjson": 5
+            "pkg:deb/debian/rapidjson": 6
         },
         "\"tensorflow\":\"keras\"": {
             "pkg:deb/debian/keras": 1
@@ -19815,7 +19824,7 @@
             "pkg:deb/debian/turbogears2": 3
         },
         "\"tuxera\":\"ntfs-3g\"": {
-            "pkg:deb/debian/ntfs-3g": 2
+            "pkg:deb/debian/ntfs-3g": 7
         },
         "\"twbs\":\"bootstrap\"": {
             "pkg:deb/debian/bootstrap-html": 2
@@ -19876,7 +19885,7 @@
             "pkg:deb/debian/ruby-tzinfo": 1
         },
         "\"u-boot\":\"u-boot\"": {
-            "pkg:deb/debian/u-boot": 11
+            "pkg:deb/debian/u-boot": 14
         },
         "\"ua-parser\":\"uap-core\"": {
             "pkg:deb/debian/uap-core": 1
@@ -20794,6 +20803,9 @@
         "\"xapian\":\"xapian-core\"": {
             "pkg:deb/debian/xapian-core": 1
         },
+        "\"xastir\":\"xastir\"": {
+            "pkg:deb/debian/xastir": 2
+        },
         "\"xbmc foundation\":\"kodi (xbmc)\"": {
             "pkg:deb/debian/kodi": 1,
             "pkg:deb/debian/xbmc": 1
@@ -21110,7 +21122,7 @@
             "pkg:deb/debian/zed-editor": 12
         },
         "\"zeek\":\"zeek\"": {
-            "pkg:deb/debian/zeek": 3
+            "pkg:deb/debian/zeek": 6
         },
         "\"zefram\":\"data::entropy\"": {
             "pkg:deb/debian/libdata-entropy-perl": 1
@@ -21828,7 +21840,7 @@
             "pkg:deb/debian/swupdate": 8
         },
         "cpe:2.3:a:cesnet:libyang:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libyang": 3,
+            "pkg:deb/debian/libyang": 7,
             "pkg:deb/debian/libyang2": 3
         },
         "cpe:2.3:a:checkmk:checkmk:*:*:*:*:*:*:*:*": {
@@ -21996,7 +22008,7 @@
             "pkg:deb/debian/deluge": 1
         },
         "cpe:2.3:a:denx:u-boot:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/u-boot": 18
+            "pkg:deb/debian/u-boot": 21
         },
         "cpe:2.3:a:dest-unreach:socat:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/socat": 2
@@ -23901,6 +23913,9 @@
         "cpe:2.3:a:nokogiri:nokogiri:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ruby-nokogiri": 4
         },
+        "cpe:2.3:a:nomacs:nomacs:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/nomacs": 2
+        },
         "cpe:2.3:a:nongnu:oath_toolkit:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/oath-toolkit": 1
         },
@@ -25123,7 +25138,7 @@
             "pkg:deb/debian/seafile-server": 2
         },
         "cpe:2.3:a:seaweedfs:seaweedfs:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/seaweedfs": 4
+            "pkg:deb/debian/seaweedfs": 6
         },
         "cpe:2.3:a:sensiolabs:symfony:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/symfony": 17
@@ -25329,7 +25344,7 @@
             "pkg:deb/debian/telegram-desktop": 2
         },
         "cpe:2.3:a:tencent:rapidjson:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/rapidjson": 4
+            "pkg:deb/debian/rapidjson": 5
         },
         "cpe:2.3:a:tensorflow:tensorflow:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/keras": 1
@@ -25477,7 +25492,7 @@
             "pkg:deb/debian/turbogears2": 1
         },
         "cpe:2.3:a:tuxera:ntfs-3g:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/ntfs-3g": 2
+            "pkg:deb/debian/ntfs-3g": 7
         },
         "cpe:2.3:a:tweedegolf:ntpd-rs:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/rust-ntpd": 1
@@ -25830,7 +25845,7 @@
             "pkg:deb/debian/zchunk": 1
         },
         "cpe:2.3:a:zeek:zeek:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/zeek": 3
+            "pkg:deb/debian/zeek": 6
         },
         "cpe:2.3:a:zenoss:zenoss_core:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/zenoss": 1
@@ -26164,7 +26179,7 @@
             "pkg:deb/debian/clevis": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"cockpit\"": {
-            "pkg:deb/debian/cockpit": 12
+            "pkg:deb/debian/cockpit": 13
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"cockpit-files\"": {
             "pkg:deb/debian/cockpit-files": 3
@@ -26341,7 +26356,7 @@
             "pkg:deb/debian/efivar": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"emacs\"": {
-            "pkg:deb/debian/emacs": 6
+            "pkg:deb/debian/emacs": 7
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"environment-modules\"": {
             "pkg:deb/debian/modules": 1
@@ -26659,7 +26674,7 @@
             "pkg:deb/debian/keycloak": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-services\"": {
-            "pkg:deb/debian/keycloak": 174
+            "pkg:deb/debian/keycloak": 175
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-undertow-adapter\"": {
             "pkg:deb/debian/undertow": 1
@@ -27463,7 +27478,7 @@
             "pkg:deb/debian/resteasy": 2
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"rh-sso7-keycloak\"": {
-            "pkg:deb/debian/keycloak": 65
+            "pkg:deb/debian/keycloak": 66
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"rhoso-openvswitch\"": {
             "pkg:deb/debian/openvswitch": 1
@@ -27484,10 +27499,10 @@
             "pkg:deb/debian/rsync": 9
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"rsyslog\"": {
-            "pkg:deb/debian/rsyslog": 19
+            "pkg:deb/debian/rsyslog": 20
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"rsyslog7\"": {
-            "pkg:deb/debian/rsyslog": 19
+            "pkg:deb/debian/rsyslog": 20
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"ruby3.3\"": {
             "pkg:deb/debian/ruby3.3": 1
@@ -30852,6 +30867,9 @@
         "\"https://pypi.org\":\"httpx2\"": {
             "pkg:deb/debian/python-httpx2": 3
         },
+        "\"https://pypi.org\":\"logfire\"": {
+            "pkg:deb/debian/python-logfire": 2
+        },
         "\"https://pypi.org\":\"nltk\"": {
             "pkg:deb/debian/nltk": 1
         },
@@ -32502,7 +32520,7 @@
             "pkg:deb/debian/libnetconf2": 2
         },
         "pkg:github/CESNET/libyang": {
-            "pkg:deb/debian/libyang": 1,
+            "pkg:deb/debian/libyang": 5,
             "pkg:deb/debian/libyang2": 1
         },
         "pkg:github/CZ-NIC/knot": {
@@ -32606,6 +32624,9 @@
         "pkg:github/Unidata/netcdf-c": {
             "pkg:deb/debian/netcdf": 1,
             "pkg:deb/debian/netcdf-parallel": 1
+        },
+        "pkg:github/Xastir/Xastir": {
+            "pkg:deb/debian/xastir": 2
         },
         "pkg:github/Yeraze/ytnef": {
             "pkg:deb/debian/libytnef": 2
@@ -33092,6 +33113,9 @@
         "pkg:github/nm-l2tp/NetworkManager-l2tp": {
             "pkg:deb/debian/network-manager-l2tp": 2
         },
+        "pkg:github/nomacs/nomacs": {
+            "pkg:deb/debian/nomacs": 2
+        },
         "pkg:github/nothings/stb": {
             "pkg:deb/debian/libstb": 1
         },
@@ -33293,7 +33317,7 @@
             "pkg:deb/debian/unshield": 1
         },
         "pkg:github/u-boot/u-boot": {
-            "pkg:deb/debian/u-boot": 11
+            "pkg:deb/debian/u-boot": 14
         },
         "pkg:github/util-linux/util-linux": {
             "pkg:deb/debian/util-linux": 1
@@ -33344,7 +33368,7 @@
             "pkg:deb/debian/zaproxy": 1
         },
         "pkg:github/zeek/zeek": {
-            "pkg:deb/debian/zeek": 2
+            "pkg:deb/debian/zeek": 5
         },
         "pkg:githubactions/rclone/rclone": {
             "pkg:deb/debian/rclone": 1
@@ -33443,7 +33467,7 @@
             "pkg:deb/debian/rclone": 26
         },
         "pkg:golang/github.com/seaweedfs/seaweedfs": {
-            "pkg:deb/debian/seaweedfs": 3
+            "pkg:deb/debian/seaweedfs": 5
         },
         "pkg:golang/github.com/sigstore/rekor": {
             "pkg:deb/debian/rekor": 1
