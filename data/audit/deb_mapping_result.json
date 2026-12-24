@@ -3023,6 +3023,9 @@
         "\"cbeust\":\"testng\"": {
             "pkg:deb/debian/testng": 1
         },
+        "\"cdrkit\":\"cdrkit\"": {
+            "pkg:deb/debian/cdrkit": 6
+        },
         "\"celery\":\"celery\"": {
             "pkg:deb/debian/celery": 1
         },
@@ -4784,7 +4787,7 @@
             "pkg:deb/debian/foreman": 1
         },
         "\"forgejo\":\"forgejo\"": {
-            "pkg:deb/debian/forgejo": 12
+            "pkg:deb/debian/forgejo": 17
         },
         "\"form-data\":\"form-data\"": {
             "pkg:deb/debian/node-form-data": 2
@@ -6088,7 +6091,7 @@
             "pkg:deb/debian/hugo": 1
         },
         "\"gohugoio\":\"hugo\"": {
-            "pkg:deb/debian/hugo": 27
+            "pkg:deb/debian/hugo": 28
         },
         "\"golang\":\"crypto\"": {
             "pkg:deb/debian/golang-go.crypto": 1
@@ -6540,7 +6543,7 @@
             "pkg:deb/debian/grocy": 2
         },
         "\"grokability\":\"snipe-it\"": {
-            "pkg:deb/debian/snipe-it": 160
+            "pkg:deb/debian/snipe-it": 161
         },
         "\"grokability, inc.\":\"snipe-it\"": {
             "pkg:deb/debian/snipe-it": 1
@@ -6815,13 +6818,13 @@
             "pkg:deb/debian/haproxy": 1
         },
         "\"haproxy\":\"haproxy aloha\"": {
-            "pkg:deb/debian/haproxy": 2
+            "pkg:deb/debian/haproxy": 5
         },
         "\"haproxy\":\"haproxy enterprise edition\"": {
             "pkg:deb/debian/haproxy": 2
         },
         "\"haproxy\":\"haproxy enterprise\"": {
-            "pkg:deb/debian/haproxy": 2
+            "pkg:deb/debian/haproxy": 5
         },
         "\"haproxy\":\"haproxy kubernetes ingress controller\"": {
             "pkg:deb/debian/haproxy": 2
@@ -6830,7 +6833,7 @@
             "pkg:deb/debian/haproxy": 2
         },
         "\"haproxy\":\"haproxy\"": {
-            "pkg:deb/debian/haproxy": 13
+            "pkg:deb/debian/haproxy": 16
         },
         "\"haproxy\":\"kubernetes ingress controller enterprise\"": {
             "pkg:deb/debian/haproxy": 1
@@ -7964,7 +7967,7 @@
             "pkg:deb/debian/ruby-kaminari": 1
         },
         "\"kanboard\":\"kanboard\"": {
-            "pkg:deb/debian/kanboard": 29
+            "pkg:deb/debian/kanboard": 34
         },
         "\"kaspersky\":\"libvnc\"": {
             "pkg:deb/debian/italc": 1,
@@ -8691,7 +8694,7 @@
             "pkg:deb/debian/linux": 43
         },
         "\"linux\":\"linux\"": {
-            "pkg:deb/debian/linux": 21919,
+            "pkg:deb/debian/linux": 21918,
             "pkg:deb/debian/xen": 4
         },
         "\"linux\":\"linux_kernel\"": {
@@ -14629,7 +14632,7 @@
             "pkg:deb/debian/pdfsam": 5
         },
         "\"pdm-project\":\"pdm\"": {
-            "pkg:deb/debian/pdm": 6
+            "pkg:deb/debian/pdm": 8
         },
         "\"peazip\":\"peazip\"": {
             "pkg:deb/debian/peazip": 5
@@ -20831,7 +20834,7 @@
             "pkg:deb/debian/xen": 157
         },
         "\"xerial\":\"snappy-java\"": {
-            "pkg:deb/debian/snappy-java": 4
+            "pkg:deb/debian/snappy-java": 10
         },
         "\"xerial\":\"sqlite-jdbc\"": {
             "pkg:deb/debian/xerial-sqlite-jdbc": 1
@@ -22297,7 +22300,7 @@
             "pkg:deb/debian/fontforge": 1
         },
         "cpe:2.3:a:forgejo:forgejo:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/forgejo": 13
+            "pkg:deb/debian/forgejo": 18
         },
         "cpe:2.3:a:fort_validator_project:fort_validator:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/fort-validator": 4
@@ -22635,7 +22638,7 @@
             "pkg:deb/debian/godot3": 3
         },
         "cpe:2.3:a:gohugo:hugo:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/hugo": 17
+            "pkg:deb/debian/hugo": 18
         },
         "cpe:2.3:a:golang:crypto:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-go.crypto": 1
@@ -23101,7 +23104,7 @@
             "pkg:deb/debian/ruby-kaminari": 1
         },
         "cpe:2.3:a:kanboard:kanboard:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/kanboard": 9
+            "pkg:deb/debian/kanboard": 14
         },
         "cpe:2.3:a:katex:katex:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/node-katex": 1
@@ -25185,7 +25188,7 @@
             "pkg:deb/debian/libretro-snes9x": 1
         },
         "cpe:2.3:a:snipeitapp:snipe-it:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/snipe-it": 129
+            "pkg:deb/debian/snipe-it": 130
         },
         "cpe:2.3:a:sniproxy_project:sniproxy:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/sniproxy": 1
@@ -25724,7 +25727,7 @@
             "pkg:deb/debian/xapian-core": 1
         },
         "cpe:2.3:a:xerial:snappy-java:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/snappy-java": 2
+            "pkg:deb/debian/snappy-java": 5
         },
         "cpe:2.3:a:xfree86:xfree86:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/xfree86": 1
@@ -26008,7 +26011,7 @@
             "pkg:deb/debian/linux": 6
         },
         "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/linux": 21911
+            "pkg:deb/debian/linux": 21910
         },
         "cpe:2.3:o:linux_mint:xreader:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/xreader": 2
@@ -26119,7 +26122,7 @@
             "pkg:deb/debian/binutils": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"bluez\"": {
-            "pkg:deb/debian/bluez": 4
+            "pkg:deb/debian/bluez": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"booth\"": {
             "pkg:deb/debian/booth": 1
@@ -26781,7 +26784,7 @@
             "pkg:deb/debian/libtpms": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"libvirt\"": {
-            "pkg:deb/debian/libvirt": 14
+            "pkg:deb/debian/libvirt": 16
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"libvpx\"": {
             "pkg:deb/debian/libvpx": 1
@@ -28806,13 +28809,16 @@
             "pkg:deb/debian/libjavascript-minifier-xs-perl": 2
         },
         "\"https://cpan.org/modules\":\"Lemonldap-NG-Common\"": {
-            "pkg:deb/debian/lemonldap-ng": 1
+            "pkg:deb/debian/lemonldap-ng": 2
         },
         "\"https://cpan.org/modules\":\"Lemonldap-NG-Handler\"": {
+            "pkg:deb/debian/lemonldap-ng": 2
+        },
+        "\"https://cpan.org/modules\":\"Lemonldap-NG-Manager\"": {
             "pkg:deb/debian/lemonldap-ng": 1
         },
         "\"https://cpan.org/modules\":\"Lemonldap-NG-Portal\"": {
-            "pkg:deb/debian/lemonldap-ng": 13
+            "pkg:deb/debian/lemonldap-ng": 17
         },
         "\"https://cpan.org/modules\":\"List-SomeUtils-XS\"": {
             "pkg:deb/debian/liblist-someutils-xs-perl": 1
@@ -28936,6 +28942,9 @@
         },
         "\"https://cpan.org/modules\":\"URI\"": {
             "pkg:deb/debian/liburi-perl": 1
+        },
+        "\"https://cpan.org/modules\":\"URI-Template\"": {
+            "pkg:deb/debian/liburi-template-perl": 1
         },
         "\"https://cpan.org/modules\":\"Unicode-LineBreak\"": {
             "pkg:deb/debian/libunicode-linebreak-perl": 1
@@ -32305,13 +32314,16 @@
             "pkg:deb/debian/libjson-xs-perl": 7
         },
         "pkg:cpan/Lemonldap-NG-Common": {
-            "pkg:deb/debian/lemonldap-ng": 1
+            "pkg:deb/debian/lemonldap-ng": 2
         },
         "pkg:cpan/Lemonldap-NG-Handler": {
+            "pkg:deb/debian/lemonldap-ng": 2
+        },
+        "pkg:cpan/Lemonldap-NG-Manager": {
             "pkg:deb/debian/lemonldap-ng": 1
         },
         "pkg:cpan/Lemonldap-NG-Portal": {
-            "pkg:deb/debian/lemonldap-ng": 13
+            "pkg:deb/debian/lemonldap-ng": 17
         },
         "pkg:cpan/MIME-tools": {
             "pkg:deb/debian/libmime-tools-perl": 10
@@ -32382,6 +32394,9 @@
         "pkg:cpan/URI": {
             "pkg:deb/debian/liburi-perl": 1
         },
+        "pkg:cpan/URI-Template": {
+            "pkg:deb/debian/liburi-template-perl": 1
+        },
         "pkg:cpan/WWW-Form-UrlEncoded-XS": {
             "pkg:deb/debian/libwww-form-urlencoded-xs-perl": 2
         },
@@ -32417,6 +32432,9 @@
         "pkg:cpan/podlators": {
             "pkg:deb/debian/perl": 1,
             "pkg:deb/debian/podlators-perl": 1
+        },
+        "pkg:deb/debian/cdrkit": {
+            "pkg:deb/debian/cdrkit": 6
         },
         "pkg:deb/debian/libmpeg3": {
             "pkg:deb/debian/libmpeg3": 1
@@ -32827,6 +32845,9 @@
         "pkg:github/grobian/antiword": {
             "pkg:deb/debian/antiword": 2
         },
+        "pkg:github/grokability/snipe-it": {
+            "pkg:deb/debian/snipe-it": 1
+        },
         "pkg:github/hackerschoice/dsniff": {
             "pkg:deb/debian/dsniff": 1
         },
@@ -32888,7 +32909,7 @@
             "pkg:deb/debian/kamailio": 2
         },
         "pkg:github/kanboard/kanboard": {
-            "pkg:deb/debian/kanboard": 3
+            "pkg:deb/debian/kanboard": 8
         },
         "pkg:github/kisli/vmime": {
             "pkg:deb/debian/libvmime": 2
@@ -33335,7 +33356,7 @@
             "pkg:deb/debian/gitea": 11
         },
         "pkg:golang/forgejo.org": {
-            "pkg:deb/debian/forgejo": 2
+            "pkg:deb/debian/forgejo": 3
         },
         "pkg:golang/github.com/apache/thrift": {
             "pkg:deb/debian/thrift": 5
@@ -33365,7 +33386,7 @@
             "pkg:deb/debian/golang-github-go-chi-chi": 5
         },
         "pkg:golang/github.com/gohugoio/hugo": {
-            "pkg:deb/debian/hugo": 14
+            "pkg:deb/debian/hugo": 15
         },
         "pkg:golang/github.com/gopasspw/gopass": {
             "pkg:deb/debian/golang-github-gopasspw-gopass": 1
@@ -33839,7 +33860,7 @@
             "pkg:deb/debian/asm": 2
         },
         "pkg:maven/org.xerial.snappy/snappy-java": {
-            "pkg:deb/debian/snappy-java": 2
+            "pkg:deb/debian/snappy-java": 5
         },
         "pkg:maven/org/apache/wss4j:wss4j-ws-security-common": {
             "pkg:deb/debian/wss4j": 1
@@ -34254,7 +34275,7 @@
             "pkg:deb/debian/pdfminer": 2
         },
         "pkg:pypi/pdm": {
-            "pkg:deb/debian/pdm": 1
+            "pkg:deb/debian/pdm": 3
         },
         "pkg:pypi/pocketsphinx": {
             "pkg:deb/debian/pocketsphinx": 1

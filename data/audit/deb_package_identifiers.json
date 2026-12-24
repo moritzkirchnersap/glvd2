@@ -2699,6 +2699,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/cdrkit": {
+        "VendorProductIDs": [
+            "\"cdrkit\":\"cdrkit\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:deb/debian/cdrkit"
+        ]
+    },
     "pkg:deb/debian/ceilometer": {
         "VendorProductIDs": [
             "\"[unknown]\":\"openstack-ceilometer\""
@@ -13728,11 +13738,13 @@
         "PackageIDs": [
             "\"https://cpan.org/modules\":\"Lemonldap-NG-Common\"",
             "\"https://cpan.org/modules\":\"Lemonldap-NG-Handler\"",
+            "\"https://cpan.org/modules\":\"Lemonldap-NG-Manager\"",
             "\"https://cpan.org/modules\":\"Lemonldap-NG-Portal\""
         ],
         "PackageURLs": [
             "pkg:cpan/Lemonldap-NG-Common",
             "pkg:cpan/Lemonldap-NG-Handler",
+            "pkg:cpan/Lemonldap-NG-Manager",
             "pkg:cpan/Lemonldap-NG-Portal"
         ]
     },
@@ -17450,6 +17462,16 @@
         ],
         "PackageURLs": [
             "pkg:cpan/URI"
+        ]
+    },
+    "pkg:deb/debian/liburi-template-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"URI-Template\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/URI-Template"
         ]
     },
     "pkg:deb/debian/libusb-1.0": {
@@ -34950,7 +34972,8 @@
         ],
         "PackageIDs": null,
         "PackageURLs": [
-            "pkg:composer/snipe/snipe-it"
+            "pkg:composer/snipe/snipe-it",
+            "pkg:github/grokability/snipe-it"
         ]
     },
     "pkg:deb/debian/sniproxy": {
