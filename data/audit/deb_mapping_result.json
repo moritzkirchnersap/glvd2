@@ -454,7 +454,7 @@
             "pkg:deb/debian/sope": 1
         },
         "\"allauth\":\"django-allauth\"": {
-            "pkg:deb/debian/django-allauth": 3
+            "pkg:deb/debian/django-allauth": 4
         },
         "\"allinurl\":\"goaccess\"": {
             "pkg:deb/debian/goaccess": 3
@@ -6509,6 +6509,9 @@
         "\"grassroots_dicom_project\":\"grassroots_dicom\"": {
             "pkg:deb/debian/gdcm": 1
         },
+        "\"graygnuorg\":\"pound\"": {
+            "pkg:deb/debian/pound": 1
+        },
         "\"graylog\":\"graylog web interface\"": {
             "pkg:deb/debian/graylog2": 7
         },
@@ -6558,7 +6561,7 @@
             "pkg:deb/debian/golang-google-grpc": 4
         },
         "\"grunfink\":\"snac2\"": {
-            "pkg:deb/debian/snac2": 1
+            "pkg:deb/debian/snac2": 2
         },
         "\"gruntjs\":\"gruntjs/grunt\"": {
             "pkg:deb/debian/grunt": 2
@@ -8255,7 +8258,7 @@
         },
         "\"laravel\":\"framework\"": {
             "pkg:deb/debian/php-illuminate-database": 1,
-            "pkg:deb/debian/php-laravel-framework": 8
+            "pkg:deb/debian/php-laravel-framework": 30
         },
         "\"latchset\":\"jose\"": {
             "pkg:deb/debian/jose": 1
@@ -9442,7 +9445,7 @@
             "pkg:deb/debian/jxrlib": 6
         },
         "\"misp\":\"misp\"": {
-            "pkg:deb/debian/misp": 242
+            "pkg:deb/debian/misp": 243
         },
         "\"misp\":\"misp-stix\"": {
             "pkg:deb/debian/misp": 4
@@ -10684,7 +10687,7 @@
             "pkg:deb/debian/gpac": 12
         },
         "\"n/a\":\"gpac\"": {
-            "pkg:deb/debian/gpac": 83
+            "pkg:deb/debian/gpac": 84
         },
         "\"n/a\":\"gpac\\\"\"": {
             "pkg:deb/debian/ccextractor": 1,
@@ -11641,7 +11644,7 @@
             "pkg:deb/debian/open-vm-tools": 2
         },
         "\"n/a\":\"open5gs\"": {
-            "pkg:deb/debian/open5gs": 131
+            "pkg:deb/debian/open5gs": 132
         },
         "\"n/a\":\"open62541\"": {
             "pkg:deb/debian/open62541": 2
@@ -14452,7 +14455,7 @@
             "pkg:deb/debian/orthanc": 1
         },
         "\"osgeo\":\"gdal\"": {
-            "pkg:deb/debian/gdal": 8
+            "pkg:deb/debian/gdal": 10
         },
         "\"osgeo\":\"geos\"": {
             "pkg:deb/debian/geos": 1
@@ -14462,6 +14465,15 @@
         },
         "\"osgeo\":\"shapelib\"": {
             "pkg:deb/debian/shapelib": 1
+        },
+        "\"osmocom\":\"libosmo-netif\"": {
+            "pkg:deb/debian/libosmo-netif": 1
+        },
+        "\"osmocom\":\"libosmo-sigtran\"": {
+            "pkg:deb/debian/libosmo-sigtran": 1
+        },
+        "\"osmocom\":\"libosmocore\"": {
+            "pkg:deb/debian/libosmocore": 2
         },
         "\"osmocom\":\"libsmpp34\"": {
             "pkg:deb/debian/libsmpp34": 1
@@ -15721,7 +15733,7 @@
             "pkg:deb/debian/rabbitmq-server": 102
         },
         "\"rack\":\"rack\"": {
-            "pkg:deb/debian/ruby-rack": 38
+            "pkg:deb/debian/ruby-rack": 43
         },
         "\"rack\":\"rack-contrib\"": {
             "pkg:deb/debian/ruby-rack-contrib": 1
@@ -16298,7 +16310,7 @@
             "pkg:deb/debian/redisearch": 1
         },
         "\"redmine\":\"redmine\"": {
-            "pkg:deb/debian/redmine": 1
+            "pkg:deb/debian/redmine": 2
         },
         "\"reduxjs\":\"redux-devtools\"": {
             "pkg:deb/debian/node-redux-devtools": 1
@@ -20180,6 +20192,9 @@
             "pkg:deb/debian/redis": 4,
             "pkg:deb/debian/valkey": 9
         },
+        "\"vanhauser-thc\":\"thc-ipv6\"": {
+            "pkg:deb/debian/thc-ipv6": 1
+        },
         "\"varaneckas\":\"jad java decompiler\"": {
             "pkg:deb/debian/jad": 2
         },
@@ -20257,7 +20272,7 @@
         },
         "\"vim\":\"vim\"": {
             "pkg:deb/debian/libvterm": 1,
-            "pkg:deb/debian/vim": 80
+            "pkg:deb/debian/vim": 81
         },
         "\"vim\":\"vim/vim\"": {
             "pkg:deb/debian/vim": 159
@@ -22736,7 +22751,7 @@
             "pkg:deb/debian/ausweisapp2": 1
         },
         "cpe:2.3:a:gpac:gpac:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/gpac": 189
+            "pkg:deb/debian/gpac": 190
         },
         "cpe:2.3:a:gpsd_project:gpsd:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/gpsd": 2
@@ -23570,7 +23585,7 @@
             "pkg:deb/debian/rust-mio-0.6": 1
         },
         "cpe:2.3:a:misp:misp:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/misp": 130
+            "pkg:deb/debian/misp": 131
         },
         "cpe:2.3:a:misp:misp_\\(malware_information_sharing_platform\\):*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/misp": 1
@@ -24090,7 +24105,7 @@
             "pkg:deb/debian/dovecot": 1
         },
         "cpe:2.3:a:open5gs:open5gs:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/open5gs": 134
+            "pkg:deb/debian/open5gs": 135
         },
         "cpe:2.3:a:open62541:open62541:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/open62541": 6
@@ -24373,7 +24388,7 @@
             "pkg:deb/debian/orthanc": 1
         },
         "cpe:2.3:a:osgeo:gdal:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/gdal": 7
+            "pkg:deb/debian/gdal": 9
         },
         "cpe:2.3:a:osgeo:libgeotiff:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libgeotiff": 2
@@ -24964,7 +24979,7 @@
             "pkg:deb/debian/valkey": 1
         },
         "cpe:2.3:a:redmine:redmine:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/redmine": 1
+            "pkg:deb/debian/redmine": 2
         },
         "cpe:2.3:a:reduxjs:redux-devtools:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/node-redux-devtools": 1
@@ -26181,7 +26196,7 @@
             "pkg:deb/debian/clevis": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"cockpit\"": {
-            "pkg:deb/debian/cockpit": 13
+            "pkg:deb/debian/cockpit": 14
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"cockpit-files\"": {
             "pkg:deb/debian/cockpit-files": 3
@@ -32871,6 +32886,9 @@
         "pkg:github/gphoto/libgphoto2": {
             "pkg:deb/debian/libgphoto2": 1
         },
+        "pkg:github/graygnuorg/pound": {
+            "pkg:deb/debian/pound": 1
+        },
         "pkg:github/gridcf/gct": {
             "pkg:deb/debian/globus-gss-assist": 1
         },
@@ -33169,6 +33187,15 @@
         "pkg:github/osTicket/osTicket": {
             "pkg:deb/debian/osticket": 1
         },
+        "pkg:github/osmocom/libosmo-netif": {
+            "pkg:deb/debian/libosmo-netif": 1
+        },
+        "pkg:github/osmocom/libosmo-sigtran": {
+            "pkg:deb/debian/libosmo-sigtran": 1
+        },
+        "pkg:github/osmocom/libosmocore": {
+            "pkg:deb/debian/libosmocore": 2
+        },
         "pkg:github/osmocom/osmo-sgsn": {
             "pkg:deb/debian/osmo-sgsn": 1
         },
@@ -33220,6 +33247,9 @@
         },
         "pkg:github/rdesktop/rdesktop": {
             "pkg:deb/debian/rdesktop": 3
+        },
+        "pkg:github/redmine/redmine": {
+            "pkg:deb/debian/redmine": 1
         },
         "pkg:github/rofl0r/proxychains-ng": {
             "pkg:deb/debian/proxychains-ng": 1
@@ -33328,6 +33358,9 @@
         },
         "pkg:github/util-linux/util-linux": {
             "pkg:deb/debian/util-linux": 1
+        },
+        "pkg:github/vanhauser-thc/thc-ipv6": {
+            "pkg:deb/debian/thc-ipv6": 1
         },
         "pkg:github/vbwagner/catdoc": {
             "pkg:deb/debian/catdoc": 2
@@ -34204,7 +34237,7 @@
             "pkg:deb/debian/deluge": 1
         },
         "pkg:pypi/django-allauth": {
-            "pkg:deb/debian/django-allauth": 2
+            "pkg:deb/debian/django-allauth": 3
         },
         "pkg:pypi/django-import-export": {
             "pkg:deb/debian/python-django-import-export": 1

@@ -16411,6 +16411,36 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/libosmo-netif": {
+        "VendorProductIDs": [
+            "\"osmocom\":\"libosmo-netif\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/osmocom/libosmo-netif"
+        ]
+    },
+    "pkg:deb/debian/libosmo-sigtran": {
+        "VendorProductIDs": [
+            "\"osmocom\":\"libosmo-sigtran\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/osmocom/libosmo-sigtran"
+        ]
+    },
+    "pkg:deb/debian/libosmocore": {
+        "VendorProductIDs": [
+            "\"osmocom\":\"libosmocore\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/osmocom/libosmocore"
+        ]
+    },
     "pkg:deb/debian/libowasp-antisamy-java": {
         "VendorProductIDs": [
             "\"nahsra\":\"antisamy\""
@@ -28231,6 +28261,16 @@
             "pkg:pypi/postorius"
         ]
     },
+    "pkg:deb/debian/pound": {
+        "VendorProductIDs": [
+            "\"graygnuorg\":\"pound\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/graygnuorg/pound"
+        ]
+    },
     "pkg:deb/debian/ppp": {
         "VendorProductIDs": [
             "\"canonical\":\"ppp\"",
@@ -31448,7 +31488,9 @@
             "cpe:2.3:a:redmine:redmine:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/redmine/redmine"
+        ]
     },
     "pkg:deb/debian/reel": {
         "VendorProductIDs": [
@@ -36220,6 +36262,16 @@
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:github/fujita/tgt"
+        ]
+    },
+    "pkg:deb/debian/thc-ipv6": {
+        "VendorProductIDs": [
+            "\"vanhauser-thc\":\"thc-ipv6\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/vanhauser-thc/thc-ipv6"
         ]
     },
     "pkg:deb/debian/thorvg": {
