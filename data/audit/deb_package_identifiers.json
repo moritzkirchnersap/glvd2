@@ -635,6 +635,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/anacron": {
+        "VendorProductIDs": [
+            "\"itzur\":\"anacron\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/angular.js": {
         "VendorProductIDs": [
             "\"@angular\":\"common\"",
@@ -2600,7 +2608,9 @@
             "cpe:2.3:a:janeczku:calibre-web:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/calibreweb"
+        ]
     },
     "pkg:deb/debian/canboat": {
         "VendorProductIDs": [
@@ -16185,6 +16195,16 @@
             "pkg:cpan/Net-IDN-Encode"
         ]
     },
+    "pkg:deb/debian/libnet-netmask-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"Net-Netmask\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/Net-Netmask"
+        ]
+    },
     "pkg:deb/debian/libnet-oauth-perl": {
         "VendorProductIDs": null,
         "CPEs": null,
@@ -20794,13 +20814,16 @@
     },
     "pkg:deb/debian/needrestart": {
         "VendorProductIDs": [
+            "\"liske\":\"needrestart\"",
             "\"needrestart\":\"needrestart\"",
             "\"needrestart_project\":\"needrestart\""
         ],
         "CPEs": [
             "cpe:2.3:a:needrestart_project:needrestart:*:*:*:*:*:*:*:*"
         ],
-        "PackageIDs": null,
+        "PackageIDs": [
+            "\"https://github.com/liske/needrestart\":\"needrestart\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/nekohtml": {
@@ -21560,15 +21583,12 @@
             "\"n/a\":\"nodejs-braces\""
         ],
         "CPEs": [
-            "cpe:2.3:a:jonschlinkert:braces:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:micromatch:braces:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": [
             "\"https://www.npmjs.com/package/micromatch\":\"braces\""
         ],
-        "PackageURLs": [
-            "pkg:npm/braces"
-        ]
+        "PackageURLs": null
     },
     "pkg:deb/debian/node-browserify-sign": {
         "VendorProductIDs": [
@@ -26373,26 +26393,6 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
-    "pkg:deb/debian/pg-hint-plan-17": {
-        "VendorProductIDs": [
-            "\"ossc-db\":\"pg_hint_plan\""
-        ],
-        "CPEs": null,
-        "PackageIDs": null,
-        "PackageURLs": [
-            "pkg:github/ossc-db/pg_hint_plan"
-        ]
-    },
-    "pkg:deb/debian/pg-hint-plan-19": {
-        "VendorProductIDs": [
-            "\"ossc-db\":\"pg_hint_plan\""
-        ],
-        "CPEs": null,
-        "PackageIDs": null,
-        "PackageURLs": [
-            "pkg:github/ossc-db/pg_hint_plan"
-        ]
-    },
     "pkg:deb/debian/pg-partman": {
         "VendorProductIDs": [
             "\"pgpartman\":\"pg_partman\""
@@ -28288,7 +28288,8 @@
             "\"proftpd\":\"proftpd\""
         ],
         "CPEs": [
-            "cpe:2.3:a:proftpd:proftpd:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:proftpd:proftpd:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:proftpd_project:proftpd:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": [

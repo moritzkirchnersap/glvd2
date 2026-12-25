@@ -3927,7 +3927,7 @@
             "pkg:deb/debian/libreoffice": 9
         },
         "\"docutils\":\"docutils\"": {
-            "pkg:deb/debian/python-docutils": 3
+            "pkg:deb/debian/python-docutils": 4
         },
         "\"dogecoin\":\"node\"": {
             "pkg:deb/debian/dogecoin": 1
@@ -6833,7 +6833,7 @@
             "pkg:deb/debian/haproxy": 2
         },
         "\"haproxy\":\"haproxy\"": {
-            "pkg:deb/debian/haproxy": 16
+            "pkg:deb/debian/haproxy": 17
         },
         "\"haproxy\":\"kubernetes ingress controller enterprise\"": {
             "pkg:deb/debian/haproxy": 1
@@ -7520,6 +7520,9 @@
         "\"iterative\":\"pydrive2\"": {
             "pkg:deb/debian/pydrive2": 1
         },
+        "\"itzur\":\"anacron\"": {
+            "pkg:deb/debian/anacron": 1
+        },
         "\"iucode-tool\":\"iucode-tool\"": {
             "pkg:deb/debian/iucode-tool": 1
         },
@@ -7544,7 +7547,7 @@
             "pkg:deb/debian/php-getid3": 2
         },
         "\"janeczku\":\"calibre-web\"": {
-            "pkg:deb/debian/calibre-web": 2
+            "pkg:deb/debian/calibre-web": 6
         },
         "\"janeczku\":\"janeczku/calibre-web\"": {
             "pkg:deb/debian/calibre-web": 17
@@ -7961,7 +7964,7 @@
             "pkg:deb/debian/rust-kamadak-exif": 1
         },
         "\"kamailio\":\"kamailio\"": {
-            "pkg:deb/debian/kamailio": 4
+            "pkg:deb/debian/kamailio": 6
         },
         "\"kaminari\":\"kaminari\"": {
             "pkg:deb/debian/ruby-kaminari": 2
@@ -8077,7 +8080,7 @@
             "pkg:deb/debian/keras": 2
         },
         "\"keras-team\":\"keras-team/keras\"": {
-            "pkg:deb/debian/keras": 10
+            "pkg:deb/debian/keras": 17
         },
         "\"kermitproject\":\"c-kermit\"": {
             "pkg:deb/debian/ckermit": 1
@@ -8170,7 +8173,7 @@
             "pkg:deb/debian/libmodplug": 1
         },
         "\"kornelski\":\"http-cache-semantics\"": {
-            "pkg:deb/debian/node-got": 2
+            "pkg:deb/debian/node-got": 1
         },
         "\"kornshell\":\"ksh\"": {
             "pkg:deb/debian/ksh": 1,
@@ -8739,6 +8742,9 @@
         "\"liquidprompt\":\"liquidprompt\"": {
             "pkg:deb/debian/liquidprompt": 1
         },
+        "\"liske\":\"needrestart\"": {
+            "pkg:deb/debian/needrestart": 1
+        },
         "\"littlecms\":\"little cms color engine\"": {
             "pkg:deb/debian/lcms2": 2,
             "pkg:deb/debian/openjdk-11": 1,
@@ -8909,7 +8915,7 @@
             "pkg:deb/debian/mapserver": 12
         },
         "\"mar10\":\"wsgidav\"": {
-            "pkg:deb/debian/python-wsgidav": 1
+            "pkg:deb/debian/python-wsgidav": 7
         },
         "\"maradns\":\"maradns\"": {
             "pkg:deb/debian/maradns": 1
@@ -9159,7 +9165,7 @@
             "pkg:deb/debian/open-build-service": 1
         },
         "\"micromatch\":\"braces\"": {
-            "pkg:deb/debian/node-braces": 2
+            "pkg:deb/debian/node-braces": 1
         },
         "\"micromatch\":\"micromatch\"": {
             "pkg:deb/debian/node-micromatch": 1
@@ -9478,7 +9484,7 @@
             "pkg:deb/debian/starman": 1
         },
         "\"mkj\":\"dropbear\"": {
-            "pkg:deb/debian/dropbear": 2
+            "pkg:deb/debian/dropbear": 4
         },
         "\"mkucej\":\"i-librarian-free\"": {
             "pkg:deb/debian/i-librarian": 2
@@ -11236,7 +11242,7 @@
             "pkg:deb/debian/hsqldb1.8.0": 1
         },
         "\"n/a\":\"libsndfile\"": {
-            "pkg:deb/debian/libsndfile": 2
+            "pkg:deb/debian/libsndfile": 4
         },
         "\"n/a\":\"libspf2\"": {
             "pkg:deb/debian/libspf2": 1
@@ -12610,7 +12616,7 @@
             "pkg:deb/debian/cfitsio": 2
         },
         "\"nasm\":\"nasm\"": {
-            "pkg:deb/debian/nasm": 3
+            "pkg:deb/debian/nasm": 2
         },
         "\"nasm\":\"netwide assember\"": {
             "pkg:deb/debian/nasm": 5
@@ -12877,7 +12883,7 @@
             "pkg:deb/debian/nltk": 66
         },
         "\"nltk\":\"nltk/nltk\"": {
-            "pkg:deb/debian/nltk": 14
+            "pkg:deb/debian/nltk": 28
         },
         "\"nm-l2tp\":\"networkmanager-l2tp\"": {
             "pkg:deb/debian/network-manager-l2tp": 2
@@ -14481,10 +14487,6 @@
         "\"osrg\":\"gobgp\"": {
             "pkg:deb/debian/gobgp": 14
         },
-        "\"ossc-db\":\"pg_hint_plan\"": {
-            "pkg:deb/debian/pg-hint-plan-17": 1,
-            "pkg:deb/debian/pg-hint-plan-19": 1
-        },
         "\"osticket\":\"osticket/osticket\"": {
             "pkg:deb/debian/osticket": 7
         },
@@ -15131,7 +15133,7 @@
             "pkg:deb/debian/ejabberd": 1
         },
         "\"proftpd project\":\"proftpd\"": {
-            "pkg:deb/debian/proftpd-dfsg": 14
+            "pkg:deb/debian/proftpd-dfsg": 18
         },
         "\"proftpd\":\"proftpd\"": {
             "pkg:deb/debian/proftpd-dfsg": 5
@@ -18475,7 +18477,7 @@
             "pkg:deb/debian/sqlite3": 1
         },
         "\"sqlite\":\"sqlite\"": {
-            "pkg:deb/debian/sqlite3": 34
+            "pkg:deb/debian/sqlite3": 53
         },
         "\"sqlite\":\"sqlite3\"": {
             "pkg:deb/debian/sqlite3": 1
@@ -19218,7 +19220,7 @@
             "pkg:deb/debian/grub2": 2
         },
         "\"the hdf group\":\"hdf5\"": {
-            "pkg:deb/debian/hdf5": 16
+            "pkg:deb/debian/hdf5": 25
         },
         "\"the hdf group\":\"scale-offset filter\"": {
             "pkg:deb/debian/hdf5": 1
@@ -22814,7 +22816,7 @@
             "pkg:deb/debian/haproxy": 2
         },
         "cpe:2.3:a:haproxy:haproxy:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/haproxy": 6
+            "pkg:deb/debian/haproxy": 7
         },
         "cpe:2.3:a:harfbuzz_project:harfbuzz:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/harfbuzz": 2
@@ -22895,7 +22897,7 @@
             "pkg:deb/debian/htslib": 1
         },
         "cpe:2.3:a:http-cache-semantics_project:http-cache-semantics:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/node-got": 2
+            "pkg:deb/debian/node-got": 1
         },
         "cpe:2.3:a:httpie:httpie:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/httpie": 1
@@ -22975,7 +22977,7 @@
             "pkg:deb/debian/golang-github-jackc-pgx": 2
         },
         "cpe:2.3:a:janeczku:calibre-web:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/calibre-web": 2
+            "pkg:deb/debian/calibre-web": 6
         },
         "cpe:2.3:a:jasper_project:jasper:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/jasper": 1
@@ -23058,9 +23060,6 @@
         "cpe:2.3:a:joinmastodon:mastodon:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/mastodon": 2
         },
-        "cpe:2.3:a:jonschlinkert:braces:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/node-braces": 1
-        },
         "cpe:2.3:a:jonschlinkert:picomatch:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/node-anymatch": 2
         },
@@ -23110,7 +23109,7 @@
             "pkg:deb/debian/tsmuxer": 8
         },
         "cpe:2.3:a:kamailio:kamailio:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/kamailio": 9
+            "pkg:deb/debian/kamailio": 11
         },
         "cpe:2.3:a:kaminari_project:kaminari:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ruby-kaminari": 1
@@ -23324,7 +23323,7 @@
             "pkg:deb/debian/sdl-image1.2": 1
         },
         "cpe:2.3:a:libsndfile:libsndfile:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libsndfile": 1
+            "pkg:deb/debian/libsndfile": 3
         },
         "cpe:2.3:a:libsndfile_project:libsndfile:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libsndfile": 2
@@ -24594,6 +24593,9 @@
         "cpe:2.3:a:proftpd:proftpd:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/proftpd-dfsg": 20
         },
+        "cpe:2.3:a:proftpd_project:proftpd:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/proftpd-dfsg": 4
+        },
         "cpe:2.3:a:prometheus:prometheus:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-prometheus-common": 1
         },
@@ -24645,7 +24647,7 @@
             "pkg:deb/debian/pypdf2": 1
         },
         "cpe:2.3:a:python-docutils_project:python-docutils:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/python-docutils": 3
+            "pkg:deb/debian/python-docutils": 4
         },
         "cpe:2.3:a:python-jose_project:python-jose:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/python-jose": 4
@@ -25225,7 +25227,7 @@
             "pkg:deb/debian/libspring-java": 1
         },
         "cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/sqlite3": 31
+            "pkg:deb/debian/sqlite3": 50
         },
         "cpe:2.3:a:sqlitedict:sqlitedict:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/sqlitedict": 1
@@ -26137,7 +26139,7 @@
             "pkg:deb/debian/binutils": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"bluez\"": {
-            "pkg:deb/debian/bluez": 5
+            "pkg:deb/debian/bluez": 7
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"booth\"": {
             "pkg:deb/debian/booth": 1
@@ -27499,10 +27501,10 @@
             "pkg:deb/debian/rsync": 9
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"rsyslog\"": {
-            "pkg:deb/debian/rsyslog": 20
+            "pkg:deb/debian/rsyslog": 24
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"rsyslog7\"": {
-            "pkg:deb/debian/rsyslog": 20
+            "pkg:deb/debian/rsyslog": 24
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"ruby3.3\"": {
             "pkg:deb/debian/ruby3.3": 1
@@ -27562,10 +27564,10 @@
             "pkg:deb/debian/speech-tools": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"spice\"": {
-            "pkg:deb/debian/spice": 3
+            "pkg:deb/debian/spice": 4
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"spice-server\"": {
-            "pkg:deb/debian/spice": 2
+            "pkg:deb/debian/spice": 3
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"spice-vdagent\"": {
             "pkg:deb/debian/spice-vdagent": 2
@@ -28871,6 +28873,9 @@
         "\"https://cpan.org/modules\":\"Net-IDN-Encode\"": {
             "pkg:deb/debian/libnet-idn-encode-perl": 8
         },
+        "\"https://cpan.org/modules\":\"Net-Netmask\"": {
+            "pkg:deb/debian/libnet-netmask-perl": 13
+        },
         "\"https://cpan.org/modules\":\"Net-OAuth\"": {
             "pkg:deb/debian/libnet-oauth-perl": 4
         },
@@ -29458,6 +29463,9 @@
         },
         "\"https://github.com/linux-pam/linux-pam/\":\"pam\"": {
             "pkg:deb/debian/pam": 1
+        },
+        "\"https://github.com/liske/needrestart\":\"needrestart\"": {
+            "pkg:deb/debian/needrestart": 1
         },
         "\"https://github.com/medik8s/fence-agents-remediation\":\"fence-agents-remediation\"": {
             "pkg:deb/debian/fence-agents": 1
@@ -32358,6 +32366,9 @@
         "pkg:cpan/Net-IDN-Encode": {
             "pkg:deb/debian/libnet-idn-encode-perl": 8
         },
+        "pkg:cpan/Net-Netmask": {
+            "pkg:deb/debian/libnet-netmask-perl": 13
+        },
         "pkg:cpan/Net-OAuth": {
             "pkg:deb/debian/libnet-oauth-perl": 4
         },
@@ -32876,7 +32887,7 @@
             "pkg:deb/debian/seafile-server": 2
         },
         "pkg:github/haproxy/haproxy": {
-            "pkg:deb/debian/haproxy": 2
+            "pkg:deb/debian/haproxy": 3
         },
         "pkg:github/harfbuzz/harfbuzz": {
             "pkg:deb/debian/harfbuzz": 2
@@ -32927,7 +32938,7 @@
             "pkg:deb/debian/kore": 1
         },
         "pkg:github/kamailio/kamailio": {
-            "pkg:deb/debian/kamailio": 2
+            "pkg:deb/debian/kamailio": 4
         },
         "pkg:github/kanboard/kanboard": {
             "pkg:deb/debian/kanboard": 8
@@ -33058,7 +33069,7 @@
             "pkg:deb/debian/jxrlib": 6
         },
         "pkg:github/mkj/dropbear": {
-            "pkg:deb/debian/dropbear": 1
+            "pkg:deb/debian/dropbear": 3
         },
         "pkg:github/moodle/moodle": {
             "pkg:deb/debian/moodle": 4
@@ -33161,10 +33172,6 @@
         "pkg:github/osmocom/osmo-sgsn": {
             "pkg:deb/debian/osmo-sgsn": 1
         },
-        "pkg:github/ossc-db/pg_hint_plan": {
-            "pkg:deb/debian/pg-hint-plan-17": 1,
-            "pkg:deb/debian/pg-hint-plan-19": 1
-        },
         "pkg:github/p7zip-project/p7zip": {
             "pkg:deb/debian/7zip": 6,
             "pkg:deb/debian/p7zip": 6
@@ -33257,7 +33264,7 @@
             "pkg:deb/debian/electrum": 1
         },
         "pkg:github/sqlite/sqlite": {
-            "pkg:deb/debian/sqlite3": 18
+            "pkg:deb/debian/sqlite3": 37
         },
         "pkg:github/sshock/AFFLIBv3": {
             "pkg:deb/debian/afflib": 1
@@ -33898,9 +33905,6 @@
         "pkg:npm/body-parser": {
             "pkg:deb/debian/node-body-parser": 2
         },
-        "pkg:npm/braces": {
-            "pkg:deb/debian/node-braces": 1
-        },
         "pkg:npm/compression": {
             "pkg:deb/debian/node-compression": 1
         },
@@ -33923,7 +33927,7 @@
             "pkg:deb/debian/ghost": 45
         },
         "pkg:npm/http-cache-semantics": {
-            "pkg:deb/debian/node-got": 2
+            "pkg:deb/debian/node-got": 1
         },
         "pkg:npm/i18next-http-backend": {
             "pkg:deb/debian/node-i18next-http-backend": 1
@@ -34187,6 +34191,9 @@
         "pkg:pypi/buildbot": {
             "pkg:deb/debian/buildbot": 1
         },
+        "pkg:pypi/calibreweb": {
+            "pkg:deb/debian/calibre-web": 3
+        },
         "pkg:pypi/celery": {
             "pkg:deb/debian/celery": 1
         },
@@ -34203,7 +34210,7 @@
             "pkg:deb/debian/python-django-import-export": 1
         },
         "pkg:pypi/docutils": {
-            "pkg:deb/debian/python-docutils": 3
+            "pkg:deb/debian/python-docutils": 4
         },
         "pkg:pypi/dulwich": {
             "pkg:deb/debian/dulwich": 5
