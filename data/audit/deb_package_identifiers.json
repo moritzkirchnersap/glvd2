@@ -1251,7 +1251,8 @@
             "\"renesas\":\"rcar_gen3_firmware\"",
             "\"renesas\":\"rcar_gen3_v2.5\"",
             "\"trustedfirmware\":\"trusted firmware-m\"",
-            "\"trustedfirmware\":\"trusted_firmware-m\""
+            "\"trustedfirmware\":\"trusted_firmware-m\"",
+            "\"trustedfirmware.org\":\"trustedfirmware-m\""
         ],
         "CPEs": [
             "cpe:2.3:a:renesas:rcar_gen3_v2.5:*:*:*:*:*:*:*:*",
@@ -1649,7 +1650,9 @@
             "cpe:2.3:a:pengutronix:barebox:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/barebox/barebox"
+        ]
     },
     "pkg:deb/debian/bareos": {
         "VendorProductIDs": [
@@ -9420,9 +9423,13 @@
         "VendorProductIDs": [
             "\"gopacket\":\"gopacket\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:gopacket:gopacket:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:golang/github.com/gopacket/gopacket"
+        ]
     },
     "pkg:deb/debian/golang-github-gopasspw-gopass": {
         "VendorProductIDs": [
@@ -9704,6 +9711,16 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/golang-github-pb33f-libopenapi-validator": {
+        "VendorProductIDs": [
+            "\"pb33f\":\"libopenapi-validator\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:golang/github.com/pb33f/libopenapi-validator"
+        ]
     },
     "pkg:deb/debian/golang-github-pion-dtls-v3": {
         "VendorProductIDs": [
@@ -10225,6 +10242,16 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/gonic": {
+        "VendorProductIDs": [
+            "\"sentriz\":\"gonic\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:golang/go.senan.xyz/gonic"
+        ]
+    },
     "pkg:deb/debian/google-compute-image-packages": {
         "VendorProductIDs": [
             "\"google llc\":\"guest-oslogin\"",
@@ -10249,9 +10276,13 @@
         "VendorProductIDs": [
             "\"gopacket\":\"gopacket\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:gopacket:gopacket:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:golang/github.com/gopacket/gopacket"
+        ]
     },
     "pkg:deb/debian/gopls": {
         "VendorProductIDs": [
@@ -10480,11 +10511,13 @@
             "\"gnu\":\"grub2\"",
             "\"n/a\":\"grub\"",
             "\"n/a\":\"grub2\"",
+            "\"suse\":\"grub2\"",
             "\"the grub2 project\":\"grub2\"",
             "\"ubuntu\":\"grub2 in ubuntu\""
         ],
         "CPEs": [
-            "cpe:2.3:a:gnu:grub2:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:gnu:grub2:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:suse:grub2:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"grub2\"",
@@ -11398,6 +11431,18 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/httpx": {
+        "VendorProductIDs": [
+            "\"encode\":\"httpx\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:encode:httpx:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/httpx"
+        ]
+    },
     "pkg:deb/debian/hugo": {
         "VendorProductIDs": [
             "\"gohugo\":\"hugo\"",
@@ -11524,14 +11569,18 @@
         "PackageURLs": null
     },
     "pkg:deb/debian/icu": {
-        "VendorProductIDs": null,
+        "VendorProductIDs": [
+            "\"unicode\":\"icu4c\""
+        ],
         "CPEs": null,
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"icu\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"mingw-icu\"",
             "\"https://unicode-org.atlassian.net/\":\"icu\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/unicode-org/icu"
+        ]
     },
     "pkg:deb/debian/id3lib3.8.3": {
         "VendorProductIDs": [
@@ -13136,9 +13185,12 @@
         "VendorProductIDs": [
             "\"kde\":\"kde connect information-exchange protocol\"",
             "\"kde\":\"kde connect protocol\"",
-            "\"kde\":\"kde connect verification-code protocol\""
+            "\"kde\":\"kde connect verification-code protocol\"",
+            "\"kde\":\"kdeconnect\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:kde:kdeconnect:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -21239,6 +21291,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/networking-generic-switch": {
+        "VendorProductIDs": [
+            "\"openstack\":\"networking-generic-switch\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/neutron": {
         "VendorProductIDs": [
             "\"n/a\":\"openstack-neutron\"",
@@ -21922,6 +21982,18 @@
             "pkg:npm/node-fetch"
         ]
     },
+    "pkg:deb/debian/node-fflate": {
+        "VendorProductIDs": [
+            "\"101arrowz\":\"fflate\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:101arrowz:fflate:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:npm/fflate"
+        ]
+    },
     "pkg:deb/debian/node-flatted": {
         "VendorProductIDs": [
             "\"webreflection\":\"flatted\""
@@ -21963,7 +22035,9 @@
             "cpe:2.3:a:node-formidable:formidable:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:npm/formidable"
+        ]
     },
     "pkg:deb/debian/node-fresh": {
         "VendorProductIDs": [
@@ -22068,11 +22142,26 @@
     },
     "pkg:deb/debian/node-http-proxy": {
         "VendorProductIDs": [
-            "\"hackerone\":\"http-proxy node module\""
+            "\"hackerone\":\"http-proxy node module\"",
+            "\"http-party\":\"http-proxy\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:http-proxy_project:http-proxy:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:npm/http-proxy"
+        ]
+    },
+    "pkg:deb/debian/node-http-server": {
+        "VendorProductIDs": [
+            "\"http-party\":\"http-server\""
         ],
         "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:npm/http-server"
+        ]
     },
     "pkg:deb/debian/node-http-signature": {
         "VendorProductIDs": [
@@ -22653,11 +22742,14 @@
     },
     "pkg:deb/debian/node-postgres": {
         "VendorProductIDs": [
+            "\"brianc\":\"pg-protocol\"",
             "\"hackerone\":\"pg node module\""
         ],
         "CPEs": null,
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:npm/pg-protocol"
+        ]
     },
     "pkg:deb/debian/node-preact": {
         "VendorProductIDs": [
@@ -23206,13 +23298,18 @@
     },
     "pkg:deb/debian/node-xml2js": {
         "VendorProductIDs": [
+            "\"leonidas-from-xiv\":\"xml2js\"",
             "\"n/a\":\"xml2js\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:xml2js_project:xml2js:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://registry.npmjs.org\":\"node-xml2js\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:npm/xml2js"
+        ]
     },
     "pkg:deb/debian/node-xmldom": {
         "VendorProductIDs": [
@@ -24466,9 +24563,11 @@
     },
     "pkg:deb/debian/okular": {
         "VendorProductIDs": [
+            "\"kde\":\"okular\"",
             "\"tex live\":\"tex live\""
         ],
         "CPEs": [
+            "cpe:2.3:a:kde:okular:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:tug:tex_live:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
@@ -27893,11 +27992,16 @@
     },
     "pkg:deb/debian/poco": {
         "VendorProductIDs": [
-            "\"n/a\":\"poco\""
+            "\"n/a\":\"poco\"",
+            "\"pocoproject\":\"poco c++ libraries\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:pocoproject:poco_c\\+\\+_libraries:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/pocoproject/poco"
+        ]
     },
     "pkg:deb/debian/podlators-perl": {
         "VendorProductIDs": null,
@@ -29452,7 +29556,9 @@
         "PackageIDs": [
             "\"https://pypi.org\":\"httpx2\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/httpx2"
+        ]
     },
     "pkg:deb/debian/python-icalendar": {
         "VendorProductIDs": [
@@ -30502,11 +30608,16 @@
     "pkg:deb/debian/pyyaml": {
         "VendorProductIDs": [
             "\"n/a\":\"pyyaml\"",
+            "\"pyyaml\":\"pyyaml\"",
             "\"red hat\":\"pyyaml\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:pyyaml:pyyaml:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/pyyaml"
+        ]
     },
     "pkg:deb/debian/qbittorrent": {
         "VendorProductIDs": [
@@ -34721,7 +34832,9 @@
             "cpe:2.3:a:simplesamlphp:xml-common:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:composer/simplesamlphp/saml2"
+        ]
     },
     "pkg:deb/debian/singularity-container": {
         "VendorProductIDs": [
