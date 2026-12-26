@@ -15960,6 +15960,16 @@
             "pkg:github/sezero/mikmod"
         ]
     },
+    "pkg:deb/debian/libmime-lite-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"MIME-Lite\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/MIME-Lite"
+        ]
+    },
     "pkg:deb/debian/libmime-tools-perl": {
         "VendorProductIDs": null,
         "CPEs": null,

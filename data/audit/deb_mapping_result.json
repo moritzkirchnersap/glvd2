@@ -28934,6 +28934,9 @@
         "\"https://cpan.org/modules\":\"List-SomeUtils-XS\"": {
             "pkg:deb/debian/liblist-someutils-xs-perl": 1
         },
+        "\"https://cpan.org/modules\":\"MIME-Lite\"": {
+            "pkg:deb/debian/libmime-lite-perl": 3
+        },
         "\"https://cpan.org/modules\":\"MIME-tools\"": {
             "pkg:deb/debian/libmime-tools-perl": 10
         },
@@ -32447,6 +32450,9 @@
         },
         "pkg:cpan/Lemonldap-NG-Portal": {
             "pkg:deb/debian/lemonldap-ng": 17
+        },
+        "pkg:cpan/MIME-Lite": {
+            "pkg:deb/debian/libmime-lite-perl": 3
         },
         "pkg:cpan/MIME-tools": {
             "pkg:deb/debian/libmime-tools-perl": 10
