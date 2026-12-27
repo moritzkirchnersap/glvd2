@@ -2454,6 +2454,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/bzflag": {
+        "VendorProductIDs": [
+            "\"bzflag-dev\":\"bzflag\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/bzip2": {
         "VendorProductIDs": [
             "\"bzip2\":\"bzip2\""
@@ -10972,6 +10980,7 @@
             "\"haproxy technologies\":\"haproxy kubernetes ingress controller\"",
             "\"haproxy technologies\":\"haproxy\"",
             "\"haproxy technologies\":\"kubernetes ingress controller enterprise\"",
+            "\"haproxy\":\"aloha appliance\"",
             "\"haproxy\":\"haproxy aloha\"",
             "\"haproxy\":\"haproxy enterprise edition\"",
             "\"haproxy\":\"haproxy enterprise\"",
@@ -14927,6 +14936,16 @@
             "pkg:cpan/Email-Address-XS"
         ]
     },
+    "pkg:deb/debian/libemail-mime-contenttype-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"Email-MIME-ContentType\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/Email-MIME-ContentType"
+        ]
+    },
     "pkg:deb/debian/libemail-mime-perl": {
         "VendorProductIDs": [
             "\"rjbs\":\"email-mime\"",
@@ -14935,8 +14954,12 @@
         "CPEs": [
             "cpe:2.3:a:rjbs:email_mime:*:*:*:*:*:*:*:*"
         ],
-        "PackageIDs": null,
-        "PackageURLs": null
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"Email-MIME\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/Email-MIME"
+        ]
     },
     "pkg:deb/debian/libemail-sender-perl": {
         "VendorProductIDs": null,
@@ -16103,6 +16126,16 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/libmoox-cmd-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"MooX-Cmd\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/MooX-Cmd"
+        ]
     },
     "pkg:deb/debian/libmozilla-ca-perl": {
         "VendorProductIDs": null,
@@ -22395,13 +22428,17 @@
     "pkg:deb/debian/node-markdown-to-jsx": {
         "VendorProductIDs": [
             "\"markdown-to-jsx\":\"markdown-to-jsx\"",
-            "\"n/a\":\"markdown-to-jsx\""
+            "\"n/a\":\"markdown-to-jsx\"",
+            "\"quantizor\":\"markdown-to-jsx\""
         ],
         "CPEs": [
-            "cpe:2.3:a:markdown-to-jsx:markdown-to-jsx:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:markdown-to-jsx:markdown-to-jsx:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:quantizor:markdown-to-jsx:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:npm/markdown-to-jsx"
+        ]
     },
     "pkg:deb/debian/node-marked": {
         "VendorProductIDs": [
@@ -27771,6 +27808,18 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/pikepdf": {
+        "VendorProductIDs": [
+            "\"pikepdf\":\"pikepdf\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:pikepdf_project:pikepdf:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/pikepdf"
+        ]
     },
     "pkg:deb/debian/pillow": {
         "VendorProductIDs": [

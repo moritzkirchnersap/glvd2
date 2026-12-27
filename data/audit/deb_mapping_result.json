@@ -457,7 +457,7 @@
             "pkg:deb/debian/sope": 1
         },
         "\"allauth\":\"django-allauth\"": {
-            "pkg:deb/debian/django-allauth": 4
+            "pkg:deb/debian/django-allauth": 5
         },
         "\"allinurl\":\"goaccess\"": {
             "pkg:deb/debian/goaccess": 3
@@ -2825,6 +2825,9 @@
         "\"byvoid\":\"opencc\"": {
             "pkg:deb/debian/opencc": 1
         },
+        "\"bzflag-dev\":\"bzflag\"": {
+            "pkg:deb/debian/bzflag": 1
+        },
         "\"bzip2\":\"bzip2\"": {
             "pkg:deb/debian/bzip2": 1
         },
@@ -2942,8 +2945,8 @@
             "pkg:deb/debian/linux": 1
         },
         "\"canonical\":\"lxd\"": {
-            "pkg:deb/debian/incus": 30,
-            "pkg:deb/debian/lxd": 110
+            "pkg:deb/debian/incus": 40,
+            "pkg:deb/debian/lxd": 120
         },
         "\"canonical\":\"ppp\"": {
             "pkg:deb/debian/ppp": 1
@@ -6829,6 +6832,9 @@
         "\"haproxy technologies\":\"kubernetes ingress controller enterprise\"": {
             "pkg:deb/debian/haproxy": 1
         },
+        "\"haproxy\":\"aloha appliance\"": {
+            "pkg:deb/debian/haproxy": 1
+        },
         "\"haproxy\":\"haproxy aloha\"": {
             "pkg:deb/debian/haproxy": 5
         },
@@ -6836,7 +6842,7 @@
             "pkg:deb/debian/haproxy": 2
         },
         "\"haproxy\":\"haproxy enterprise\"": {
-            "pkg:deb/debian/haproxy": 5
+            "pkg:deb/debian/haproxy": 6
         },
         "\"haproxy\":\"haproxy kubernetes ingress controller\"": {
             "pkg:deb/debian/haproxy": 2
@@ -6845,7 +6851,7 @@
             "pkg:deb/debian/haproxy": 2
         },
         "\"haproxy\":\"haproxy\"": {
-            "pkg:deb/debian/haproxy": 17
+            "pkg:deb/debian/haproxy": 18
         },
         "\"haproxy\":\"kubernetes ingress controller enterprise\"": {
             "pkg:deb/debian/haproxy": 1
@@ -7667,7 +7673,7 @@
             "pkg:deb/debian/jellyfin-server": 20
         },
         "\"jelmer\":\"dulwich\"": {
-            "pkg:deb/debian/dulwich": 11
+            "pkg:deb/debian/dulwich": 12
         },
         "\"jenkins project\":\"jenkins cloud foundry plugin\"": {
             "pkg:deb/debian/jenkins": 1
@@ -14898,6 +14904,9 @@
         "\"pidgin\":\"pidgin\"": {
             "pkg:deb/debian/pidgin": 17
         },
+        "\"pikepdf\":\"pikepdf\"": {
+            "pkg:deb/debian/pikepdf": 1
+        },
         "\"pillarjs\":\"path-to-regexp\"": {
             "pkg:deb/debian/node-path-to-regexp": 2
         },
@@ -15706,6 +15715,9 @@
         },
         "\"qualcomm, inc.\":\"snapdragon auto, snapdragon compute, snapdragon connectivity, snapdragon consumer iot, snapdragon industrial iot, snapdragon mobile, snapdragon voice \u0026 music, snapdragon wearables, snapdragon wired infrastructure and networking\"": {
             "pkg:deb/debian/linux": 1
+        },
+        "\"quantizor\":\"markdown-to-jsx\"": {
+            "pkg:deb/debian/node-markdown-to-jsx": 1
         },
         "\"quazip\":\"quazip\"": {
             "pkg:deb/debian/libquazip": 1
@@ -19904,7 +19916,7 @@
             "pkg:deb/debian/php-twig": 1
         },
         "\"twig\":\"twig/twig\"": {
-            "pkg:deb/debian/php-twig": 9
+            "pkg:deb/debian/php-twig": 13
         },
         "\"twigphp\":\"twig\"": {
             "pkg:deb/debian/php-twig": 24,
@@ -22175,7 +22187,7 @@
             "pkg:deb/debian/duckdb": 1
         },
         "cpe:2.3:a:dulwich_project:dulwich:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/dulwich": 5
+            "pkg:deb/debian/dulwich": 6
         },
         "cpe:2.3:a:dynaconf:dynaconf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/python-dynaconf": 1
@@ -24585,6 +24597,9 @@
         "cpe:2.3:a:phusion:passenger:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/passenger": 1
         },
+        "cpe:2.3:a:pikepdf_project:pikepdf:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/pikepdf": 1
+        },
         "cpe:2.3:a:pillarjs:path-to-regexp:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/node-path-to-regexp": 2
         },
@@ -24880,6 +24895,9 @@
         "cpe:2.3:a:qt:qtwebsockets:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/qt6-websockets": 3,
             "pkg:deb/debian/qtwebsockets-opensource-src": 2
+        },
+        "cpe:2.3:a:quantizor:markdown-to-jsx:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/node-markdown-to-jsx": 1
         },
         "cpe:2.3:a:quic-go_project:quic-go:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-lucas-clemente-quic-go": 1
@@ -28496,8 +28514,8 @@
             "pkg:deb/debian/juju": 2
         },
         "\"https://canonical.com/lxd\":\"lxd\"": {
-            "pkg:deb/debian/incus": 2,
-            "pkg:deb/debian/lxd": 25
+            "pkg:deb/debian/incus": 12,
+            "pkg:deb/debian/lxd": 35
         },
         "\"https://catalog.redhat.com/software/containers/\":\"aom-main\"": {
             "pkg:deb/debian/aom": 4
@@ -28824,6 +28842,12 @@
         "\"https://cpan.org/modules\":\"Email-Address-XS\"": {
             "pkg:deb/debian/libemail-address-xs-perl": 1
         },
+        "\"https://cpan.org/modules\":\"Email-MIME\"": {
+            "pkg:deb/debian/libemail-mime-perl": 11
+        },
+        "\"https://cpan.org/modules\":\"Email-MIME-ContentType\"": {
+            "pkg:deb/debian/libemail-mime-contenttype-perl": 2
+        },
         "\"https://cpan.org/modules\":\"Email-Sender\"": {
             "pkg:deb/debian/libemail-sender-perl": 1
         },
@@ -28935,7 +28959,7 @@
             "pkg:deb/debian/liblist-someutils-xs-perl": 1
         },
         "\"https://cpan.org/modules\":\"MIME-Lite\"": {
-            "pkg:deb/debian/libmime-lite-perl": 3
+            "pkg:deb/debian/libmime-lite-perl": 4
         },
         "\"https://cpan.org/modules\":\"MIME-tools\"": {
             "pkg:deb/debian/libmime-tools-perl": 10
@@ -28948,6 +28972,9 @@
         },
         "\"https://cpan.org/modules\":\"Mojolicious\"": {
             "pkg:deb/debian/libmojolicious-perl": 4
+        },
+        "\"https://cpan.org/modules\":\"MooX-Cmd\"": {
+            "pkg:deb/debian/libmoox-cmd-perl": 2
         },
         "\"https://cpan.org/modules\":\"Mozilla-CA\"": {
             "pkg:deb/debian/libmozilla-ca-perl": 1
@@ -30309,7 +30336,7 @@
             "pkg:deb/debian/php-twig": 1
         },
         "\"https://packagist.org\":\"twig/twig\"": {
-            "pkg:deb/debian/php-twig": 9
+            "pkg:deb/debian/php-twig": 13
         },
         "\"https://packagist.org/packages/symfony/config\":\"symfony/config\"": {
             "pkg:deb/debian/symfony": 1
@@ -32388,6 +32415,12 @@
         "pkg:cpan/Email-Address-XS": {
             "pkg:deb/debian/libemail-address-xs-perl": 1
         },
+        "pkg:cpan/Email-MIME": {
+            "pkg:deb/debian/libemail-mime-perl": 11
+        },
+        "pkg:cpan/Email-MIME-ContentType": {
+            "pkg:deb/debian/libemail-mime-contenttype-perl": 2
+        },
         "pkg:cpan/Email-Sender": {
             "pkg:deb/debian/libemail-sender-perl": 1
         },
@@ -32452,13 +32485,16 @@
             "pkg:deb/debian/lemonldap-ng": 17
         },
         "pkg:cpan/MIME-Lite": {
-            "pkg:deb/debian/libmime-lite-perl": 3
+            "pkg:deb/debian/libmime-lite-perl": 4
         },
         "pkg:cpan/MIME-tools": {
             "pkg:deb/debian/libmime-tools-perl": 10
         },
         "pkg:cpan/Module-Load": {
             "pkg:deb/debian/perl": 2
+        },
+        "pkg:cpan/MooX-Cmd": {
+            "pkg:deb/debian/libmoox-cmd-perl": 2
         },
         "pkg:cpan/Mozilla-CA": {
             "pkg:deb/debian/libmozilla-ca-perl": 1
@@ -34105,6 +34141,9 @@
         "pkg:npm/lodash.unset": {
             "pkg:deb/debian/node-lodash": 2
         },
+        "pkg:npm/markdown-to-jsx": {
+            "pkg:deb/debian/node-markdown-to-jsx": 1
+        },
         "pkg:npm/moment": {
             "pkg:deb/debian/node-moment": 1
         },
@@ -34362,7 +34401,7 @@
             "pkg:deb/debian/deluge": 1
         },
         "pkg:pypi/django-allauth": {
-            "pkg:deb/debian/django-allauth": 3
+            "pkg:deb/debian/django-allauth": 4
         },
         "pkg:pypi/django-import-export": {
             "pkg:deb/debian/python-django-import-export": 1
@@ -34371,7 +34410,7 @@
             "pkg:deb/debian/python-docutils": 4
         },
         "pkg:pypi/dulwich": {
-            "pkg:deb/debian/dulwich": 5
+            "pkg:deb/debian/dulwich": 6
         },
         "pkg:pypi/dynaconf": {
             "pkg:deb/debian/python-dynaconf": 1
@@ -34471,6 +34510,9 @@
         },
         "pkg:pypi/pdm": {
             "pkg:deb/debian/pdm": 3
+        },
+        "pkg:pypi/pikepdf": {
+            "pkg:deb/debian/pikepdf": 1
         },
         "pkg:pypi/pocketsphinx": {
             "pkg:deb/debian/pocketsphinx": 1
