@@ -4459,7 +4459,7 @@
             "pkg:deb/debian/exiv2": 29
         },
         "\"expr-lang\":\"expr\"": {
-            "pkg:deb/debian/golang-github-antonmedv-expr": 2
+            "pkg:deb/debian/golang-github-antonmedv-expr": 3
         },
         "\"express\":\"express\"": {
             "pkg:deb/debian/node-express": 1
@@ -14661,7 +14661,7 @@
             "pkg:deb/debian/pyload": 1
         },
         "\"pb33f\":\"libopenapi-validator\"": {
-            "pkg:deb/debian/golang-github-pb33f-libopenapi-validator": 1
+            "pkg:deb/debian/golang-github-pb33f-libopenapi-validator": 2
         },
         "\"pbuchbinder\":\"mod_qos\"": {
             "pkg:deb/debian/mod-qos": 4
@@ -20854,25 +20854,21 @@
         "\"x.org\":\"x server\"": {
             "pkg:deb/debian/xorg-server": 1
         },
+        "\"x.org\":\"x_server\"": {
+            "pkg:deb/debian/xorg-server": 8,
+            "pkg:deb/debian/xwayland": 8
+        },
         "\"x.org\":\"xorg-server\"": {
             "pkg:deb/debian/xorg-server": 1,
             "pkg:deb/debian/xwayland": 1
         },
         "\"x.org\":\"xorg-x11-server\"": {
-            "pkg:deb/debian/xorg-server": 20,
-            "pkg:deb/debian/xwayland": 20
+            "pkg:deb/debian/xorg-server": 13,
+            "pkg:deb/debian/xwayland": 13
         },
         "\"x.org\":\"xwayland\"": {
-            "pkg:deb/debian/xorg-server": 30,
-            "pkg:deb/debian/xwayland": 30
-        },
-        "\"x.orgg\":\"xorg-x11-server\"": {
-            "pkg:deb/debian/xorg-server": 1,
-            "pkg:deb/debian/xwayland": 1
-        },
-        "\"x.orgg\":\"xwayland\"": {
-            "pkg:deb/debian/xorg-server": 1,
-            "pkg:deb/debian/xwayland": 1
+            "pkg:deb/debian/xorg-server": 31,
+            "pkg:deb/debian/xwayland": 31
         },
         "\"xapi\":\"xapi\"": {
             "pkg:deb/debian/xen-api": 1
@@ -22307,6 +22303,9 @@
         },
         "cpe:2.3:a:exiv2:exiv2:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/exiv2": 1
+        },
+        "cpe:2.3:a:expr-lang:expr:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/golang-github-antonmedv-expr": 1
         },
         "cpe:2.3:a:expressjs:body-parser:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/node-body-parser": 1
@@ -25831,23 +25830,16 @@
             "pkg:deb/debian/libxtst": 2
         },
         "cpe:2.3:a:x.org:x_server:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/xorg-server": 1
+            "pkg:deb/debian/xorg-server": 9,
+            "pkg:deb/debian/xwayland": 8
         },
         "cpe:2.3:a:x.org:xorg-x11-server:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/xorg-server": 19,
-            "pkg:deb/debian/xwayland": 19
+            "pkg:deb/debian/xorg-server": 12,
+            "pkg:deb/debian/xwayland": 12
         },
         "cpe:2.3:a:x.org:xwayland:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/xorg-server": 19,
-            "pkg:deb/debian/xwayland": 19
-        },
-        "cpe:2.3:a:x.orgg:xorg-x11-server:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/xorg-server": 1,
-            "pkg:deb/debian/xwayland": 1
-        },
-        "cpe:2.3:a:x.orgg:xwayland:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/xorg-server": 1,
-            "pkg:deb/debian/xwayland": 1
+            "pkg:deb/debian/xorg-server": 20,
+            "pkg:deb/debian/xwayland": 20
         },
         "cpe:2.3:a:xapian:xapian-core:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/xapian-core": 1
@@ -33570,6 +33562,9 @@
         "pkg:golang/github.com/elazarl/goproxy": {
             "pkg:deb/debian/golang-github-elazarl-goproxy": 1
         },
+        "pkg:golang/github.com/expr-lang/expr": {
+            "pkg:deb/debian/golang-github-antonmedv-expr": 1
+        },
         "pkg:golang/github.com/getkin/kin-openapi": {
             "pkg:deb/debian/golang-github-getkin-kin-openapi": 1
         },
@@ -33641,7 +33636,7 @@
             "pkg:deb/debian/opentofu": 4
         },
         "pkg:golang/github.com/pb33f/libopenapi-validator": {
-            "pkg:deb/debian/golang-github-pb33f-libopenapi-validator": 1
+            "pkg:deb/debian/golang-github-pb33f-libopenapi-validator": 2
         },
         "pkg:golang/github.com/rclone/rclone": {
             "pkg:deb/debian/rclone": 26

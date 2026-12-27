@@ -8957,9 +8957,13 @@
         "VendorProductIDs": [
             "\"expr-lang\":\"expr\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:expr-lang:expr:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:golang/github.com/expr-lang/expr"
+        ]
     },
     "pkg:deb/debian/golang-github-appc-cni": {
         "VendorProductIDs": [
@@ -39303,11 +39307,10 @@
             "\"the xorg project\":\"xorg-x11-server\"",
             "\"x.org\":\"server\"",
             "\"x.org\":\"x server\"",
+            "\"x.org\":\"x_server\"",
             "\"x.org\":\"xorg-server\"",
             "\"x.org\":\"xorg-x11-server\"",
             "\"x.org\":\"xwayland\"",
-            "\"x.orgg\":\"xorg-x11-server\"",
-            "\"x.orgg\":\"xwayland\"",
             "\"xorg\":\"xorg-x11-server\"",
             "\"xorg\":\"xserver\"",
             "\"xorg\":\"xwayland\""
@@ -39316,8 +39319,6 @@
             "cpe:2.3:a:x.org:x_server:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:x.org:xorg-x11-server:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:x.org:xwayland:*:*:*:*:*:*:*:*",
-            "cpe:2.3:a:x.orgg:xorg-x11-server:*:*:*:*:*:*:*:*",
-            "cpe:2.3:a:x.orgg:xwayland:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:xorg:xserver:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:xorg:xwayland:*:*:*:*:*:*:*:*"
         ],
@@ -39406,19 +39407,17 @@
             "\"n/a\":\"xorg-server\"",
             "\"n/a\":\"xorg-x11-server\"",
             "\"x.org\":\"server\"",
+            "\"x.org\":\"x_server\"",
             "\"x.org\":\"xorg-server\"",
             "\"x.org\":\"xorg-x11-server\"",
             "\"x.org\":\"xwayland\"",
-            "\"x.orgg\":\"xorg-x11-server\"",
-            "\"x.orgg\":\"xwayland\"",
             "\"xorg\":\"xserver\"",
             "\"xorg\":\"xwayland\""
         ],
         "CPEs": [
+            "cpe:2.3:a:x.org:x_server:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:x.org:xorg-x11-server:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:x.org:xwayland:*:*:*:*:*:*:*:*",
-            "cpe:2.3:a:x.orgg:xorg-x11-server:*:*:*:*:*:*:*:*",
-            "cpe:2.3:a:x.orgg:xwayland:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:xorg:xserver:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:xorg:xwayland:*:*:*:*:*:*:*:*"
         ],
