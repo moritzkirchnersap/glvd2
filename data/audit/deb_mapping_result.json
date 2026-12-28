@@ -1345,19 +1345,25 @@
             "pkg:deb/debian/activemq": 1
         },
         "\"apache software foundation\":\"apache activemq all\"": {
-            "pkg:deb/debian/activemq": 19
+            "pkg:deb/debian/activemq": 32
         },
         "\"apache software foundation\":\"apache activemq amqp\"": {
             "pkg:deb/debian/activemq": 1
         },
         "\"apache software foundation\":\"apache activemq broker\"": {
-            "pkg:deb/debian/activemq": 14
+            "pkg:deb/debian/activemq": 22
         },
         "\"apache software foundation\":\"apache activemq client\"": {
-            "pkg:deb/debian/activemq": 4
+            "pkg:deb/debian/activemq": 7
+        },
+        "\"apache software foundation\":\"apache activemq http\"": {
+            "pkg:deb/debian/activemq": 1
+        },
+        "\"apache software foundation\":\"apache activemq jaas\"": {
+            "pkg:deb/debian/activemq": 1
         },
         "\"apache software foundation\":\"apache activemq kahadb\"": {
-            "pkg:deb/debian/activemq": 1
+            "pkg:deb/debian/activemq": 2
         },
         "\"apache software foundation\":\"apache activemq legacy openwire module\"": {
             "pkg:deb/debian/activemq": 1
@@ -1366,6 +1372,12 @@
             "pkg:deb/debian/activemq": 1
         },
         "\"apache software foundation\":\"apache activemq mqtt\"": {
+            "pkg:deb/debian/activemq": 1
+        },
+        "\"apache software foundation\":\"apache activemq openwire legacy\"": {
+            "pkg:deb/debian/activemq": 1
+        },
+        "\"apache software foundation\":\"apache activemq osgi\"": {
             "pkg:deb/debian/activemq": 1
         },
         "\"apache software foundation\":\"apache activemq runtime config\"": {
@@ -1381,7 +1393,7 @@
             "pkg:deb/debian/activemq": 3
         },
         "\"apache software foundation\":\"apache activemq\"": {
-            "pkg:deb/debian/activemq": 39
+            "pkg:deb/debian/activemq": 52
         },
         "\"apache software foundation\":\"apache airflow cncf kubernetes provider\"": {
             "pkg:deb/debian/airflow": 1
@@ -1469,8 +1481,8 @@
             "pkg:deb/debian/jenkins-commons-jelly": 1
         },
         "\"apache software foundation\":\"apache commons lang\"": {
-            "pkg:deb/debian/libcommons-lang-java": 1,
-            "pkg:deb/debian/libcommons-lang3-java": 1
+            "pkg:deb/debian/libcommons-lang-java": 4,
+            "pkg:deb/debian/libcommons-lang3-java": 4
         },
         "\"apache software foundation\":\"apache commons net\"": {
             "pkg:deb/debian/libcommons-net-java": 1
@@ -1638,7 +1650,7 @@
             "pkg:deb/debian/apache-mesos": 5
         },
         "\"apache software foundation\":\"apache mina sshd\"": {
-            "pkg:deb/debian/libmina-sshd-java": 17
+            "pkg:deb/debian/libmina-sshd-java": 23
         },
         "\"apache software foundation\":\"apache mina\"": {
             "pkg:deb/debian/mina": 8,
@@ -2536,6 +2548,9 @@
         "\"beetbox\":\"beets\"": {
             "pkg:deb/debian/beets": 1
         },
+        "\"bellard\":\"quickjs\"": {
+            "pkg:deb/debian/quickjs-ng": 1
+        },
         "\"belledonnecommunications\":\"linphone-sdk\"": {
             "pkg:deb/debian/mediastreamer2": 1
         },
@@ -2606,7 +2621,7 @@
             "pkg:deb/debian/binutils": 1
         },
         "\"binwiederhier\":\"ntfy\"": {
-            "pkg:deb/debian/ntfy": 4
+            "pkg:deb/debian/ntfy": 5
         },
         "\"biojppm\":\"rapidyaml\"": {
             "pkg:deb/debian/rapidyaml": 1
@@ -3466,7 +3481,7 @@
             "pkg:deb/debian/python-flask-cors": 5
         },
         "\"corydolphin\":\"flask-cors\"": {
-            "pkg:deb/debian/python-flask-cors": 2
+            "pkg:deb/debian/python-flask-cors": 3
         },
         "\"cosimo\":\"net::statsd\"": {
             "pkg:deb/debian/libnet-statsd-perl": 1
@@ -3622,6 +3637,9 @@
         },
         "\"dbeaver\":\"dbeaver/dbeaver\"": {
             "pkg:deb/debian/dbeaver": 1
+        },
+        "\"dbmail\":\"dbmail\"": {
+            "pkg:deb/debian/dbmail": 2
         },
         "\"dbook\":\"www::oauth\"": {
             "pkg:deb/debian/libwww-oauth-perl": 1
@@ -4384,7 +4402,7 @@
             "pkg:deb/debian/libcatalyst-plugin-authentication-perl": 1
         },
         "\"ether\":\"etherpad\"": {
-            "pkg:deb/debian/etherpad-lite": 7
+            "pkg:deb/debian/etherpad-lite": 8
         },
         "\"ether\":\"etherpad-lite\"": {
             "pkg:deb/debian/etherpad-lite": 1
@@ -4618,6 +4636,9 @@
             "pkg:deb/debian/node-websocket-driver": 1,
             "pkg:deb/debian/ruby-websocket-driver": 1,
             "pkg:deb/debian/ruby-websocket-extensions": 1
+        },
+        "\"fb55\":\"css-select\"": {
+            "pkg:deb/debian/node-css-select": 1
         },
         "\"fb55\":\"css-what\"": {
             "pkg:deb/debian/node-css-what": 3
@@ -5031,7 +5052,7 @@
         },
         "\"ggml-org\":\"llama.cpp\"": {
             "pkg:deb/debian/ggml": 1,
-            "pkg:deb/debian/llama.cpp": 43
+            "pkg:deb/debian/llama.cpp": 44
         },
         "\"ggml-org\":\"whisper.cpp\"": {
             "pkg:deb/debian/whisper.cpp": 6
@@ -5072,7 +5093,7 @@
             "pkg:deb/debian/golang-github-gin-contrib-cors": 1
         },
         "\"gin-gonic\":\"gin\"": {
-            "pkg:deb/debian/golang-github-gin-gonic-gin": 1
+            "pkg:deb/debian/golang-github-gin-gonic-gin": 2
         },
         "\"git\":\"git\"": {
             "pkg:deb/debian/git": 30
@@ -5467,7 +5488,7 @@
             "pkg:deb/debian/coreutils": 2
         },
         "\"gnu\":\"cpio\"": {
-            "pkg:deb/debian/cpio": 3
+            "pkg:deb/debian/cpio": 4
         },
         "\"gnu\":\"diffutils\"": {
             "pkg:deb/debian/diffutils": 1
@@ -5548,7 +5569,7 @@
             "pkg:deb/debian/autogen": 1
         },
         "\"gnu\":\"libredwg\"": {
-            "pkg:deb/debian/libredwg": 16
+            "pkg:deb/debian/libredwg": 17
         },
         "\"gnu\":\"m4\"": {
             "pkg:deb/debian/m4": 1
@@ -6647,6 +6668,9 @@
             "pkg:deb/debian/php-guzzlehttp-psr7": 6,
             "pkg:deb/debian/php-nyholm-psr7": 1
         },
+        "\"gwsw\":\"less\"": {
+            "pkg:deb/debian/less": 1
+        },
         "\"h. peter anvin\":\"tftp-hpa\"": {
             "pkg:deb/debian/tftp-hpa": 1
         },
@@ -6830,31 +6854,37 @@
             "pkg:deb/debian/haproxy": 1
         },
         "\"haproxy technologies\":\"kubernetes ingress controller enterprise\"": {
-            "pkg:deb/debian/haproxy": 1
+            "pkg:deb/debian/haproxy": 2
         },
         "\"haproxy\":\"aloha appliance\"": {
             "pkg:deb/debian/haproxy": 1
         },
         "\"haproxy\":\"haproxy aloha\"": {
-            "pkg:deb/debian/haproxy": 5
+            "pkg:deb/debian/haproxy": 9
+        },
+        "\"haproxy\":\"haproxy community edition kubernetes ingress controller\"": {
+            "pkg:deb/debian/haproxy": 1
         },
         "\"haproxy\":\"haproxy enterprise edition\"": {
-            "pkg:deb/debian/haproxy": 2
+            "pkg:deb/debian/haproxy": 5
+        },
+        "\"haproxy\":\"haproxy enterprise kubernetes ingress controller\"": {
+            "pkg:deb/debian/haproxy": 1
         },
         "\"haproxy\":\"haproxy enterprise\"": {
-            "pkg:deb/debian/haproxy": 6
+            "pkg:deb/debian/haproxy": 7
         },
         "\"haproxy\":\"haproxy kubernetes ingress controller\"": {
-            "pkg:deb/debian/haproxy": 2
+            "pkg:deb/debian/haproxy": 5
         },
         "\"haproxy\":\"haproxy unified gateway for kubernetes\"": {
-            "pkg:deb/debian/haproxy": 2
+            "pkg:deb/debian/haproxy": 6
         },
         "\"haproxy\":\"haproxy\"": {
-            "pkg:deb/debian/haproxy": 18
+            "pkg:deb/debian/haproxy": 22
         },
         "\"haproxy\":\"kubernetes ingress controller enterprise\"": {
-            "pkg:deb/debian/haproxy": 1
+            "pkg:deb/debian/haproxy": 3
         },
         "\"haproxy\":\"kubernetes ingress controller\"": {
             "pkg:deb/debian/haproxy": 1
@@ -7564,7 +7594,7 @@
         },
         "\"jackc\":\"pgx\"": {
             "pkg:deb/debian/golang-github-jackc-pgconn": 1,
-            "pkg:deb/debian/golang-github-jackc-pgx": 2,
+            "pkg:deb/debian/golang-github-jackc-pgx": 3,
             "pkg:deb/debian/golang-github-jackc-pgx-v5": 1
         },
         "\"james-heinrich\":\"getid3\"": {
@@ -8691,7 +8721,7 @@
             "pkg:deb/debian/limesurvey": 19
         },
         "\"limesurvey\":\"limesurvey\"": {
-            "pkg:deb/debian/limesurvey": 18
+            "pkg:deb/debian/limesurvey": 19
         },
         "\"linaro/op-tee\":\"op-tee\"": {
             "pkg:deb/debian/optee-os": 7
@@ -9137,7 +9167,7 @@
             "pkg:deb/debian/gdcm": 1
         },
         "\"meetecho\":\"janus webrtc server\"": {
-            "pkg:deb/debian/janus": 1
+            "pkg:deb/debian/janus": 2
         },
         "\"meetecho\":\"janus-gateway\"": {
             "pkg:deb/debian/janus": 3
@@ -9756,6 +9786,9 @@
         },
         "\"mongodb, inc.\":\"mongodb server\"": {
             "pkg:deb/debian/mongodb": 7
+        },
+        "\"mongoosejs\":\"mongoose\"": {
+            "pkg:deb/debian/mongoose": 1
         },
         "\"monitoring-plugins\":\"monitoring-plugins\"": {
             "pkg:deb/debian/monitoring-plugins": 1
@@ -11674,7 +11707,7 @@
             "pkg:deb/debian/open-vm-tools": 2
         },
         "\"n/a\":\"open5gs\"": {
-            "pkg:deb/debian/open5gs": 132
+            "pkg:deb/debian/open5gs": 133
         },
         "\"n/a\":\"open62541\"": {
             "pkg:deb/debian/open62541": 2
@@ -12978,7 +13011,7 @@
             "pkg:deb/debian/node-undici": 16
         },
         "\"nodemailer\":\"nodemailer\"": {
-            "pkg:deb/debian/node-nodemailer": 28
+            "pkg:deb/debian/node-nodemailer": 29
         },
         "\"noderedis\":\"node-redis\"": {
             "pkg:deb/debian/node-redis": 1
@@ -14092,7 +14125,8 @@
             "pkg:deb/debian/designate": 2
         },
         "\"openstack\":\"glance\"": {
-            "pkg:deb/debian/glance": 5
+            "pkg:deb/debian/glance": 6,
+            "pkg:deb/debian/python-glance-store": 1
         },
         "\"openstack\":\"horizon\"": {
             "pkg:deb/debian/horizon": 2
@@ -15118,7 +15152,7 @@
             "pkg:deb/debian/postgresql-9.6": 6
         },
         "\"postgresql\":\"psqlodbc\"": {
-            "pkg:deb/debian/psqlodbc": 35
+            "pkg:deb/debian/psqlodbc": 43
         },
         "\"postorius project\":\"postorius\"": {
             "pkg:deb/debian/postorius": 1
@@ -15778,7 +15812,7 @@
             "pkg:deb/debian/rabbitmq-java-client": 11
         },
         "\"rabbitmq\":\"rabbitmq-server\"": {
-            "pkg:deb/debian/rabbitmq-server": 102
+            "pkg:deb/debian/rabbitmq-server": 104
         },
         "\"rack\":\"rack\"": {
             "pkg:deb/debian/ruby-rack": 43
@@ -18364,6 +18398,9 @@
             "pkg:deb/debian/qemu-kvm": 1,
             "pkg:deb/debian/slirp4netns": 1
         },
+        "\"smallvec\":\"smallvec\"": {
+            "pkg:deb/debian/rust-smallvec": 1
+        },
         "\"smartbear\":\"swagger_ui\"": {
             "pkg:deb/debian/node-swagger-ui": 1,
             "pkg:deb/debian/swagger-ui": 1
@@ -19286,7 +19323,7 @@
             "pkg:deb/debian/grub2": 2
         },
         "\"the hdf group\":\"hdf5\"": {
-            "pkg:deb/debian/hdf5": 25
+            "pkg:deb/debian/hdf5": 26
         },
         "\"the hdf group\":\"scale-offset filter\"": {
             "pkg:deb/debian/hdf5": 1
@@ -20195,7 +20232,7 @@
             "pkg:deb/debian/haskell-xml-conduit": 1
         },
         "\"uriparser project\":\"uriparser\"": {
-            "pkg:deb/debian/uriparser": 1
+            "pkg:deb/debian/uriparser": 2
         },
         "\"uriparser\":\"uriparser\"": {
             "pkg:deb/debian/uriparser": 3
@@ -20332,7 +20369,7 @@
         },
         "\"vim\":\"vim\"": {
             "pkg:deb/debian/libvterm": 1,
-            "pkg:deb/debian/vim": 81
+            "pkg:deb/debian/vim": 87
         },
         "\"vim\":\"vim/vim\"": {
             "pkg:deb/debian/vim": 159
@@ -20436,7 +20473,7 @@
             "pkg:deb/debian/wpa": 9
         },
         "\"w1.fi\":\"wpa_supplicant\"": {
-            "pkg:deb/debian/wpa": 3
+            "pkg:deb/debian/wpa": 4
         },
         "\"warmcat\":\"libwebsocket\"": {
             "pkg:deb/debian/libwebsockets": 1
@@ -21757,6 +21794,9 @@
         "cpe:2.3:a:bcit-ci:codeigniter:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/codeigniter": 2
         },
+        "cpe:2.3:a:bellard:quickjs:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/quickjs-ng": 1
+        },
         "cpe:2.3:a:bencollins:jwt_c_library:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libjwt": 1
         },
@@ -22065,6 +22105,9 @@
         "cpe:2.3:a:dbcli:mycli:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/mycli": 1
         },
+        "cpe:2.3:a:dbmail:dbmail:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/dbmail": 2
+        },
         "cpe:2.3:a:dcit:perl-cryptx:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libcryptx-perl": 1
         },
@@ -22265,6 +22308,9 @@
         "cpe:2.3:a:ethereum:go_ethereum:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-go-ethereum": 3
         },
+        "cpe:2.3:a:etherpad:etherpad:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/etherpad-lite": 1
+        },
         "cpe:2.3:a:ettercap-project:ettercap:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ettercap": 12
         },
@@ -22360,6 +22406,9 @@
         },
         "cpe:2.3:a:flask-caching_project:flask-caching:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/flask-caching": 1
+        },
+        "cpe:2.3:a:flask-cors_project:flask-cors:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/python-flask-cors": 1
         },
         "cpe:2.3:a:flatpak:flatpak:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/flatpak": 6
@@ -22490,7 +22539,7 @@
             "pkg:deb/debian/llama.cpp": 9
         },
         "cpe:2.3:a:ggml-org:llama.cpp:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/llama.cpp": 11
+            "pkg:deb/debian/llama.cpp": 12
         },
         "cpe:2.3:a:ggml-org:whisper.cpp:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/whisper.cpp": 5
@@ -22518,7 +22567,7 @@
             "pkg:deb/debian/golang-github-gin-contrib-cors": 1
         },
         "cpe:2.3:a:gin-gonic:gin:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/golang-github-gin-gonic-gin": 1
+            "pkg:deb/debian/golang-github-gin-gonic-gin": 2
         },
         "cpe:2.3:a:git-ecosystem:git-credential-manager:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/git-credential-manager": 1
@@ -22622,7 +22671,7 @@
             "pkg:deb/debian/binutils": 19
         },
         "cpe:2.3:a:gnu:cpio:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/cpio": 3
+            "pkg:deb/debian/cpio": 4
         },
         "cpe:2.3:a:gnu:emacs:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/emacs": 10,
@@ -22665,7 +22714,7 @@
             "pkg:deb/debian/libidn": 1
         },
         "cpe:2.3:a:gnu:libredwg:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libredwg": 16
+            "pkg:deb/debian/libredwg": 17
         },
         "cpe:2.3:a:gnu:m4:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/m4": 1
@@ -23061,7 +23110,7 @@
         },
         "cpe:2.3:a:jackc:pgx:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-jackc-pgconn": 1,
-            "pkg:deb/debian/golang-github-jackc-pgx": 2
+            "pkg:deb/debian/golang-github-jackc-pgx": 3
         },
         "cpe:2.3:a:janeczku:calibre-web:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/calibre-web": 6
@@ -23453,7 +23502,7 @@
             "pkg:deb/debian/lighttpd": 3
         },
         "cpe:2.3:a:limesurvey:limesurvey:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/limesurvey": 16
+            "pkg:deb/debian/limesurvey": 17
         },
         "cpe:2.3:a:limesurvey:limesurvey_community_edition:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/limesurvey": 19
@@ -23730,6 +23779,9 @@
         "cpe:2.3:a:mongodb:python_driver:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/pymongo": 1
         },
+        "cpe:2.3:a:mongoosejs:mongoose:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/mongoose": 1
+        },
         "cpe:2.3:a:moodle:h5p:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/moodle": 2
         },
@@ -24000,7 +24052,7 @@
             "pkg:deb/debian/node-undici": 4
         },
         "cpe:2.3:a:nodemailer:nodemailer:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/node-nodemailer": 26
+            "pkg:deb/debian/node-nodemailer": 27
         },
         "cpe:2.3:a:nokogiri:nokogiri:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ruby-nokogiri": 4
@@ -24183,7 +24235,7 @@
             "pkg:deb/debian/dovecot": 1
         },
         "cpe:2.3:a:open5gs:open5gs:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/open5gs": 135
+            "pkg:deb/debian/open5gs": 136
         },
         "cpe:2.3:a:open62541:open62541:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/open62541": 6
@@ -24288,7 +24340,8 @@
             "pkg:deb/debian/designate": 2
         },
         "cpe:2.3:a:openstack:glance:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/glance": 5
+            "pkg:deb/debian/glance": 6,
+            "pkg:deb/debian/python-glance-store": 1
         },
         "cpe:2.3:a:openstack:horizon:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/horizon": 2
@@ -25250,6 +25303,9 @@
         "cpe:2.3:a:sensiolabs:symfony:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/symfony": 17
         },
+        "cpe:2.3:a:servo:smallvec:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/rust-smallvec": 1
+        },
         "cpe:2.3:a:sftpgo_project:sftpgo:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/sftpgo": 2
         },
@@ -25642,7 +25698,7 @@
             "pkg:deb/debian/unshield": 1
         },
         "cpe:2.3:a:uriparser_project:uriparser:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/uriparser": 3
+            "pkg:deb/debian/uriparser": 4
         },
         "cpe:2.3:a:usermin:usermin:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/usermin": 1
@@ -25714,7 +25770,7 @@
             "pkg:deb/debian/wpa": 9
         },
         "cpe:2.3:a:w1.fi:wpa_supplicant:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/wpa": 3
+            "pkg:deb/debian/wpa": 4
         },
         "cpe:2.3:a:warmcat:libwebsockets:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libwebsockets": 3
@@ -29026,7 +29082,7 @@
             "pkg:deb/debian/rex": 1
         },
         "\"https://cpan.org/modules\":\"SQL-Abstract\"": {
-            "pkg:deb/debian/libsql-abstract-perl": 4
+            "pkg:deb/debian/libsql-abstract-perl": 5
         },
         "\"https://cpan.org/modules\":\"Sereal-Decoder\"": {
             "pkg:deb/debian/libsereal-decoder-perl": 1,
@@ -30087,7 +30143,7 @@
             "pkg:deb/debian/log4net": 1
         },
         "\"https://odbc.postgresql.org/\":\"psqlodbc\"": {
-            "pkg:deb/debian/psqlodbc": 23
+            "pkg:deb/debian/psqlodbc": 31
         },
         "\"https://packagehub.suse.com/\":\"pam\"": {
             "pkg:deb/debian/pam": 1
@@ -31207,24 +31263,33 @@
             "pkg:deb/debian/jasperreports": 1
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-all\"": {
-            "pkg:deb/debian/activemq": 19
+            "pkg:deb/debian/activemq": 30
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-amqp\"": {
             "pkg:deb/debian/activemq": 1
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-broker\"": {
-            "pkg:deb/debian/activemq": 16
+            "pkg:deb/debian/activemq": 22
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-client\"": {
-            "pkg:deb/debian/activemq": 5
+            "pkg:deb/debian/activemq": 8
+        },
+        "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-http\"": {
+            "pkg:deb/debian/activemq": 1
+        },
+        "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-jaas\"": {
+            "pkg:deb/debian/activemq": 1
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-kahadb-store\"": {
-            "pkg:deb/debian/activemq": 1
+            "pkg:deb/debian/activemq": 2
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-mqtt\"": {
             "pkg:deb/debian/activemq": 2
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-openwire-legacy\"": {
+            "pkg:deb/debian/activemq": 2
+        },
+        "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-osgi\"": {
             "pkg:deb/debian/activemq": 1
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-runtime-config\"": {
@@ -31237,7 +31302,7 @@
             "pkg:deb/debian/activemq": 3
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:apache-activemq\"": {
-            "pkg:deb/debian/activemq": 27
+            "pkg:deb/debian/activemq": 38
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:apache-web-console\"": {
             "pkg:deb/debian/activemq": 1
@@ -31267,9 +31332,13 @@
             "pkg:deb/debian/tomcat11": 1,
             "pkg:deb/debian/tomcat9": 1
         },
+        "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang\"": {
+            "pkg:deb/debian/libcommons-lang-java": 3,
+            "pkg:deb/debian/libcommons-lang3-java": 3
+        },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang3\"": {
-            "pkg:deb/debian/libcommons-lang-java": 1,
-            "pkg:deb/debian/libcommons-lang3-java": 1
+            "pkg:deb/debian/libcommons-lang-java": 4,
+            "pkg:deb/debian/libcommons-lang3-java": 4
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-vfs2\"": {
             "pkg:deb/debian/commons-vfs": 2
@@ -31388,6 +31457,9 @@
             "pkg:deb/debian/apache-log4j1.2": 1,
             "pkg:deb/debian/apache-log4j2": 1
         },
+        "\"https://repo.maven.apache.org/maven2\":\"org.apache.mina.sshd:sshd-core\"": {
+            "pkg:deb/debian/libmina-sshd-java": 2
+        },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.mina:mina-core\"": {
             "pkg:deb/debian/mina": 3,
             "pkg:deb/debian/mina2": 3
@@ -31473,7 +31545,7 @@
             "pkg:deb/debian/apache-spark": 1
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.sshd:sshd-core\"": {
-            "pkg:deb/debian/libmina-sshd-java": 3
+            "pkg:deb/debian/libmina-sshd-java": 5
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.sshd:sshd-git\"": {
             "pkg:deb/debian/libmina-sshd-java": 4
@@ -31482,10 +31554,10 @@
             "pkg:deb/debian/libmina-sshd-java": 2
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.sshd:sshd-scp\"": {
-            "pkg:deb/debian/libmina-sshd-java": 2
+            "pkg:deb/debian/libmina-sshd-java": 3
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.sshd:sshd-sftp\"": {
-            "pkg:deb/debian/libmina-sshd-java": 2
+            "pkg:deb/debian/libmina-sshd-java": 3
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.struts\"": {
             "pkg:deb/debian/libstruts1.2-java": 2
@@ -32222,6 +32294,9 @@
         "pkg:cargo/sequoia-openpgp": {
             "pkg:deb/debian/rust-sequoia-openpgp": 1
         },
+        "pkg:cargo/smallvec": {
+            "pkg:deb/debian/rust-smallvec": 1
+        },
         "pkg:cargo/thrift": {
             "pkg:deb/debian/thrift": 1
         },
@@ -32525,7 +32600,7 @@
             "pkg:deb/debian/rex": 1
         },
         "pkg:cpan/SQL-Abstract": {
-            "pkg:deb/debian/libsql-abstract-perl": 4
+            "pkg:deb/debian/libsql-abstract-perl": 5
         },
         "pkg:cpan/Spreadsheet-XLSX": {
             "pkg:deb/debian/libspreadsheet-xlsx-perl": 1
@@ -32721,10 +32796,10 @@
             "pkg:deb/debian/librecad": 1
         },
         "pkg:github/LibreDWG/libredwg": {
-            "pkg:deb/debian/libredwg": 4
+            "pkg:deb/debian/libredwg": 5
         },
         "pkg:github/LimeSurvey/LimeSurvey": {
-            "pkg:deb/debian/limesurvey": 3
+            "pkg:deb/debian/limesurvey": 4
         },
         "pkg:github/Mindwerks/wildmidi": {
             "pkg:deb/debian/wildmidi": 2
@@ -32816,7 +32891,7 @@
             "pkg:deb/debian/erlang-idna": 1
         },
         "pkg:github/binwiederhier/ntfy": {
-            "pkg:deb/debian/ntfy": 3
+            "pkg:deb/debian/ntfy": 4
         },
         "pkg:github/bitwarden/server": {
             "pkg:deb/debian/bitwarden": 7
@@ -33017,6 +33092,9 @@
         "pkg:github/grokability/snipe-it": {
             "pkg:deb/debian/snipe-it": 1
         },
+        "pkg:github/gwsw/less": {
+            "pkg:deb/debian/less": 1
+        },
         "pkg:github/hackerschoice/dsniff": {
             "pkg:deb/debian/dsniff": 1
         },
@@ -33178,7 +33256,7 @@
             "pkg:deb/debian/libmediainfo": 9
         },
         "pkg:github/meetecho/janus-gateway": {
-            "pkg:deb/debian/janus": 2
+            "pkg:deb/debian/janus": 3
         },
         "pkg:github/memcached/memcached": {
             "pkg:deb/debian/memcached": 1
@@ -33363,6 +33441,9 @@
         },
         "pkg:github/quickjs-ng/quickjs": {
             "pkg:deb/debian/quickjs-ng": 3
+        },
+        "pkg:github/rabbitmq/rabbitmq-server": {
+            "pkg:deb/debian/rabbitmq-server": 2
         },
         "pkg:github/radareorg/radare2": {
             "pkg:deb/debian/radare2": 3
@@ -33569,7 +33650,7 @@
             "pkg:deb/debian/golang-github-getkin-kin-openapi": 1
         },
         "pkg:golang/github.com/gin-gonic/gin": {
-            "pkg:deb/debian/golang-github-gin-gonic-gin": 1
+            "pkg:deb/debian/golang-github-gin-gonic-gin": 2
         },
         "pkg:golang/github.com/go-chi/chi": {
             "pkg:deb/debian/golang-github-go-chi-chi": 1
@@ -33589,6 +33670,9 @@
         },
         "pkg:golang/github.com/henrygd/beszel": {
             "pkg:deb/debian/beszel": 1
+        },
+        "pkg:golang/github.com/jackc/pgx/v5": {
+            "pkg:deb/debian/golang-github-jackc-pgx": 1
         },
         "pkg:golang/github.com/juicedata/juicefs": {
             "pkg:deb/debian/juicefs": 1
@@ -33762,23 +33846,49 @@
         "pkg:maven/net.sourceforge.plantuml/plantuml": {
             "pkg:deb/debian/plantuml": 1
         },
+        "pkg:maven/org.apache.activemq/activemq-all": {
+            "pkg:deb/debian/activemq": 11
+        },
         "pkg:maven/org.apache.activemq/activemq-broker": {
-            "pkg:deb/debian/activemq": 2
+            "pkg:deb/debian/activemq": 8
+        },
+        "pkg:maven/org.apache.activemq/activemq-client": {
+            "pkg:deb/debian/activemq": 3
+        },
+        "pkg:maven/org.apache.activemq/activemq-http": {
+            "pkg:deb/debian/activemq": 1
+        },
+        "pkg:maven/org.apache.activemq/activemq-jaas": {
+            "pkg:deb/debian/activemq": 1
         },
         "pkg:maven/org.apache.activemq/activemq-kahadb-store": {
+            "pkg:deb/debian/activemq": 2
+        },
+        "pkg:maven/org.apache.activemq/activemq-openwire-legacy": {
+            "pkg:deb/debian/activemq": 1
+        },
+        "pkg:maven/org.apache.activemq/activemq-osgi": {
             "pkg:deb/debian/activemq": 1
         },
         "pkg:maven/org.apache.activemq/activemq-runtime-config": {
             "pkg:deb/debian/activemq": 1
         },
         "pkg:maven/org.apache.activemq/apache-activemq": {
-            "pkg:deb/debian/activemq": 3
+            "pkg:deb/debian/activemq": 14
         },
         "pkg:maven/org.apache.axis/axis": {
             "pkg:deb/debian/axis": 1
         },
         "pkg:maven/org.apache.bcel/bcel": {
             "pkg:deb/debian/bcel": 3
+        },
+        "pkg:maven/org.apache.commons/commons-lang": {
+            "pkg:deb/debian/libcommons-lang-java": 3,
+            "pkg:deb/debian/libcommons-lang3-java": 3
+        },
+        "pkg:maven/org.apache.commons/commons-lang3": {
+            "pkg:deb/debian/libcommons-lang-java": 3,
+            "pkg:deb/debian/libcommons-lang3-java": 3
         },
         "pkg:maven/org.apache.directory.api/api-asn1-ber": {
             "pkg:deb/debian/apache-directory-api": 1
@@ -33861,6 +33971,9 @@
             "pkg:deb/debian/apache-log4j1.2": 1,
             "pkg:deb/debian/apache-log4j2": 1
         },
+        "pkg:maven/org.apache.mina.sshd/sshd-core": {
+            "pkg:deb/debian/libmina-sshd-java": 2
+        },
         "pkg:maven/org.apache.mina/mina-core": {
             "pkg:deb/debian/mina": 1,
             "pkg:deb/debian/mina2": 1
@@ -33911,7 +34024,7 @@
             "pkg:deb/debian/lucene-solr": 2
         },
         "pkg:maven/org.apache.sshd/sshd-core": {
-            "pkg:deb/debian/libmina-sshd-java": 2
+            "pkg:deb/debian/libmina-sshd-java": 4
         },
         "pkg:maven/org.apache.sshd/sshd-git": {
             "pkg:deb/debian/libmina-sshd-java": 1
@@ -33920,10 +34033,10 @@
             "pkg:deb/debian/libmina-sshd-java": 2
         },
         "pkg:maven/org.apache.sshd/sshd-scp": {
-            "pkg:deb/debian/libmina-sshd-java": 1
+            "pkg:deb/debian/libmina-sshd-java": 2
         },
         "pkg:maven/org.apache.sshd/sshd-sftp": {
-            "pkg:deb/debian/libmina-sshd-java": 2
+            "pkg:deb/debian/libmina-sshd-java": 3
         },
         "pkg:maven/org.apache.thrift/libthrift": {
             "pkg:deb/debian/thrift": 6
@@ -34082,11 +34195,17 @@
         "pkg:npm/cookies": {
             "pkg:deb/debian/node-cookies": 1
         },
+        "pkg:npm/css-select": {
+            "pkg:deb/debian/node-css-select": 1
+        },
         "pkg:npm/dompurify": {
             "pkg:deb/debian/node-dompurify": 21
         },
         "pkg:npm/domutils": {
             "pkg:deb/debian/node-domutils": 6
+        },
+        "pkg:npm/ep_etherpad-lite": {
+            "pkg:deb/debian/etherpad-lite": 1
         },
         "pkg:npm/extract-zip": {
             "pkg:deb/debian/node-extract-zip": 1
@@ -34165,7 +34284,7 @@
             "pkg:deb/debian/node-node-forge": 1
         },
         "pkg:npm/nodemailer": {
-            "pkg:deb/debian/node-nodemailer": 26
+            "pkg:deb/debian/node-nodemailer": 27
         },
         "pkg:npm/open": {
             "pkg:deb/debian/node-open": 1
@@ -34418,6 +34537,9 @@
         },
         "pkg:pypi/flask-appbuilder": {
             "pkg:deb/debian/flask-appbuilder": 1
+        },
+        "pkg:pypi/flask-cors": {
+            "pkg:deb/debian/python-flask-cors": 1
         },
         "pkg:pypi/flexget": {
             "pkg:deb/debian/flexget": 1

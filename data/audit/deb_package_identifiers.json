@@ -164,10 +164,14 @@
             "\"apache software foundation\":\"apache activemq amqp\"",
             "\"apache software foundation\":\"apache activemq broker\"",
             "\"apache software foundation\":\"apache activemq client\"",
+            "\"apache software foundation\":\"apache activemq http\"",
+            "\"apache software foundation\":\"apache activemq jaas\"",
             "\"apache software foundation\":\"apache activemq kahadb\"",
             "\"apache software foundation\":\"apache activemq legacy openwire module\"",
             "\"apache software foundation\":\"apache activemq mqtt module\"",
             "\"apache software foundation\":\"apache activemq mqtt\"",
+            "\"apache software foundation\":\"apache activemq openwire legacy\"",
+            "\"apache software foundation\":\"apache activemq osgi\"",
             "\"apache software foundation\":\"apache activemq runtime config\"",
             "\"apache software foundation\":\"apache activemq stomp\"",
             "\"apache software foundation\":\"apache activemq web console\"",
@@ -188,9 +192,12 @@
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-amqp\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-broker\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-client\"",
+            "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-http\"",
+            "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-jaas\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-kahadb-store\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-mqtt\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-openwire-legacy\"",
+            "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-osgi\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-runtime-config\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-stomp\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:activemq-web\"",
@@ -198,8 +205,14 @@
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.activemq:apache-web-console\""
         ],
         "PackageURLs": [
+            "pkg:maven/org.apache.activemq/activemq-all",
             "pkg:maven/org.apache.activemq/activemq-broker",
+            "pkg:maven/org.apache.activemq/activemq-client",
+            "pkg:maven/org.apache.activemq/activemq-http",
+            "pkg:maven/org.apache.activemq/activemq-jaas",
             "pkg:maven/org.apache.activemq/activemq-kahadb-store",
+            "pkg:maven/org.apache.activemq/activemq-openwire-legacy",
+            "pkg:maven/org.apache.activemq/activemq-osgi",
             "pkg:maven/org.apache.activemq/activemq-runtime-config",
             "pkg:maven/org.apache.activemq/apache-activemq"
         ]
@@ -3996,6 +4009,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/dbmail": {
+        "VendorProductIDs": [
+            "\"dbmail\":\"dbmail\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:dbmail:dbmail:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/dbus": {
         "VendorProductIDs": [
             "\"n/a\":\"d-bus development branch\"",
@@ -5571,9 +5594,13 @@
             "\"ether\":\"etherpad\"",
             "\"ether\":\"etherpad-lite\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:etherpad:etherpad:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:npm/ep_etherpad-lite"
+        ]
     },
     "pkg:deb/debian/ettercap": {
         "VendorProductIDs": [
@@ -9559,7 +9586,9 @@
             "cpe:2.3:a:jackc:pgx:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:golang/github.com/jackc/pgx/v5"
+        ]
     },
     "pkg:deb/debian/golang-github-jackc-pgx-v5": {
         "VendorProductIDs": [
@@ -10986,7 +11015,9 @@
             "\"haproxy technologies\":\"kubernetes ingress controller enterprise\"",
             "\"haproxy\":\"aloha appliance\"",
             "\"haproxy\":\"haproxy aloha\"",
+            "\"haproxy\":\"haproxy community edition kubernetes ingress controller\"",
             "\"haproxy\":\"haproxy enterprise edition\"",
+            "\"haproxy\":\"haproxy enterprise kubernetes ingress controller\"",
             "\"haproxy\":\"haproxy enterprise\"",
             "\"haproxy\":\"haproxy kubernetes ingress controller\"",
             "\"haproxy\":\"haproxy unified gateway for kubernetes\"",
@@ -13849,6 +13880,7 @@
     "pkg:deb/debian/less": {
         "VendorProductIDs": [
             "\"greenwoodsoftware\":\"less\"",
+            "\"gwsw\":\"less\"",
             "\"netapp\":\"less\""
         ],
         "CPEs": [
@@ -13856,7 +13888,9 @@
             "cpe:2.3:a:netapp:less:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/gwsw/less"
+        ]
     },
     "pkg:deb/debian/letodms": {
         "VendorProductIDs": [
@@ -14453,9 +14487,13 @@
         "CPEs": null,
         "PackageIDs": [
             "\"https://repo.maven.apache.org/maven2\":\"commons-lang:commons-lang\"",
+            "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang3\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:maven/org.apache.commons/commons-lang",
+            "pkg:maven/org.apache.commons/commons-lang3"
+        ]
     },
     "pkg:deb/debian/libcommons-lang3-java": {
         "VendorProductIDs": [
@@ -14464,9 +14502,13 @@
         "CPEs": null,
         "PackageIDs": [
             "\"https://repo.maven.apache.org/maven2\":\"commons-lang:commons-lang\"",
+            "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang3\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:maven/org.apache.commons/commons-lang",
+            "pkg:maven/org.apache.commons/commons-lang3"
+        ]
     },
     "pkg:deb/debian/libcommons-net-java": {
         "VendorProductIDs": [
@@ -16013,6 +16055,7 @@
         ],
         "CPEs": null,
         "PackageIDs": [
+            "\"https://repo.maven.apache.org/maven2\":\"org.apache.mina.sshd:sshd-core\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.sshd:sshd-core\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.sshd:sshd-git\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.sshd:sshd-ldap\"",
@@ -16020,6 +16063,7 @@
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.sshd:sshd-sftp\""
         ],
         "PackageURLs": [
+            "pkg:maven/org.apache.mina.sshd/sshd-core",
             "pkg:maven/org.apache.sshd/sshd-core",
             "pkg:maven/org.apache.sshd/sshd-git",
             "pkg:maven/org.apache.sshd/sshd-ldap",
@@ -20157,10 +20201,12 @@
     },
     "pkg:deb/debian/mongoose": {
         "VendorProductIDs": [
-            "\"cesanta\":\"mongoose\""
+            "\"cesanta\":\"mongoose\"",
+            "\"mongoosejs\":\"mongoose\""
         ],
         "CPEs": [
-            "cpe:2.3:a:cesanta:mongoose:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:cesanta:mongoose:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:mongoosejs:mongoose:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": [
@@ -21842,6 +21888,16 @@
         ],
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/node-css-select": {
+        "VendorProductIDs": [
+            "\"fb55\":\"css-select\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:npm/css-select"
+        ]
     },
     "pkg:deb/debian/node-css-what": {
         "VendorProductIDs": [
@@ -29532,10 +29588,13 @@
             "\"corydolphin\":\"flask-cors\""
         ],
         "CPEs": [
-            "cpe:2.3:a:corydolphin:flask-cors:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:corydolphin:flask-cors:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:flask-cors_project:flask-cors:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:pypi/flask-cors"
+        ]
     },
     "pkg:deb/debian/python-flask-httpauth": {
         "VendorProductIDs": [
@@ -29561,9 +29620,12 @@
     },
     "pkg:deb/debian/python-glance-store": {
         "VendorProductIDs": [
-            "\"n/a\":\"openstack\""
+            "\"n/a\":\"openstack\"",
+            "\"openstack\":\"glance\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:openstack:glance:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"python-glance-store\"",
             "\"https://github.com/openstack/glance_store/\":\"glance-store\""
@@ -31148,10 +31210,12 @@
     },
     "pkg:deb/debian/quickjs-ng": {
         "VendorProductIDs": [
+            "\"bellard\":\"quickjs\"",
             "\"quickjs-ng\":\"quickjs\"",
             "\"quickjs-ng\":\"quickjs-ng\""
         ],
         "CPEs": [
+            "cpe:2.3:a:bellard:quickjs:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:quickjs_project:quickjs:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
@@ -31266,6 +31330,7 @@
         ],
         "PackageURLs": [
             "pkg:github/ninenines/cowlib",
+            "pkg:github/rabbitmq/rabbitmq-server",
             "pkg:hex/amqp10_client",
             "pkg:hex/cowlib"
         ]
@@ -34126,6 +34191,18 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/rust-smallvec": {
+        "VendorProductIDs": [
+            "\"smallvec\":\"smallvec\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:servo:smallvec:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:cargo/smallvec"
+        ]
     },
     "pkg:deb/debian/rust-snow": {
         "VendorProductIDs": [
