@@ -3030,6 +3030,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/citadel": {
+        "VendorProductIDs": [
+            "\"everydaythingssoftware\":\"citadel\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/everydaythingssoftware/citadel"
+        ]
+    },
     "pkg:deb/debian/civetweb": {
         "VendorProductIDs": [
             "\"civetweb\":\"civetweb\"",
@@ -4476,12 +4486,9 @@
     },
     "pkg:deb/debian/dnspython": {
         "VendorProductIDs": [
-            "\"eventlet\":\"eventlet\"",
             "\"rthalley\":\"dnspython\""
         ],
-        "CPEs": [
-            "cpe:2.3:a:eventlet:eventlet:*:*:*:*:*:*:*:*"
-        ],
+        "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -9389,6 +9396,16 @@
             "\"https://github.com/go-viper/mapstructure/\":\"github.com/go-viper/mapstructure/v2\""
         ],
         "PackageURLs": null
+    },
+    "pkg:deb/debian/golang-github-goccy-go-json": {
+        "VendorProductIDs": [
+            "\"goccy\":\"go-json\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:golang/github.com/goccy/go-json"
+        ]
     },
     "pkg:deb/debian/golang-github-gofiber-fiber": {
         "VendorProductIDs": [
@@ -14740,6 +14757,7 @@
     },
     "pkg:deb/debian/libcrypto%2B%2B": {
         "VendorProductIDs": [
+            "\"cryptopp\":\"crypto++\"",
             "\"cryptopp\":\"crypto\\\\+\\\\+\""
         ],
         "CPEs": [
@@ -16164,7 +16182,9 @@
         "PackageIDs": [
             "\"https://cpan.org/modules\":\"Mojolicious\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:cpan/Mojolicious"
+        ]
     },
     "pkg:deb/debian/libmongocrypt": {
         "VendorProductIDs": [
@@ -20488,6 +20508,7 @@
         ],
         "PackageIDs": null,
         "PackageURLs": [
+            "pkg:maven/org.msgpack/jackson-dataformat-msgpack",
             "pkg:maven/org.msgpack/msgpack-core"
         ]
     },
@@ -25975,6 +25996,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/osmo-pcu": {
+        "VendorProductIDs": [
+            "\"osmocom\":\"osmo-pcu\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/osmo-sgsn": {
         "VendorProductIDs": [
             "\"osmocom\":\"osmo-sgsn\""
@@ -29203,6 +29232,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/python-apsw": {
+        "VendorProductIDs": [
+            "\"rogerbinns\":\"apsw\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/apsw"
+        ]
+    },
     "pkg:deb/debian/python-apt": {
         "VendorProductIDs": [
             "\"canonical\":\"python-apt\""
@@ -32214,7 +32253,9 @@
         "VendorProductIDs": [
             "\"tomojitakasu\":\"rtklib\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:rtklib:rtklib:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:github/tomojitakasu/RTKLIB"
@@ -34963,16 +35004,20 @@
     "pkg:deb/debian/simplesamlphp": {
         "VendorProductIDs": [
             "\"n/a\":\"rob richards xmlseclibs\"",
+            "\"robrichards\":\"xmlseclibs\"",
             "\"simplesamlphp\":\"saml2\"",
             "\"simplesamlphp\":\"simplesamlphp\"",
-            "\"simplesamlphp\":\"xml-common\""
+            "\"simplesamlphp\":\"xml-common\"",
+            "\"simplesamlphp\":\"xml-security\""
         ],
         "CPEs": [
             "cpe:2.3:a:simplesamlphp:saml2:*:*:*:*:*:*:*:*",
-            "cpe:2.3:a:simplesamlphp:xml-common:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:simplesamlphp:xml-common:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:xmlseclibs_project:xmlseclibs:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": [
+            "pkg:composer/robrichards/xmlseclibs",
             "pkg:composer/simplesamlphp/saml2"
         ]
     },
@@ -38095,7 +38140,10 @@
     },
     "pkg:deb/debian/vnu": {
         "VendorProductIDs": [
-            "\"the nu html checker\":\"the nu html checker\""
+            "\"nu.validator\":\"validator\"",
+            "\"the nu html checker\":\"the nu html checker\"",
+            "\"validator\":\"validator\"",
+            "\"validator\":\"vnu-jar\""
         ],
         "CPEs": [
             "cpe:2.3:a:the_nu_html_checker:the_nu_html_checker:*:*:*:*:*:*:*:*"
@@ -39385,8 +39433,6 @@
             "\"x.org\":\"server\"",
             "\"x.org\":\"x server\"",
             "\"x.org\":\"x_server\"",
-            "\"x.org\":\"xorg-server\"",
-            "\"x.org\":\"xorg-x11-server\"",
             "\"x.org\":\"xwayland\"",
             "\"xorg\":\"xorg-x11-server\"",
             "\"xorg\":\"xserver\"",
@@ -39394,7 +39440,6 @@
         ],
         "CPEs": [
             "cpe:2.3:a:x.org:x_server:*:*:*:*:*:*:*:*",
-            "cpe:2.3:a:x.org:xorg-x11-server:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:x.org:xwayland:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:xorg:xserver:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:xorg:xwayland:*:*:*:*:*:*:*:*"
@@ -39485,15 +39530,12 @@
             "\"n/a\":\"xorg-x11-server\"",
             "\"x.org\":\"server\"",
             "\"x.org\":\"x_server\"",
-            "\"x.org\":\"xorg-server\"",
-            "\"x.org\":\"xorg-x11-server\"",
             "\"x.org\":\"xwayland\"",
             "\"xorg\":\"xserver\"",
             "\"xorg\":\"xwayland\""
         ],
         "CPEs": [
             "cpe:2.3:a:x.org:x_server:*:*:*:*:*:*:*:*",
-            "cpe:2.3:a:x.org:xorg-x11-server:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:x.org:xwayland:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:xorg:xserver:*:*:*:*:*:*:*:*",
             "cpe:2.3:a:xorg:xwayland:*:*:*:*:*:*:*:*"
