@@ -50,6 +50,10 @@
         "\"@builder.io\":\"qwik\"": {
             "pkg:deb/debian/qwik": 1
         },
+        "\"@isaacs\":\"nonrecursive-glob-match\"": {
+            "pkg:deb/debian/node-isaacs-nonrecursive-glob-match": 1,
+            "pkg:deb/debian/node-minimatch": 1
+        },
         "\"@xmldom\":\"xmldom\"": {
             "pkg:deb/debian/node-xmldom": 15
         },
@@ -451,10 +455,11 @@
             "pkg:deb/debian/sogo": 1
         },
         "\"alinto\":\"sogo\"": {
-            "pkg:deb/debian/sogo": 21
+            "pkg:deb/debian/sogo": 21,
+            "pkg:deb/debian/sope": 1
         },
         "\"alinto\":\"sope\"": {
-            "pkg:deb/debian/sope": 1
+            "pkg:deb/debian/sope": 2
         },
         "\"allauth\":\"django-allauth\"": {
             "pkg:deb/debian/django-allauth": 5
@@ -3701,6 +3706,9 @@
         "\"debian\":\"dpkg\"": {
             "pkg:deb/debian/dpkg": 4
         },
+        "\"debian\":\"dpkg-www\"": {
+            "pkg:deb/debian/dpkg-www": 1
+        },
         "\"debian\":\"duck\"": {
             "pkg:deb/debian/duck": 1
         },
@@ -3871,7 +3879,7 @@
             "pkg:deb/debian/python-django": 69
         },
         "\"djvu\":\"djvulibre\"": {
-            "pkg:deb/debian/djvulibre": 7
+            "pkg:deb/debian/djvulibre": 9
         },
         "\"djvunet\":\"djvulibre\"": {
             "pkg:deb/debian/djvulibre": 1
@@ -4683,7 +4691,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "\"ffmpeg\":\"ffmpeg\"": {
-            "pkg:deb/debian/ffmpeg": 348
+            "pkg:deb/debian/ffmpeg": 353
         },
         "\"ffuf\":\"ffuf\"": {
             "pkg:deb/debian/ffuf": 1
@@ -5343,10 +5351,10 @@
             "pkg:deb/debian/evolution-data-server": 1
         },
         "\"gnome\":\"evolution\"": {
-            "pkg:deb/debian/evolution": 1
+            "pkg:deb/debian/evolution": 3
         },
         "\"gnome\":\"evolution-data-server\"": {
-            "pkg:deb/debian/evolution-data-server": 1
+            "pkg:deb/debian/evolution-data-server": 2
         },
         "\"gnome\":\"gdk-pixbuf\"": {
             "pkg:deb/debian/gdk-pixbuf": 3
@@ -7541,13 +7549,14 @@
             "pkg:deb/debian/node-brace-expansion": 1
         },
         "\"isaacs\":\"minimatch\"": {
-            "pkg:deb/debian/node-minimatch": 8
+            "pkg:deb/debian/node-isaacs-nonrecursive-glob-match": 1,
+            "pkg:deb/debian/node-minimatch": 13
         },
         "\"isaacs\":\"node-glob\"": {
-            "pkg:deb/debian/node-glob": 4
+            "pkg:deb/debian/node-glob": 8
         },
         "\"isaacs\":\"node-tar\"": {
-            "pkg:deb/debian/node-tar": 40
+            "pkg:deb/debian/node-tar": 55
         },
         "\"isc\":\"bind 9 supported preview edition\"": {
             "pkg:deb/debian/bind9": 2
@@ -7596,6 +7605,12 @@
         },
         "\"j6t\":\"gitk\"": {
             "pkg:deb/debian/git": 2
+        },
+        "\"j9t\":\"html-minifier\"": {
+            "pkg:deb/debian/html-minifier": 9
+        },
+        "\"j9t\":\"html-minifier-next\"": {
+            "pkg:deb/debian/html-minifier": 9
         },
         "\"jabref\":\"jabref\"": {
             "pkg:deb/debian/jabref": 1
@@ -8771,11 +8786,11 @@
             "pkg:deb/debian/linux": 43
         },
         "\"linux\":\"linux\"": {
-            "pkg:deb/debian/linux": 22095,
+            "pkg:deb/debian/linux": 22225,
             "pkg:deb/debian/xen": 4
         },
         "\"linux\":\"linux_kernel\"": {
-            "pkg:deb/debian/linux": 165
+            "pkg:deb/debian/linux": 164
         },
         "\"linux\":\"ofono\"": {
             "pkg:deb/debian/ofono": 2
@@ -8962,6 +8977,9 @@
         },
         "\"mahara\":\"mahara\"": {
             "pkg:deb/debian/mahara": 3
+        },
+        "\"mailcow\":\"mailcow-dockerized\"": {
+            "pkg:deb/debian/sope": 1
         },
         "\"mailscanner\":\"mailscanner\"": {
             "pkg:deb/debian/mailscanner": 2
@@ -9975,14 +9993,11 @@
         "\"musing studio\":\"writefreely\"": {
             "pkg:deb/debian/writefreely": 1
         },
-        "\"musl -libc\":\"musl\"": {
-            "pkg:deb/debian/musl": 1
-        },
         "\"musl\":\"libc\"": {
             "pkg:deb/debian/musl": 1
         },
         "\"musl-libc\":\"musl\"": {
-            "pkg:deb/debian/musl": 2
+            "pkg:deb/debian/musl": 5
         },
         "\"mustache\":\"mustache\"": {
             "pkg:deb/debian/ruby-mustache": 1
@@ -12996,7 +13011,7 @@
             "pkg:deb/debian/nodejs": 4
         },
         "\"nodeca\":\"js-yaml\"": {
-            "pkg:deb/debian/node-js-yaml": 7
+            "pkg:deb/debian/node-js-yaml": 8
         },
         "\"nodejs\":\"elliptic\"": {
             "pkg:deb/debian/node-elliptic": 1
@@ -14097,7 +14112,7 @@
             "pkg:deb/debian/linux": 1
         },
         "\"openssl projects\":\"openssl library\"": {
-            "pkg:deb/debian/openssl": 3
+            "pkg:deb/debian/openssl": 7
         },
         "\"openssl software foundation\":\"openssl\"": {
             "pkg:deb/debian/openssl": 4,
@@ -15686,7 +15701,7 @@
             "pkg:deb/debian/logback": 1
         },
         "\"qpdf\":\"qpdf\"": {
-            "pkg:deb/debian/qpdf": 1
+            "pkg:deb/debian/qpdf": 3
         },
         "\"qpdf_project\":\"qpdf\"": {
             "pkg:deb/debian/qpdf": 1
@@ -16555,6 +16570,9 @@
         "\"ruby grape\":\"ruby-grape ruby gem\"": {
             "pkg:deb/debian/ruby-grape": 1
         },
+        "\"ruby\":\"debug\"": {
+            "pkg:deb/debian/ruby-debug": 2
+        },
         "\"ruby\":\"erb\"": {
             "pkg:deb/debian/ruby2.7": 1,
             "pkg:deb/debian/ruby3.1": 1,
@@ -16824,7 +16842,8 @@
             "pkg:deb/debian/samba": 32
         },
         "\"samba\":\"talloc\"": {
-            "pkg:deb/debian/samba": 1
+            "pkg:deb/debian/samba": 1,
+            "pkg:deb/debian/talloc": 1
         },
         "\"samboy\":\"maradns\"": {
             "pkg:deb/debian/maradns": 1
@@ -18600,7 +18619,7 @@
             "pkg:deb/debian/sqlite3": 1
         },
         "\"sqlite\":\"sqlite\"": {
-            "pkg:deb/debian/sqlite3": 55
+            "pkg:deb/debian/sqlite3": 59
         },
         "\"sqlite\":\"sqlite3\"": {
             "pkg:deb/debian/sqlite3": 1
@@ -19208,6 +19227,9 @@
         "\"tensorflow\":\"tensorflow\"": {
             "pkg:deb/debian/keras": 1,
             "pkg:deb/debian/tensorflow": 402
+        },
+        "\"terser\":\"html-minifier-terser\"": {
+            "pkg:deb/debian/html-minifier": 6
         },
         "\"terser\":\"terser\"": {
             "pkg:deb/debian/node-terser": 1
@@ -20628,7 +20650,7 @@
             "pkg:deb/debian/websieve": 1
         },
         "\"websockets\":\"ws\"": {
-            "pkg:deb/debian/node-ws": 5
+            "pkg:deb/debian/node-ws": 9
         },
         "\"weechat\":\"weechat\"": {
             "pkg:deb/debian/weechat": 4
@@ -21077,7 +21099,7 @@
             "pkg:deb/debian/libxstream-java": 4
         },
         "\"yahoo\":\"serialize-javascript\"": {
-            "pkg:deb/debian/node-serialize-javascript": 4
+            "pkg:deb/debian/node-serialize-javascript": 9
         },
         "\"yakifo\":\"amqtt\"": {
             "pkg:deb/debian/amqtt": 2
@@ -22654,6 +22676,12 @@
         "cpe:2.3:a:glpi-project:glpi_agent:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/glpi": 1
         },
+        "cpe:2.3:a:gnome:evolution-data-server:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/evolution-data-server": 1
+        },
+        "cpe:2.3:a:gnome:evolution:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/evolution": 2
+        },
         "cpe:2.3:a:gnome:gdkpixbuf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/gdk-pixbuf": 1
         },
@@ -23883,7 +23911,7 @@
             "pkg:deb/debian/mpd": 4
         },
         "cpe:2.3:a:musl-libc:musl:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/musl": 2
+            "pkg:deb/debian/musl": 4
         },
         "cpe:2.3:a:mutt:mutt:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/mutt": 6
@@ -24896,7 +24924,7 @@
             "pkg:deb/debian/logback": 1
         },
         "cpe:2.3:a:qpdf_project:qpdf:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/qpdf": 2
+            "pkg:deb/debian/qpdf": 4
         },
         "cpe:2.3:a:qt:qt3d:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/qt3d-opensource-src": 1,
@@ -25409,7 +25437,7 @@
             "pkg:deb/debian/libspring-java": 1
         },
         "cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/sqlite3": 52
+            "pkg:deb/debian/sqlite3": 56
         },
         "cpe:2.3:a:sqlitedict:sqlitedict:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/sqlitedict": 1
@@ -26208,7 +26236,7 @@
             "pkg:deb/debian/linux": 6
         },
         "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/linux": 22087
+            "pkg:deb/debian/linux": 22217
         },
         "cpe:2.3:o:linux_mint:xreader:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/xreader": 2
@@ -26961,6 +26989,9 @@
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"libssh2-main\"": {
             "pkg:deb/debian/libssh2": 1
+        },
+        "\"https://access.redhat.com/downloads/content/package-browser/\":\"libtalloc\"": {
+            "pkg:deb/debian/talloc": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"libtheora\"": {
             "pkg:deb/debian/libtheora": 1
@@ -28783,6 +28814,9 @@
         "\"https://cpan.org/modules\":\"Archive-Tar\"": {
             "pkg:deb/debian/perl": 3
         },
+        "\"https://cpan.org/modules\":\"Audio-Scan\"": {
+            "pkg:deb/debian/libaudio-scan-perl": 1
+        },
         "\"https://cpan.org/modules\":\"Authen-SASL\"": {
             "pkg:deb/debian/libauthen-sasl-perl": 2
         },
@@ -28907,6 +28941,9 @@
         "\"https://cpan.org/modules\":\"Date-Manip\"": {
             "pkg:deb/debian/libdate-manip-perl": 2
         },
+        "\"https://cpan.org/modules\":\"DateTime\"": {
+            "pkg:deb/debian/libdatetime-perl": 2
+        },
         "\"https://cpan.org/modules\":\"Email-Address-XS\"": {
             "pkg:deb/debian/libemail-address-xs-perl": 1
         },
@@ -28988,7 +29025,7 @@
             "pkg:deb/debian/libio-compress-brotli-perl": 1
         },
         "\"https://cpan.org/modules\":\"IO-Socket-SSL\"": {
-            "pkg:deb/debian/libio-socket-ssl-perl": 2
+            "pkg:deb/debian/libio-socket-ssl-perl": 5
         },
         "\"https://cpan.org/modules\":\"Image-ExifTool\"": {
             "pkg:deb/debian/libimage-exiftool-perl": 1
@@ -29027,7 +29064,7 @@
             "pkg:deb/debian/liblist-someutils-xs-perl": 1
         },
         "\"https://cpan.org/modules\":\"MIME-Lite\"": {
-            "pkg:deb/debian/libmime-lite-perl": 4
+            "pkg:deb/debian/libmime-lite-perl": 5
         },
         "\"https://cpan.org/modules\":\"MIME-tools\"": {
             "pkg:deb/debian/libmime-tools-perl": 10
@@ -29039,7 +29076,7 @@
             "pkg:deb/debian/libmojo-jwt-perl": 1
         },
         "\"https://cpan.org/modules\":\"Mojolicious\"": {
-            "pkg:deb/debian/libmojolicious-perl": 16
+            "pkg:deb/debian/libmojolicious-perl": 85
         },
         "\"https://cpan.org/modules\":\"MooX-Cmd\"": {
             "pkg:deb/debian/libmoox-cmd-perl": 2
@@ -29909,7 +29946,8 @@
             "pkg:deb/debian/samba": 17
         },
         "\"https://gitlab.com/samba-team/samba\":\"talloc\"": {
-            "pkg:deb/debian/samba": 1
+            "pkg:deb/debian/samba": 1,
+            "pkg:deb/debian/talloc": 1
         },
         "\"https://gitlab.com/sstp-project/sstp-client\":\"sstp-client\"": {
             "pkg:deb/debian/sstp-client": 1
@@ -32447,6 +32485,9 @@
         "pkg:conan/thrift": {
             "pkg:deb/debian/thrift": 11
         },
+        "pkg:cpan/Audio-Scan": {
+            "pkg:deb/debian/libaudio-scan-perl": 1
+        },
         "pkg:cpan/Authen-SASL": {
             "pkg:deb/debian/libauthen-sasl-perl": 1
         },
@@ -32502,6 +32543,9 @@
         "pkg:cpan/Date-Manip": {
             "pkg:deb/debian/libdate-manip-perl": 2
         },
+        "pkg:cpan/DateTime": {
+            "pkg:deb/debian/libdatetime-perl": 2
+        },
         "pkg:cpan/Email-Address-XS": {
             "pkg:deb/debian/libemail-address-xs-perl": 1
         },
@@ -32545,7 +32589,7 @@
             "pkg:deb/debian/libhttp-parser-xs-perl": 1
         },
         "pkg:cpan/IO-Socket-SSL": {
-            "pkg:deb/debian/libio-socket-ssl-perl": 2
+            "pkg:deb/debian/libio-socket-ssl-perl": 5
         },
         "pkg:cpan/Image-ExifTool": {
             "pkg:deb/debian/libimage-exiftool-perl": 1
@@ -32575,7 +32619,7 @@
             "pkg:deb/debian/lemonldap-ng": 17
         },
         "pkg:cpan/MIME-Lite": {
-            "pkg:deb/debian/libmime-lite-perl": 4
+            "pkg:deb/debian/libmime-lite-perl": 5
         },
         "pkg:cpan/MIME-tools": {
             "pkg:deb/debian/libmime-tools-perl": 10
@@ -32584,7 +32628,7 @@
             "pkg:deb/debian/perl": 2
         },
         "pkg:cpan/Mojolicious": {
-            "pkg:deb/debian/libmojolicious-perl": 12
+            "pkg:deb/debian/libmojolicious-perl": 81
         },
         "pkg:cpan/MooX-Cmd": {
             "pkg:deb/debian/libmoox-cmd-perl": 2
@@ -33466,7 +33510,7 @@
             "pkg:deb/debian/pypy3": 1
         },
         "pkg:github/qpdf/qpdf": {
-            "pkg:deb/debian/qpdf": 1
+            "pkg:deb/debian/qpdf": 3
         },
         "pkg:github/quickjs-ng/quickjs": {
             "pkg:deb/debian/quickjs-ng": 3
@@ -33526,7 +33570,7 @@
             "pkg:deb/debian/electrum": 1
         },
         "pkg:github/sqlite/sqlite": {
-            "pkg:deb/debian/sqlite3": 39
+            "pkg:deb/debian/sqlite3": 43
         },
         "pkg:github/sshock/AFFLIBv3": {
             "pkg:deb/debian/afflib": 1

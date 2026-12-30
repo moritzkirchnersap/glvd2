@@ -4749,6 +4749,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/dpkg-www": {
+        "VendorProductIDs": [
+            "\"debian\":\"dpkg-www\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/dracut": {
         "VendorProductIDs": [
             "\"the dracut project\":\"dracut\""
@@ -5661,7 +5669,9 @@
             "\"gnome\":\"evolution data server\"",
             "\"gnome\":\"evolution\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:gnome:evolution:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"evolution\""
         ],
@@ -5672,7 +5682,9 @@
             "\"gnome\":\"evolution data server\"",
             "\"gnome\":\"evolution-data-server\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:gnome:evolution-data-server:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"evolution-data-server\"",
             "\"https://gitlab.gnome.org/GNOME/evolution-data-server\":\"evolution-data-server\""
@@ -11397,6 +11409,16 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/html-minifier": {
+        "VendorProductIDs": [
+            "\"j9t\":\"html-minifier\"",
+            "\"j9t\":\"html-minifier-next\"",
+            "\"terser\":\"html-minifier-terser\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/htmldoc": {
         "VendorProductIDs": [
             "\"htmldoc\":\"htmldoc\"",
@@ -14160,6 +14182,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/libaudio-scan-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"Audio-Scan\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/Audio-Scan"
+        ]
+    },
     "pkg:deb/debian/libauthen-sasl-perl": {
         "VendorProductIDs": [
             "\"ehuels\":\"authen::sasl::perl::digest_md5\""
@@ -14873,6 +14905,16 @@
         ],
         "PackageURLs": [
             "pkg:cpan/Date-Manip"
+        ]
+    },
+    "pkg:deb/debian/libdatetime-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"DateTime\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/DateTime"
         ]
     },
     "pkg:deb/debian/libdbd-pg-perl": {
@@ -20643,7 +20685,6 @@
     },
     "pkg:deb/debian/musl": {
         "VendorProductIDs": [
-            "\"musl -libc\":\"musl\"",
             "\"musl\":\"libc\"",
             "\"musl-libc\":\"musl\"",
             "\"n/a\":\"musl libc\""
@@ -22351,6 +22392,15 @@
             "pkg:npm/ip-address"
         ]
     },
+    "pkg:deb/debian/node-isaacs-nonrecursive-glob-match": {
+        "VendorProductIDs": [
+            "\"@isaacs\":\"nonrecursive-glob-match\"",
+            "\"isaacs\":\"minimatch\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/node-jison": {
         "VendorProductIDs": [
             "\"n/a\":\"jison\""
@@ -22571,6 +22621,7 @@
     },
     "pkg:deb/debian/node-minimatch": {
         "VendorProductIDs": [
+            "\"@isaacs\":\"nonrecursive-glob-match\"",
             "\"hackerone\":\"minimatch node module\"",
             "\"isaacs\":\"minimatch\"",
             "\"n/a\":\"minimatch\""
@@ -32404,6 +32455,14 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/ruby-debug": {
+        "VendorProductIDs": [
+            "\"ruby\":\"debug\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
     "pkg:deb/debian/ruby-devise": {
         "VendorProductIDs": [
             "\"heartcombo\":\"devise\"",
@@ -35460,7 +35519,9 @@
     },
     "pkg:deb/debian/sope": {
         "VendorProductIDs": [
-            "\"alinto\":\"sope\""
+            "\"alinto\":\"sogo\"",
+            "\"alinto\":\"sope\"",
+            "\"mailcow\":\"mailcow-dockerized\""
         ],
         "CPEs": null,
         "PackageIDs": null,
@@ -36302,6 +36363,17 @@
         ],
         "CPEs": null,
         "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/talloc": {
+        "VendorProductIDs": [
+            "\"samba\":\"talloc\""
+        ],
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"libtalloc\"",
+            "\"https://gitlab.com/samba-team/samba\":\"talloc\""
+        ],
         "PackageURLs": null
     },
     "pkg:deb/debian/tang": {
