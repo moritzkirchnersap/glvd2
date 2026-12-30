@@ -2621,6 +2621,7 @@
         "VendorProductIDs": [
             "\"autocaliweb\":\"autocaliweb\"",
             "\"calibre web\":\"calibre web\"",
+            "\"calibre-web\":\"calibre-web\"",
             "\"calibre-web_project\":\"calibre-web\"",
             "\"janeczku\":\"calibre-web\"",
             "\"janeczku\":\"janeczku/calibre-web\""
@@ -2633,6 +2634,7 @@
         ],
         "PackageIDs": null,
         "PackageURLs": [
+            "pkg:github/janeczku/calibre-web",
             "pkg:pypi/calibreweb"
         ]
     },
@@ -10248,6 +10250,15 @@
     "pkg:deb/debian/golang-opentelemetry-otel": {
         "VendorProductIDs": [
             "\"open-telemetry\":\"go.opentelemetry.io/otel/baggage\"",
+            "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/internal/retry\"",
+            "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc\"",
+            "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp\"",
+            "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlpmetric\"",
+            "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc\"",
+            "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp\"",
+            "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlptrace\"",
+            "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc\"",
+            "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp\"",
             "\"open-telemetry\":\"go.opentelemetry.io/otel/propagation\"",
             "\"open-telemetry\":\"go.opentelemetry.io/otel/schema/v1.0\"",
             "\"open-telemetry\":\"go.opentelemetry.io/otel/schema/v1.1\"",
@@ -14536,11 +14547,10 @@
         "CPEs": null,
         "PackageIDs": [
             "\"https://repo.maven.apache.org/maven2\":\"commons-lang:commons-lang\"",
-            "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang3\""
         ],
         "PackageURLs": [
-            "pkg:maven/org.apache.commons/commons-lang",
+            "pkg:maven/commons-lang/commons-lang",
             "pkg:maven/org.apache.commons/commons-lang3"
         ]
     },
@@ -14551,11 +14561,10 @@
         "CPEs": null,
         "PackageIDs": [
             "\"https://repo.maven.apache.org/maven2\":\"commons-lang:commons-lang\"",
-            "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang3\""
         ],
         "PackageURLs": [
-            "pkg:maven/org.apache.commons/commons-lang",
+            "pkg:maven/commons-lang/commons-lang",
             "pkg:maven/org.apache.commons/commons-lang3"
         ]
     },
@@ -17082,9 +17091,13 @@
         "VendorProductIDs": [
             "\"libcsp\":\"libcsp\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:libcsp:libcsp:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/libcsp/libcsp"
+        ]
     },
     "pkg:deb/debian/libscram-java": {
         "VendorProductIDs": [
@@ -19972,9 +19985,13 @@
         "VendorProductIDs": [
             "\"zlib-ng\":\"minizip-ng\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:zlib-ng:minizip-ng:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/zlib-ng/minizip-ng"
+        ]
     },
     "pkg:deb/debian/miraclecast": {
         "VendorProductIDs": [
@@ -21690,7 +21707,9 @@
             "cpe:2.3:a:nmap:nmap:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/nmap/nmap"
+        ]
     },
     "pkg:deb/debian/nncp": {
         "VendorProductIDs": [
@@ -22322,7 +22341,9 @@
         "VendorProductIDs": [
             "\"http-party\":\"http-server\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:httpserver_project:httpserver:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:npm/http-server"
@@ -23329,6 +23350,9 @@
     },
     "pkg:deb/debian/node-ua-parser-js": {
         "VendorProductIDs": [
+            "\"@ua-parser-js\":\"pro-business\"",
+            "\"@ua-parser-js\":\"pro-enterprise\"",
+            "\"@ua-parser-js\":\"pro-personal\"",
             "\"faisalman\":\"ua-parser-js\"",
             "\"n/a\":\"ua-parser-js\"",
             "\"unspecified\":\"ua-parser-js\""
@@ -25518,7 +25542,9 @@
             "\"https://github.com/uclouvain/openjpeg\":\"openjpeg\"",
             "\"https://www.openjpeg.org/\":\"openjpeg\""
         ],
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/uclouvain/openjpeg"
+        ]
     },
     "pkg:deb/debian/openjph": {
         "VendorProductIDs": [
@@ -33642,7 +33668,9 @@
         "VendorProductIDs": [
             "\"gitoxidelabs\":\"gitoxide\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:gitoxidelabs:gitoxide:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": [
             "pkg:cargo/gix"

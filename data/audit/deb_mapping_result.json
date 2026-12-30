@@ -54,6 +54,15 @@
             "pkg:deb/debian/node-isaacs-nonrecursive-glob-match": 1,
             "pkg:deb/debian/node-minimatch": 1
         },
+        "\"@ua-parser-js\":\"pro-business\"": {
+            "pkg:deb/debian/node-ua-parser-js": 1
+        },
+        "\"@ua-parser-js\":\"pro-enterprise\"": {
+            "pkg:deb/debian/node-ua-parser-js": 1
+        },
+        "\"@ua-parser-js\":\"pro-personal\"": {
+            "pkg:deb/debian/node-ua-parser-js": 1
+        },
         "\"@xmldom\":\"xmldom\"": {
             "pkg:deb/debian/node-xmldom": 15
         },
@@ -2893,6 +2902,9 @@
         "\"calibre\":\"calibre\"": {
             "pkg:deb/debian/calibre": 4
         },
+        "\"calibre-web\":\"calibre-web\"": {
+            "pkg:deb/debian/calibre-web": 1
+        },
         "\"calibre-web_project\":\"calibre-web\"": {
             "pkg:deb/debian/calibre-web": 2
         },
@@ -4568,7 +4580,7 @@
             "pkg:deb/debian/rust-failure": 1
         },
         "\"faisalman\":\"ua-parser-js\"": {
-            "pkg:deb/debian/node-ua-parser-js": 1
+            "pkg:deb/debian/node-ua-parser-js": 2
         },
         "\"falconpl\":\"falconpl\"": {
             "pkg:deb/debian/falconpl": 1
@@ -8665,7 +8677,7 @@
             "pkg:deb/debian/libvirt": 7
         },
         "\"libvnc\":\"libvncserver\"": {
-            "pkg:deb/debian/libvncserver": 6
+            "pkg:deb/debian/libvncserver": 7
         },
         "\"libwebsockets\":\"libwebsockets\"": {
             "pkg:deb/debian/libwebsockets": 2
@@ -8786,7 +8798,7 @@
             "pkg:deb/debian/linux": 43
         },
         "\"linux\":\"linux\"": {
-            "pkg:deb/debian/linux": 22225,
+            "pkg:deb/debian/linux": 22226,
             "pkg:deb/debian/xen": 4
         },
         "\"linux\":\"linux_kernel\"": {
@@ -13875,6 +13887,33 @@
         "\"open-telemetry\":\"go.opentelemetry.io/otel/baggage\"": {
             "pkg:deb/debian/golang-opentelemetry-otel": 1
         },
+        "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/internal/retry\"": {
+            "pkg:deb/debian/golang-opentelemetry-otel": 1
+        },
+        "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc\"": {
+            "pkg:deb/debian/golang-opentelemetry-otel": 3
+        },
+        "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp\"": {
+            "pkg:deb/debian/golang-opentelemetry-otel": 3
+        },
+        "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlpmetric\"": {
+            "pkg:deb/debian/golang-opentelemetry-otel": 1
+        },
+        "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc\"": {
+            "pkg:deb/debian/golang-opentelemetry-otel": 3
+        },
+        "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp\"": {
+            "pkg:deb/debian/golang-opentelemetry-otel": 3
+        },
+        "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlptrace\"": {
+            "pkg:deb/debian/golang-opentelemetry-otel": 2
+        },
+        "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc\"": {
+            "pkg:deb/debian/golang-opentelemetry-otel": 3
+        },
+        "\"open-telemetry\":\"go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp\"": {
+            "pkg:deb/debian/golang-opentelemetry-otel": 3
+        },
         "\"open-telemetry\":\"go.opentelemetry.io/otel/propagation\"": {
             "pkg:deb/debian/golang-opentelemetry-otel": 1
         },
@@ -13891,7 +13930,7 @@
             "pkg:deb/debian/opentelemetry-cpp": 1
         },
         "\"open-telemetry\":\"opentelemetry-go\"": {
-            "pkg:deb/debian/golang-opentelemetry-otel": 11
+            "pkg:deb/debian/golang-opentelemetry-otel": 14
         },
         "\"open-telemetry\":\"opentelemetry-python\"": {
             "pkg:deb/debian/python-opentelemetry": 3
@@ -18619,7 +18658,7 @@
             "pkg:deb/debian/sqlite3": 1
         },
         "\"sqlite\":\"sqlite\"": {
-            "pkg:deb/debian/sqlite3": 59
+            "pkg:deb/debian/sqlite3": 61
         },
         "\"sqlite\":\"sqlite3\"": {
             "pkg:deb/debian/sqlite3": 1
@@ -20038,7 +20077,7 @@
             "pkg:deb/debian/ruby-tzinfo": 1
         },
         "\"u-boot\":\"u-boot\"": {
-            "pkg:deb/debian/u-boot": 14
+            "pkg:deb/debian/u-boot": 15
         },
         "\"ua-parser\":\"uap-core\"": {
             "pkg:deb/debian/uap-core": 1
@@ -20521,10 +20560,10 @@
             "pkg:deb/debian/vtk9": 6
         },
         "\"w1.fi\":\"hostapd\"": {
-            "pkg:deb/debian/wpa": 9
+            "pkg:deb/debian/wpa": 10
         },
         "\"w1.fi\":\"wpa_supplicant\"": {
-            "pkg:deb/debian/wpa": 4
+            "pkg:deb/debian/wpa": 5
         },
         "\"warmcat\":\"libwebsocket\"": {
             "pkg:deb/debian/libwebsockets": 1
@@ -21391,8 +21430,8 @@
             "pkg:deb/debian/3proxy": 1
         },
         "cpe:2.3:a:7-zip:7-zip:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/7zip": 14,
-            "pkg:deb/debian/p7zip": 14
+            "pkg:deb/debian/7zip": 15,
+            "pkg:deb/debian/p7zip": 15
         },
         "cpe:2.3:a:7-zip:7zip:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/7zip": 2,
@@ -21463,7 +21502,7 @@
             "pkg:deb/debian/node-ajv": 1
         },
         "cpe:2.3:a:alinto:sogo:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/sogo": 11
+            "pkg:deb/debian/sogo": 18
         },
         "cpe:2.3:a:alsa-project:alsa-lib:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/alsa-lib": 5
@@ -21995,7 +22034,7 @@
             "pkg:deb/debian/celery": 1
         },
         "cpe:2.3:a:cesanta:mongoose:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/mongoose": 12,
+            "pkg:deb/debian/mongoose": 13,
             "pkg:deb/debian/swupdate": 8
         },
         "cpe:2.3:a:cesnet:libyang:*:*:*:*:*:*:*:*": {
@@ -22170,7 +22209,7 @@
             "pkg:deb/debian/deluge": 1
         },
         "cpe:2.3:a:denx:u-boot:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/u-boot": 21
+            "pkg:deb/debian/u-boot": 22
         },
         "cpe:2.3:a:dest-unreach:socat:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/socat": 2
@@ -22238,7 +22277,7 @@
             "pkg:deb/debian/dolibarr": 1
         },
         "cpe:2.3:a:domoticz:domoticz:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/domoticz": 2
+            "pkg:deb/debian/domoticz": 3
         },
         "cpe:2.3:a:dompdf:dompdf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/php-dompdf": 2
@@ -22269,7 +22308,7 @@
             "pkg:deb/debian/duckdb": 1
         },
         "cpe:2.3:a:dulwich_project:dulwich:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/dulwich": 6
+            "pkg:deb/debian/dulwich": 7
         },
         "cpe:2.3:a:dynaconf:dynaconf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/python-dynaconf": 1
@@ -22436,7 +22475,7 @@
             "pkg:deb/debian/fetchmail": 1
         },
         "cpe:2.3:a:ffmpeg:ffmpeg:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/ffmpeg": 274
+            "pkg:deb/debian/ffmpeg": 275
         },
         "cpe:2.3:a:filezilla-project:filezilla_client:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/filezilla": 1
@@ -22643,16 +22682,17 @@
             "pkg:deb/debian/gitolite3": 2
         },
         "cpe:2.3:a:gitoxidelabs:gitoxide:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/rust-gix": 5,
+            "pkg:deb/debian/rust-gix": 6,
             "pkg:deb/debian/rust-gix-commitgraph": 1,
+            "pkg:deb/debian/rust-gix-config": 1,
             "pkg:deb/debian/rust-gix-credentials": 1,
             "pkg:deb/debian/rust-gix-fs": 2,
             "pkg:deb/debian/rust-gix-pack": 1,
             "pkg:deb/debian/rust-gix-packetline": 1,
-            "pkg:deb/debian/rust-gix-submodule": 1,
+            "pkg:deb/debian/rust-gix-submodule": 2,
             "pkg:deb/debian/rust-gix-transport": 2,
             "pkg:deb/debian/rust-gix-url": 1,
-            "pkg:deb/debian/rust-gix-validate": 1,
+            "pkg:deb/debian/rust-gix-validate": 2,
             "pkg:deb/debian/rust-gix-worktree-state": 1
         },
         "cpe:2.3:a:gitoxidelabs:gix-transport:*:*:*:*:*:*:*:*": {
@@ -22671,7 +22711,7 @@
             "pkg:deb/debian/gleam": 6
         },
         "cpe:2.3:a:glpi-project:glpi:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/glpi": 22
+            "pkg:deb/debian/glpi": 23
         },
         "cpe:2.3:a:glpi-project:glpi_agent:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/glpi": 1
@@ -23084,6 +23124,9 @@
         "cpe:2.3:a:httpie:httpie:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/httpie": 1
         },
+        "cpe:2.3:a:httpserver_project:httpserver:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/node-http-server": 1
+        },
         "cpe:2.3:a:humansignal:label_studio:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/label-studio": 1
         },
@@ -23159,7 +23202,7 @@
             "pkg:deb/debian/golang-github-jackc-pgx": 3
         },
         "cpe:2.3:a:janeczku:calibre-web:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/calibre-web": 6
+            "pkg:deb/debian/calibre-web": 7
         },
         "cpe:2.3:a:jasper_project:jasper:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/jasper": 1
@@ -23416,6 +23459,9 @@
             "pkg:deb/debian/libcoap2": 3,
             "pkg:deb/debian/libcoap3": 6
         },
+        "cpe:2.3:a:libcsp:libcsp:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/libscp": 1
+        },
         "cpe:2.3:a:libde265:libde265:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libde265": 1
         },
@@ -23533,7 +23579,7 @@
             "pkg:deb/debian/vips": 9
         },
         "cpe:2.3:a:libvnc_project:libvncserver:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libvncserver": 3
+            "pkg:deb/debian/libvncserver": 4
         },
         "cpe:2.3:a:libyal:libvmdk:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libvmdk": 2
@@ -23563,7 +23609,7 @@
             "pkg:deb/debian/ofono": 2
         },
         "cpe:2.3:a:linuxcontainers:incus:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/incus": 57
+            "pkg:deb/debian/incus": 75
         },
         "cpe:2.3:a:linuxfoundation:onnx:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/onnx": 1
@@ -24071,7 +24117,7 @@
             "pkg:deb/debian/nltk": 40
         },
         "cpe:2.3:a:nmap:nmap:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/nmap": 5
+            "pkg:deb/debian/nmap": 20
         },
         "cpe:2.3:a:node-fetch_project:node-fetch:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/node-fetch": 2
@@ -24652,7 +24698,7 @@
             "pkg:deb/debian/php8.2": 9
         },
         "cpe:2.3:a:phpipam:phpipam:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/phpipam": 15
+            "pkg:deb/debian/phpipam": 16
         },
         "cpe:2.3:a:phpldapadmin_project:phpldapadmin:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/phpldapadmin": 1
@@ -24723,7 +24769,7 @@
             "pkg:deb/debian/pluxml": 2
         },
         "cpe:2.3:a:plv8:plv8:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/plv8": 1
+            "pkg:deb/debian/plv8": 3
         },
         "cpe:2.3:a:pnpm:pnpm:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/pnpm": 6
@@ -25219,7 +25265,7 @@
             "pkg:deb/debian/rpyc": 1
         },
         "cpe:2.3:a:rtklib:rtklib:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/rtklib": 1
+            "pkg:deb/debian/rtklib": 5
         },
         "cpe:2.3:a:rtl_433_project:rtl_433:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/rtl-433": 3
@@ -25431,13 +25477,13 @@
             "pkg:deb/debian/spip": 2
         },
         "cpe:2.3:a:spip:spip:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/spip": 24
+            "pkg:deb/debian/spip": 25
         },
         "cpe:2.3:a:spring_by_vmware_tanzu:spring_framework:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libspring-java": 1
         },
         "cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/sqlite3": 56
+            "pkg:deb/debian/sqlite3": 58
         },
         "cpe:2.3:a:sqlitedict:sqlitedict:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/sqlitedict": 1
@@ -25725,7 +25771,7 @@
             "pkg:deb/debian/xbmc": 1
         },
         "cpe:2.3:a:uclouvain:openjpeg:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/openjpeg2": 1
+            "pkg:deb/debian/openjpeg2": 2
         },
         "cpe:2.3:a:ultimaker:cura:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/cura": 1
@@ -25816,10 +25862,10 @@
             "pkg:deb/debian/vsftpd": 2
         },
         "cpe:2.3:a:w1.fi:hostapd:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/wpa": 9
+            "pkg:deb/debian/wpa": 10
         },
         "cpe:2.3:a:w1.fi:wpa_supplicant:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/wpa": 4
+            "pkg:deb/debian/wpa": 5
         },
         "cpe:2.3:a:warmcat:libwebsockets:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libwebsockets": 3
@@ -26063,6 +26109,9 @@
         "cpe:2.3:a:zimmad:zimmad:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/zammad": 1
         },
+        "cpe:2.3:a:zlib-ng:minizip-ng:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/minizip-ng": 1
+        },
         "cpe:2.3:a:zlib:zlib:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/minizip": 1,
             "pkg:deb/debian/zlib": 4
@@ -26236,7 +26285,7 @@
             "pkg:deb/debian/linux": 6
         },
         "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/linux": 22217
+            "pkg:deb/debian/linux": 22218
         },
         "cpe:2.3:o:linux_mint:xreader:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/xreader": 2
@@ -31314,8 +31363,8 @@
             "pkg:deb/debian/commons-io": 1
         },
         "\"https://repo.maven.apache.org/maven2\":\"commons-lang:commons-lang\"": {
-            "pkg:deb/debian/libcommons-lang-java": 1,
-            "pkg:deb/debian/libcommons-lang3-java": 1
+            "pkg:deb/debian/libcommons-lang-java": 4,
+            "pkg:deb/debian/libcommons-lang3-java": 4
         },
         "\"https://repo.maven.apache.org/maven2\":\"net/sf/jasperreports/jasperreports/\"": {
             "pkg:deb/debian/jasperreports": 1
@@ -31389,10 +31438,6 @@
             "pkg:deb/debian/tomcat10": 1,
             "pkg:deb/debian/tomcat11": 1,
             "pkg:deb/debian/tomcat9": 1
-        },
-        "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang\"": {
-            "pkg:deb/debian/libcommons-lang-java": 3,
-            "pkg:deb/debian/libcommons-lang3-java": 3
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.commons:commons-lang3\"": {
             "pkg:deb/debian/libcommons-lang-java": 4,
@@ -32857,7 +32902,7 @@
             "pkg:deb/debian/libraw": 2
         },
         "pkg:github/LibVNC/libvncserver": {
-            "pkg:deb/debian/libvncserver": 3
+            "pkg:deb/debian/libvncserver": 4
         },
         "pkg:github/LibreCAD/LibreCAD": {
             "pkg:deb/debian/librecad": 4
@@ -33033,7 +33078,7 @@
             "pkg:deb/debian/dokuwiki": 2
         },
         "pkg:github/domoticz/domoticz": {
-            "pkg:deb/debian/domoticz": 1
+            "pkg:deb/debian/domoticz": 2
         },
         "pkg:github/edbrowse/edbrowse": {
             "pkg:deb/debian/edbrowse": 1
@@ -33213,6 +33258,9 @@
         "pkg:github/irontec/sngrep": {
             "pkg:deb/debian/sngrep": 2
         },
+        "pkg:github/janeczku/calibre-web": {
+            "pkg:deb/debian/calibre-web": 1
+        },
         "pkg:github/jellyfin/jellyfin": {
             "pkg:deb/debian/jellyfin-server": 4
         },
@@ -33248,6 +33296,9 @@
         },
         "pkg:github/libcdio/libcdio-C": {
             "pkg:deb/debian/libcdio": 1
+        },
+        "pkg:github/libcsp/libcsp": {
+            "pkg:deb/debian/libscp": 1
         },
         "pkg:github/libexpat/libexpat": {
             "pkg:deb/debian/expat": 16
@@ -33412,6 +33463,9 @@
         "pkg:github/nm-l2tp/NetworkManager-l2tp": {
             "pkg:deb/debian/network-manager-l2tp": 2
         },
+        "pkg:github/nmap/nmap": {
+            "pkg:deb/debian/nmap": 15
+        },
         "pkg:github/nomacs/nomacs": {
             "pkg:deb/debian/nomacs": 2
         },
@@ -33480,7 +33534,7 @@
             "pkg:deb/debian/phplist": 2
         },
         "pkg:github/phpipam/phpipam": {
-            "pkg:deb/debian/phpipam": 2
+            "pkg:deb/debian/phpipam": 3
         },
         "pkg:github/plv8/plv8": {
             "pkg:deb/debian/plv8": 2
@@ -33570,7 +33624,7 @@
             "pkg:deb/debian/electrum": 1
         },
         "pkg:github/sqlite/sqlite": {
-            "pkg:deb/debian/sqlite3": 43
+            "pkg:deb/debian/sqlite3": 45
         },
         "pkg:github/sshock/AFFLIBv3": {
             "pkg:deb/debian/afflib": 1
@@ -33630,7 +33684,10 @@
             "pkg:deb/debian/unshield": 1
         },
         "pkg:github/u-boot/u-boot": {
-            "pkg:deb/debian/u-boot": 14
+            "pkg:deb/debian/u-boot": 15
+        },
+        "pkg:github/uclouvain/openjpeg": {
+            "pkg:deb/debian/openjpeg2": 1
         },
         "pkg:github/unicode-org/icu": {
             "pkg:deb/debian/icu": 1
@@ -33688,6 +33745,9 @@
         },
         "pkg:github/zeek/zeek": {
             "pkg:deb/debian/zeek": 5
+        },
+        "pkg:github/zlib-ng/minizip-ng": {
+            "pkg:deb/debian/minizip-ng": 1
         },
         "pkg:githubactions/rclone/rclone": {
             "pkg:deb/debian/rclone": 1
@@ -33895,6 +33955,10 @@
         "pkg:maven/commons-codec/commons-codec": {
             "pkg:deb/debian/libcommons-codec-java": 2
         },
+        "pkg:maven/commons-lang/commons-lang": {
+            "pkg:deb/debian/libcommons-lang-java": 3,
+            "pkg:deb/debian/libcommons-lang3-java": 3
+        },
         "pkg:maven/io.netty/netty-codec-classes-quic": {
             "pkg:deb/debian/netty": 1
         },
@@ -33957,10 +34021,6 @@
         },
         "pkg:maven/org.apache.bcel/bcel": {
             "pkg:deb/debian/bcel": 3
-        },
-        "pkg:maven/org.apache.commons/commons-lang": {
-            "pkg:deb/debian/libcommons-lang-java": 3,
-            "pkg:deb/debian/libcommons-lang3-java": 3
         },
         "pkg:maven/org.apache.commons/commons-lang3": {
             "pkg:deb/debian/libcommons-lang-java": 3,
