@@ -1680,6 +1680,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/bark-server": {
+        "VendorProductIDs": [
+            "\"finb\":\"bark-server\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:golang/github.com/finb/bark-server/v2"
+        ]
+    },
     "pkg:deb/debian/barman": {
         "VendorProductIDs": [
             "\"enterprisedb\":\"barman\""
@@ -17003,6 +17013,14 @@
         ],
         "PackageURLs": null
     },
+    "pkg:deb/debian/libqb": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"libqb\""
+        ],
+        "PackageURLs": null
+    },
     "pkg:deb/debian/libquazip": {
         "VendorProductIDs": [
             "\"quazip\":\"quazip\""
@@ -20272,6 +20290,19 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/monai": {
+        "VendorProductIDs": [
+            "\"project-monai\":\"monai\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:project-monai:monai:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/MONAI",
+            "pkg:pypi/monai"
+        ]
     },
     "pkg:deb/debian/monero": {
         "VendorProductIDs": [
@@ -26808,9 +26839,11 @@
             "\"https://cpan.org/modules\":\"File-Path\"",
             "\"https://cpan.org/modules\":\"HTTP-Tiny\"",
             "\"https://cpan.org/modules\":\"IO-Compress\"",
+            "\"https://cpan.org/modules\":\"JSON-PP\"",
             "\"https://cpan.org/modules\":\"Module-Load\"",
             "\"https://cpan.org/modules\":\"Socket\"",
             "\"https://cpan.org/modules\":\"Storable\"",
+            "\"https://cpan.org/modules\":\"Time-Local\"",
             "\"https://cpan.org/modules\":\"libnet\"",
             "\"https://cpan.org/modules\":\"perl\"",
             "\"https://cpan.org/modules\":\"podlators\"",
@@ -26819,7 +26852,9 @@
         "PackageURLs": [
             "pkg:cpan/CPAN-Meta-YAML",
             "pkg:cpan/File-Path",
+            "pkg:cpan/JSON-PP",
             "pkg:cpan/Module-Load",
+            "pkg:cpan/Time-Local",
             "pkg:cpan/libnet",
             "pkg:cpan/perl",
             "pkg:cpan/podlators"
@@ -32440,7 +32475,8 @@
         "CPEs": null,
         "PackageIDs": [
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"rsyslog\"",
-            "\"https://access.redhat.com/downloads/content/package-browser/\":\"rsyslog7\""
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"rsyslog7\"",
+            "\"https://github.com/rsyslog/rsyslog\":\"rsyslog\""
         ],
         "PackageURLs": null
     },
@@ -34346,7 +34382,9 @@
             "cpe:2.3:a:russh_project:russh:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:cargo/russh"
+        ]
     },
     "pkg:deb/debian/rust-russh-cryptovec": {
         "VendorProductIDs": [

@@ -4454,7 +4454,7 @@
             "pkg:deb/debian/ettercap": 13
         },
         "\"eugeny\":\"russh\"": {
-            "pkg:deb/debian/rust-russh": 27,
+            "pkg:deb/debian/rust-russh": 28,
             "pkg:deb/debian/rust-russh-cryptovec": 1
         },
         "\"eventlet\":\"eventlet\"": {
@@ -4733,6 +4733,9 @@
         },
         "\"filosottile\":\"filippo.io/edwards25519\"": {
             "pkg:deb/debian/golang-filippo-edwards25519": 1
+        },
+        "\"finb\":\"bark-server\"": {
+            "pkg:deb/debian/bark-server": 1
         },
         "\"firebird foundation\":\"firebird sql server\"": {
             "pkg:deb/debian/firebird2.5": 1,
@@ -8292,7 +8295,7 @@
             "pkg:deb/debian/calibre": 15
         },
         "\"kovidgoyal\":\"kitty\"": {
-            "pkg:deb/debian/kitty": 9
+            "pkg:deb/debian/kitty": 10
         },
         "\"kozea\":\"cairosvg\"": {
             "pkg:deb/debian/cairosvg": 4
@@ -13953,7 +13956,7 @@
             "pkg:deb/debian/python-opentelemetry": 3
         },
         "\"open-xchange gmbh\":\"ox dovecot ce\"": {
-            "pkg:deb/debian/dovecot": 25
+            "pkg:deb/debian/dovecot": 26
         },
         "\"open-xchange gmbh\":\"ox dovecot pro\"": {
             "pkg:deb/debian/dovecot": 44
@@ -14019,7 +14022,7 @@
             "pkg:deb/debian/opencryptoki": 3
         },
         "\"opencv\":\"opencv\"": {
-            "pkg:deb/debian/opencv": 2
+            "pkg:deb/debian/opencv": 3
         },
         "\"opencv\":\"wechat_qrcode module\"": {
             "pkg:deb/debian/opencv": 2
@@ -14958,7 +14961,7 @@
             "pkg:deb/debian/phpbb3": 1
         },
         "\"phpipam\":\"phpipam\"": {
-            "pkg:deb/debian/phpipam": 14
+            "pkg:deb/debian/phpipam": 15
         },
         "\"phpipam\":\"phpipam/phpipam\"": {
             "pkg:deb/debian/phpipam": 19
@@ -15314,6 +15317,9 @@
         "\"proftpd\":\"proftpd\"": {
             "pkg:deb/debian/proftpd-dfsg": 5
         },
+        "\"project-monai\":\"monai\"": {
+            "pkg:deb/debian/monai": 25
+        },
         "\"prometheus\":\"alertmanager\"": {
             "pkg:deb/debian/prometheus-alertmanager": 1
         },
@@ -15486,7 +15492,7 @@
             "pkg:deb/debian/python-httpx2": 1
         },
         "\"pydantic\":\"httpx2\"": {
-            "pkg:deb/debian/python-httpx2": 12
+            "pkg:deb/debian/python-httpx2": 13
         },
         "\"pydantic\":\"logfire\"": {
             "pkg:deb/debian/python-logfire": 2
@@ -16618,7 +16624,7 @@
             "pkg:deb/debian/rsync": 42
         },
         "\"rsyslog\":\"rsyslog\"": {
-            "pkg:deb/debian/rsyslog": 7
+            "pkg:deb/debian/rsyslog": 9
         },
         "\"rthalley\":\"dnspython\"": {
             "pkg:deb/debian/dnspython": 2
@@ -23427,7 +23433,7 @@
             "pkg:deb/debian/calibre": 1
         },
         "cpe:2.3:a:kovidgoyal:kitty:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/kitty": 7
+            "pkg:deb/debian/kitty": 8
         },
         "cpe:2.3:a:kubernetes:kubelet:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/kubernetes": 2
@@ -24393,7 +24399,7 @@
             "pkg:deb/debian/openssh-gssapi": 69
         },
         "cpe:2.3:a:opencv:opencv:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/opencv": 1
+            "pkg:deb/debian/opencv": 2
         },
         "cpe:2.3:a:opendmarc:opendmarc:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/opendmarc": 1
@@ -24733,7 +24739,7 @@
             "pkg:deb/debian/php8.2": 9
         },
         "cpe:2.3:a:phpipam:phpipam:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/phpipam": 16
+            "pkg:deb/debian/phpipam": 17
         },
         "cpe:2.3:a:phpldapadmin_project:phpldapadmin:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/phpldapadmin": 1
@@ -24877,6 +24883,9 @@
         },
         "cpe:2.3:a:proftpd_project:proftpd:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/proftpd-dfsg": 4
+        },
+        "cpe:2.3:a:project-monai:monai:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/monai": 21
         },
         "cpe:2.3:a:prometheus:prometheus:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/golang-github-prometheus-common": 1
@@ -25361,7 +25370,7 @@
             "pkg:deb/debian/ruby-zip": 1
         },
         "cpe:2.3:a:russh_project:russh:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/rust-russh": 1
+            "pkg:deb/debian/rust-russh": 2
         },
         "cpe:2.3:a:rust-lang:cargo:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/cargo": 1,
@@ -27042,6 +27051,9 @@
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"libproxy\"": {
             "pkg:deb/debian/libproxy": 1
         },
+        "\"https://access.redhat.com/downloads/content/package-browser/\":\"libqb\"": {
+            "pkg:deb/debian/libqb": 2
+        },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"libraw1394\"": {
             "pkg:deb/debian/libraw": 4
         },
@@ -27808,10 +27820,10 @@
             "pkg:deb/debian/rsync": 9
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"rsyslog\"": {
-            "pkg:deb/debian/rsyslog": 24
+            "pkg:deb/debian/rsyslog": 29
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"rsyslog7\"": {
-            "pkg:deb/debian/rsyslog": 24
+            "pkg:deb/debian/rsyslog": 29
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"ruby3.3\"": {
             "pkg:deb/debian/ruby3.3": 1
@@ -28969,7 +28981,7 @@
             "pkg:deb/debian/libconvert-asn1-perl": 8
         },
         "\"https://cpan.org/modules\":\"Cpanel-JSON-XS\"": {
-            "pkg:deb/debian/libcpanel-json-xs-perl": 18
+            "pkg:deb/debian/libcpanel-json-xs-perl": 29
         },
         "\"https://cpan.org/modules\":\"Crypt-Argon2\"": {
             "pkg:deb/debian/libcrypt-argon2-perl": 1
@@ -29139,7 +29151,8 @@
             "pkg:deb/debian/libimager-perl": 1
         },
         "\"https://cpan.org/modules\":\"JSON-PP\"": {
-            "pkg:deb/debian/libjson-pp-perl": 4
+            "pkg:deb/debian/libjson-pp-perl": 7,
+            "pkg:deb/debian/perl": 7
         },
         "\"https://cpan.org/modules\":\"JSON-XS\"": {
             "pkg:deb/debian/libjson-xs-perl": 8
@@ -29285,6 +29298,9 @@
         "\"https://cpan.org/modules\":\"Tie-Hash-Regex\"": {
             "pkg:deb/debian/libtie-hash-regex-perl": 1
         },
+        "\"https://cpan.org/modules\":\"Time-Local\"": {
+            "pkg:deb/debian/perl": 1
+        },
         "\"https://cpan.org/modules\":\"TimeDate\"": {
             "pkg:deb/debian/libtimedate-perl": 3
         },
@@ -29337,7 +29353,7 @@
             "pkg:deb/debian/ack": 3
         },
         "\"https://cpan.org/modules\":\"libnet\"": {
-            "pkg:deb/debian/perl": 1
+            "pkg:deb/debian/perl": 7
         },
         "\"https://cpan.org/modules\":\"libwww-perl\"": {
             "pkg:deb/debian/libwww-perl": 1
@@ -29347,8 +29363,8 @@
         },
         "\"https://cpan.org/modules\":\"perl\"": {
             "pkg:deb/debian/libcpan-meta-yaml-perl": 1,
-            "pkg:deb/debian/libjson-pp-perl": 4,
-            "pkg:deb/debian/perl": 15,
+            "pkg:deb/debian/libjson-pp-perl": 7,
+            "pkg:deb/debian/perl": 29,
             "pkg:deb/debian/podlators-perl": 1
         },
         "\"https://cpan.org/modules\":\"podlators\"": {
@@ -29895,6 +29911,9 @@
         },
         "\"https://github.com/rpm-software-management/rpm-sequoia\":\"rpm-sequoia\"": {
             "pkg:deb/debian/rust-rpm-sequoia": 1
+        },
+        "\"https://github.com/rsyslog/rsyslog\":\"rsyslog\"": {
+            "pkg:deb/debian/rsyslog": 2
         },
         "\"https://github.com/rustls/rustls\":\"rustls\"": {
             "pkg:deb/debian/rust-rustls": 1
@@ -31203,7 +31222,7 @@
             "pkg:deb/debian/django-allauth": 1
         },
         "\"https://pypi.org\":\"httpx2\"": {
-            "pkg:deb/debian/python-httpx2": 6
+            "pkg:deb/debian/python-httpx2": 7
         },
         "\"https://pypi.org\":\"logfire\"": {
             "pkg:deb/debian/python-logfire": 2
@@ -32442,6 +32461,9 @@
         "pkg:cargo/quinn-udp": {
             "pkg:deb/debian/rust-quinn-udp": 1
         },
+        "pkg:cargo/russh": {
+            "pkg:deb/debian/rust-russh": 1
+        },
         "pkg:cargo/rustls": {
             "pkg:deb/debian/rust-rustls": 5
         },
@@ -32616,7 +32638,7 @@
             "pkg:deb/debian/libconvert-asn1-perl": 8
         },
         "pkg:cpan/Cpanel-JSON-XS": {
-            "pkg:deb/debian/libcpanel-json-xs-perl": 15
+            "pkg:deb/debian/libcpanel-json-xs-perl": 26
         },
         "pkg:cpan/Crypt-JWT": {
             "pkg:deb/debian/libcrypt-jwt-perl": 4
@@ -32703,7 +32725,8 @@
             "pkg:deb/debian/libimager-perl": 1
         },
         "pkg:cpan/JSON-PP": {
-            "pkg:deb/debian/libjson-pp-perl": 4
+            "pkg:deb/debian/libjson-pp-perl": 7,
+            "pkg:deb/debian/perl": 7
         },
         "pkg:cpan/JSON-XS": {
             "pkg:deb/debian/libjson-xs-perl": 7
@@ -32795,6 +32818,9 @@
         "pkg:cpan/Tie-Hash-Regex": {
             "pkg:deb/debian/libtie-hash-regex-perl": 1
         },
+        "pkg:cpan/Time-Local": {
+            "pkg:deb/debian/perl": 1
+        },
         "pkg:cpan/TimeDate": {
             "pkg:deb/debian/libtimedate-perl": 3
         },
@@ -32826,15 +32852,15 @@
             "pkg:deb/debian/libyaml-tiny-perl": 1
         },
         "pkg:cpan/libnet": {
-            "pkg:deb/debian/perl": 1
+            "pkg:deb/debian/perl": 7
         },
         "pkg:cpan/mod_perl": {
             "pkg:deb/debian/libapache2-mod-perl2": 10
         },
         "pkg:cpan/perl": {
             "pkg:deb/debian/libcpan-meta-yaml-perl": 1,
-            "pkg:deb/debian/libjson-pp-perl": 4,
-            "pkg:deb/debian/perl": 12,
+            "pkg:deb/debian/libjson-pp-perl": 7,
+            "pkg:deb/debian/perl": 26,
             "pkg:deb/debian/podlators-perl": 1
         },
         "pkg:cpan/podlators": {
@@ -33361,7 +33387,7 @@
             "pkg:deb/debian/libvmime": 2
         },
         "pkg:github/kovidgoyal/kitty": {
-            "pkg:deb/debian/kitty": 1
+            "pkg:deb/debian/kitty": 2
         },
         "pkg:github/krb5/krb5": {
             "pkg:deb/debian/krb5": 2
@@ -33578,7 +33604,7 @@
             "pkg:deb/debian/openbabel": 1
         },
         "pkg:github/opencv/opencv": {
-            "pkg:deb/debian/opencv": 1
+            "pkg:deb/debian/opencv": 2
         },
         "pkg:github/openshot/openshot-qt": {
             "pkg:deb/debian/openshot-qt": 1
@@ -33612,7 +33638,7 @@
             "pkg:deb/debian/phplist": 2
         },
         "pkg:github/phpipam/phpipam": {
-            "pkg:deb/debian/phpipam": 3
+            "pkg:deb/debian/phpipam": 4
         },
         "pkg:github/plv8/plv8": {
             "pkg:deb/debian/plv8": 2
@@ -33862,6 +33888,9 @@
         },
         "pkg:golang/github.com/expr-lang/expr": {
             "pkg:deb/debian/golang-github-antonmedv-expr": 1
+        },
+        "pkg:golang/github.com/finb/bark-server/v2": {
+            "pkg:deb/debian/bark-server": 1
         },
         "pkg:golang/github.com/getkin/kin-openapi": {
             "pkg:deb/debian/golang-github-getkin-kin-openapi": 1
@@ -34698,6 +34727,9 @@
         "pkg:pypi/GitPython": {
             "pkg:deb/debian/python-git": 6
         },
+        "pkg:pypi/MONAI": {
+            "pkg:deb/debian/monai": 1
+        },
         "pkg:pypi/Scapy": {
             "pkg:deb/debian/scapy": 1
         },
@@ -34823,6 +34855,9 @@
         },
         "pkg:pypi/mistune": {
             "pkg:deb/debian/mistune": 12
+        },
+        "pkg:pypi/monai": {
+            "pkg:deb/debian/monai": 20
         },
         "pkg:pypi/mopidy": {
             "pkg:deb/debian/mopidy": 1
