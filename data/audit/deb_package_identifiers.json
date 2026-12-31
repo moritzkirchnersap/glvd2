@@ -1351,7 +1351,9 @@
             "cpe:2.3:a:sangoma:asterisk:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/asterisk/asterisk"
+        ]
     },
     "pkg:deb/debian/astropy": {
         "VendorProductIDs": [
@@ -2065,6 +2067,66 @@
         "CPEs": null,
         "PackageIDs": null,
         "PackageURLs": null
+    },
+    "pkg:deb/debian/boost1.81": {
+        "VendorProductIDs": [
+            "\"boost\":\"boost.json\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/boostorg/json"
+        ]
+    },
+    "pkg:deb/debian/boost1.83": {
+        "VendorProductIDs": [
+            "\"boost\":\"boost.json\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/boostorg/json"
+        ]
+    },
+    "pkg:deb/debian/boost1.88": {
+        "VendorProductIDs": [
+            "\"boost\":\"boost.json\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/boostorg/json"
+        ]
+    },
+    "pkg:deb/debian/boost1.90": {
+        "VendorProductIDs": [
+            "\"boost\":\"boost.json\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/boostorg/json"
+        ]
+    },
+    "pkg:deb/debian/boost1.92": {
+        "VendorProductIDs": [
+            "\"boost\":\"boost.json\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/boostorg/json"
+        ]
+    },
+    "pkg:deb/debian/boost1.93": {
+        "VendorProductIDs": [
+            "\"boost\":\"boost.json\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/boostorg/json"
+        ]
     },
     "pkg:deb/debian/booth": {
         "VendorProductIDs": [
@@ -11382,6 +11444,16 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/hping3": {
+        "VendorProductIDs": [
+            "\"antirez\":\"hping\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:github/antirez/hping"
+        ]
+    },
     "pkg:deb/debian/hplip": {
         "VendorProductIDs": [
             "\"hp inc\":\"hp linux imaging and printing software\"",
@@ -12981,11 +13053,13 @@
         "CPEs": null,
         "PackageIDs": [
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.jspwiki:jspwiki-main\"",
+            "\"https://repo.maven.apache.org/maven2\":\"org.apache.jspwiki:jspwiki-markdown\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.jspwiki:jspwiki-tika-searchprovider\"",
             "\"https://repo.maven.apache.org/maven2\":\"org.apache.jspwiki:jspwiki-war\""
         ],
         "PackageURLs": [
             "pkg:maven/org.apache.jspwiki/jspwiki-main",
+            "pkg:maven/org.apache.jspwiki/jspwiki-markdown",
             "pkg:maven/org.apache.jspwiki/jspwiki-tika-searchprovider",
             "pkg:maven/org.apache.jspwiki/jspwiki-war"
         ]
@@ -13401,6 +13475,7 @@
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-saml-core-public\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-server\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-server-spi\"",
+            "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-server-spi-private\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-services\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"org.keycloak-keycloak-parent\"",
             "\"https://access.redhat.com/downloads/content/package-browser/\":\"org.keycloak.authentication\"",
@@ -13921,11 +13996,16 @@
     },
     "pkg:deb/debian/leptonlib": {
         "VendorProductIDs": [
-            "\"dan bloomberg\":\"leptonica\""
+            "\"dan bloomberg\":\"leptonica\"",
+            "\"leptonica\":\"leptonica\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:leptonica:leptonica:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/DanBloomberg/leptonica"
+        ]
     },
     "pkg:deb/debian/less": {
         "VendorProductIDs": [
@@ -15928,6 +16008,18 @@
         "PackageIDs": null,
         "PackageURLs": null
     },
+    "pkg:deb/debian/libjson-pp-perl": {
+        "VendorProductIDs": null,
+        "CPEs": null,
+        "PackageIDs": [
+            "\"https://cpan.org/modules\":\"JSON-PP\"",
+            "\"https://cpan.org/modules\":\"perl\""
+        ],
+        "PackageURLs": [
+            "pkg:cpan/JSON-PP",
+            "pkg:cpan/perl"
+        ]
+    },
     "pkg:deb/debian/libjson-xs-perl": {
         "VendorProductIDs": [
             "\"mlehmann\":\"json::xs\""
@@ -16852,10 +16944,13 @@
     "pkg:deb/debian/libpodofo": {
         "VendorProductIDs": [
             "\"n/a\":\"podofo\"",
+            "\"podofo project\":\"podofo\"",
             "\"podofo\":\"podofo podofo\"",
             "\"podofo\":\"podofo\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:podofo_project:podofo:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
         "PackageURLs": null
     },
@@ -20470,14 +20565,17 @@
     "pkg:deb/debian/mp4v2": {
         "VendorProductIDs": [
             "\"enzo1982\":\"mp4v2\"",
-            "\"n/a\":\"mp4v2\""
+            "\"n/a\":\"mp4v2\"",
+            "\"techsmith\":\"mp4v2\""
         ],
         "CPEs": [
-            "cpe:2.3:a:mp4v2:mp4v2:*:*:*:*:*:*:*:*"
+            "cpe:2.3:a:mp4v2:mp4v2:*:*:*:*:*:*:*:*",
+            "cpe:2.3:a:techsmith:mp4v2:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": [
-            "pkg:github/enzo1982/mp4v2"
+            "pkg:github/enzo1982/mp4v2",
+            "pkg:github/techsmith/mp4v2"
         ]
     },
     "pkg:deb/debian/mpack": {
@@ -30446,6 +30544,16 @@
             "pkg:pypi/tablib"
         ]
     },
+    "pkg:deb/debian/python-textile": {
+        "VendorProductIDs": [
+            "\"textile\":\"python-textile\""
+        ],
+        "CPEs": null,
+        "PackageIDs": null,
+        "PackageURLs": [
+            "pkg:pypi/textile"
+        ]
+    },
     "pkg:deb/debian/python-tinytag": {
         "VendorProductIDs": [
             "\"tinytag\":\"tinytag\""
@@ -30551,6 +30659,16 @@
         ],
         "CPEs": [
             "cpe:2.3:a:palletsprojects:werkzeug:*:*:*:*:*:*:*:*"
+        ],
+        "PackageIDs": null,
+        "PackageURLs": null
+    },
+    "pkg:deb/debian/python-ws4py": {
+        "VendorProductIDs": [
+            "\"lawouach\":\"ws4py\""
+        ],
+        "CPEs": [
+            "cpe:2.3:a:lawouach:ws4py:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
         "PackageURLs": null
@@ -32646,11 +32764,16 @@
     },
     "pkg:deb/debian/ruby-json": {
         "VendorProductIDs": [
-            "\"ruby\":\"json\""
+            "\"ruby\":\"json\"",
+            "\"rubygems\":\"json gem\""
         ],
-        "CPEs": null,
+        "CPEs": [
+            "cpe:2.3:a:rubygems:json_gem:*:*:*:*:*:*:*:*"
+        ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:gem/json"
+        ]
     },
     "pkg:deb/debian/ruby-jwt": {
         "VendorProductIDs": [
@@ -39901,7 +40024,9 @@
             "cpe:2.3:a:zimmad:zimmad:*:*:*:*:*:*:*:*"
         ],
         "PackageIDs": null,
-        "PackageURLs": null
+        "PackageURLs": [
+            "pkg:github/zammad/zammad"
+        ]
     },
     "pkg:deb/debian/zaproxy": {
         "VendorProductIDs": [

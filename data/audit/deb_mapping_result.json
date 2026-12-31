@@ -464,7 +464,7 @@
             "pkg:deb/debian/sogo": 1
         },
         "\"alinto\":\"sogo\"": {
-            "pkg:deb/debian/sogo": 21,
+            "pkg:deb/debian/sogo": 22,
             "pkg:deb/debian/sope": 1
         },
         "\"alinto\":\"sope\"": {
@@ -1334,6 +1334,9 @@
         "\"ansilove\":\"libansilove\"": {
             "pkg:deb/debian/libansilove": 2
         },
+        "\"antirez\":\"hping\"": {
+            "pkg:deb/debian/hping3": 1
+        },
         "\"antirez\":\"linenoise\"": {
             "pkg:deb/debian/linenoise": 1
         },
@@ -1601,7 +1604,7 @@
             "pkg:deb/debian/jakarta-jmeter": 3
         },
         "\"apache software foundation\":\"apache jspwiki\"": {
-            "pkg:deb/debian/jspwiki": 42
+            "pkg:deb/debian/jspwiki": 44
         },
         "\"apache software foundation\":\"apache kafka clients\"": {
             "pkg:deb/debian/kafka": 1
@@ -2402,10 +2405,10 @@
             "pkg:deb/debian/assertj-core": 1
         },
         "\"assimp\":\"assimp\"": {
-            "pkg:deb/debian/assimp": 33
+            "pkg:deb/debian/assimp": 35
         },
         "\"asterisk\":\"asterisk\"": {
-            "pkg:deb/debian/asterisk": 37
+            "pkg:deb/debian/asterisk": 38
         },
         "\"asterisk\":\"certified-asterisk\"": {
             "pkg:deb/debian/asterisk": 19
@@ -2727,6 +2730,14 @@
         },
         "\"book-readers\":\"ebook-speaker\"": {
             "pkg:deb/debian/ebook-speaker": 1
+        },
+        "\"boost\":\"boost.json\"": {
+            "pkg:deb/debian/boost1.81": 1,
+            "pkg:deb/debian/boost1.83": 1,
+            "pkg:deb/debian/boost1.88": 2,
+            "pkg:deb/debian/boost1.90": 2,
+            "pkg:deb/debian/boost1.92": 2,
+            "pkg:deb/debian/boost1.93": 2
         },
         "\"bootstrap\":\"bootstrap\"": {
             "pkg:deb/debian/twitter-bootstrap3": 2,
@@ -4379,7 +4390,7 @@
             "pkg:deb/debian/fastdds": 1
         },
         "\"eprosima\":\"fast-dds\"": {
-            "pkg:deb/debian/fastdds": 38
+            "pkg:deb/debian/fastdds": 50
         },
         "\"eprosima\":\"fast_dds\"": {
             "pkg:deb/debian/fastdds": 6
@@ -5332,7 +5343,7 @@
             "pkg:deb/debian/glpi": 2
         },
         "\"glpi-project\":\"glpi\"": {
-            "pkg:deb/debian/glpi": 187
+            "pkg:deb/debian/glpi": 188
         },
         "\"glpi-project\":\"glpi-agent\"": {
             "pkg:deb/debian/glpi": 3
@@ -6607,7 +6618,7 @@
             "pkg:deb/debian/grocy": 2
         },
         "\"grokability\":\"snipe-it\"": {
-            "pkg:deb/debian/snipe-it": 161
+            "pkg:deb/debian/snipe-it": 162
         },
         "\"grokability, inc.\":\"snipe-it\"": {
             "pkg:deb/debian/snipe-it": 1
@@ -8370,6 +8381,9 @@
         "\"laurent_22\":\"joplin\"": {
             "pkg:deb/debian/joplin": 3
         },
+        "\"lawouach\":\"ws4py\"": {
+            "pkg:deb/debian/python-ws4py": 1
+        },
         "\"ldap-account-manager\":\"ldap account manager (lam) pro\"": {
             "pkg:deb/debian/ldap-account-manager": 1,
             "pkg:deb/debian/phpldapadmin": 1
@@ -8443,6 +8457,9 @@
         },
         "\"leont\":\"crypt::sysrandom::xs\"": {
             "pkg:deb/debian/libcrypt-sysrandom-xs-perl": 1
+        },
+        "\"leptonica\":\"leptonica\"": {
+            "pkg:deb/debian/leptonlib": 1
         },
         "\"lepture\":\"authlib\"": {
             "pkg:deb/debian/python-authlib": 1
@@ -8543,7 +8560,7 @@
         },
         "\"libical\":\"libical\"": {
             "pkg:deb/debian/libical": 1,
-            "pkg:deb/debian/libical3": 3
+            "pkg:deb/debian/libical3": 9
         },
         "\"libimobiledevice\":\"usbmuxd\"": {
             "pkg:deb/debian/usbmuxd": 1
@@ -8798,7 +8815,7 @@
             "pkg:deb/debian/linux": 43
         },
         "\"linux\":\"linux\"": {
-            "pkg:deb/debian/linux": 22226,
+            "pkg:deb/debian/linux": 22225,
             "pkg:deb/debian/xen": 4
         },
         "\"linux\":\"linux_kernel\"": {
@@ -9754,7 +9771,7 @@
             "pkg:deb/debian/libbson-xs-perl": 1
         },
         "\"mongodb\":\"c driver\"": {
-            "pkg:deb/debian/mongo-c-driver": 22
+            "pkg:deb/debian/mongo-c-driver": 23
         },
         "\"mongodb\":\"c++ driver\"": {
             "pkg:deb/debian/mongo-cxx-driver": 5
@@ -9808,7 +9825,7 @@
         },
         "\"mongodb\":\"php driver\"": {
             "pkg:deb/debian/mongo-c-driver": 1,
-            "pkg:deb/debian/php-mongodb": 6
+            "pkg:deb/debian/php-mongodb": 7
         },
         "\"mongodb\":\"python driver\"": {
             "pkg:deb/debian/pymongo": 10
@@ -11742,7 +11759,7 @@
             "pkg:deb/debian/open-vm-tools": 2
         },
         "\"n/a\":\"open5gs\"": {
-            "pkg:deb/debian/open5gs": 134
+            "pkg:deb/debian/open5gs": 135
         },
         "\"n/a\":\"open62541\"": {
             "pkg:deb/debian/open62541": 2
@@ -13698,7 +13715,7 @@
             "pkg:deb/debian/oauth2-proxy": 2
         },
         "\"oauth2-proxy\":\"oauth2-proxy\"": {
-            "pkg:deb/debian/oauth2-proxy": 10
+            "pkg:deb/debian/oauth2-proxy": 11
         },
         "\"oauthlib\":\"oauthlib\"": {
             "pkg:deb/debian/python-oauthlib": 5
@@ -13939,7 +13956,7 @@
             "pkg:deb/debian/dovecot": 25
         },
         "\"open-xchange gmbh\":\"ox dovecot pro\"": {
-            "pkg:deb/debian/dovecot": 43
+            "pkg:deb/debian/dovecot": 44
         },
         "\"open-xchange\":\"dnsdist\"": {
             "pkg:deb/debian/dnsdist": 1
@@ -13958,7 +13975,7 @@
             "pkg:deb/debian/open62541": 2
         },
         "\"open62541\":\"open62541\"": {
-            "pkg:deb/debian/open62541": 2
+            "pkg:deb/debian/open62541": 3
         },
         "\"open_asset_import_library\":\"open_asset_import_library\"": {
             "pkg:deb/debian/assimp": 1
@@ -14790,7 +14807,7 @@
             "pkg:deb/debian/pdfsam": 5
         },
         "\"pdm-project\":\"pdm\"": {
-            "pkg:deb/debian/pdm": 8
+            "pkg:deb/debian/pdm": 9
         },
         "\"peazip\":\"peazip\"": {
             "pkg:deb/debian/peazip": 5
@@ -15142,6 +15159,9 @@
         "\"podman-desktop\":\"podman-desktop\"": {
             "pkg:deb/debian/podman-desktop": 1
         },
+        "\"podofo project\":\"podofo\"": {
+            "pkg:deb/debian/libpodofo": 1
+        },
         "\"podofo\":\"podofo podofo\"": {
             "pkg:deb/debian/libpodofo": 1
         },
@@ -15344,7 +15364,7 @@
             "pkg:deb/debian/python-pulp": 1
         },
         "\"puma\":\"puma\"": {
-            "pkg:deb/debian/puma": 14
+            "pkg:deb/debian/puma": 27
         },
         "\"pupnp\":\"pupnp\"": {
             "pkg:deb/debian/libupnp": 1,
@@ -15466,7 +15486,7 @@
             "pkg:deb/debian/python-httpx2": 1
         },
         "\"pydantic\":\"httpx2\"": {
-            "pkg:deb/debian/python-httpx2": 9
+            "pkg:deb/debian/python-httpx2": 12
         },
         "\"pydantic\":\"logfire\"": {
             "pkg:deb/debian/python-logfire": 2
@@ -16713,6 +16733,9 @@
         },
         "\"ruby-passenger\":\"ruby-passenger\"": {
             "pkg:deb/debian/ruby-passenger": 1
+        },
+        "\"rubygems\":\"json gem\"": {
+            "pkg:deb/debian/ruby-json": 2
         },
         "\"rubygems\":\"rubygems\"": {
             "pkg:deb/debian/rubygems": 1
@@ -19228,6 +19251,9 @@
         "\"technitium\":\"dns_server\"": {
             "pkg:deb/debian/unbound": 1
         },
+        "\"techsmith\":\"mp4v2\"": {
+            "pkg:deb/debian/mp4v2": 1
+        },
         "\"tecnick\":\"tcpdf\"": {
             "pkg:deb/debian/tcpdf": 5
         },
@@ -19285,6 +19311,9 @@
             "pkg:deb/debian/okular": 1,
             "pkg:deb/debian/texlive-bin": 1,
             "pkg:deb/debian/texstudio": 1
+        },
+        "\"textile\":\"python-textile\"": {
+            "pkg:deb/debian/python-textile": 1
         },
         "\"textpattern\":\"textpattern cms\"": {
             "pkg:deb/debian/textpattern": 3
@@ -21293,7 +21322,7 @@
             "pkg:deb/debian/zammad": 3
         },
         "\"zammad\":\"zammad\"": {
-            "pkg:deb/debian/zammad": 48
+            "pkg:deb/debian/zammad": 49
         },
         "\"zapping-vbi\":\"libzvbi\"": {
             "pkg:deb/debian/zvbi": 1
@@ -21502,7 +21531,7 @@
             "pkg:deb/debian/node-ajv": 1
         },
         "cpe:2.3:a:alinto:sogo:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/sogo": 18
+            "pkg:deb/debian/sogo": 19
         },
         "cpe:2.3:a:alsa-project:alsa-lib:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/alsa-lib": 5
@@ -21814,7 +21843,7 @@
             "pkg:deb/debian/asio": 1
         },
         "cpe:2.3:a:assimp:assimp:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/assimp": 62
+            "pkg:deb/debian/assimp": 64
         },
         "cpe:2.3:a:asterisk:asterisk:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/asterisk": 2
@@ -22711,7 +22740,7 @@
             "pkg:deb/debian/gleam": 6
         },
         "cpe:2.3:a:glpi-project:glpi:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/glpi": 23
+            "pkg:deb/debian/glpi": 24
         },
         "cpe:2.3:a:glpi-project:glpi_agent:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/glpi": 1
@@ -23427,6 +23456,9 @@
         "cpe:2.3:a:laurent_22:joplin:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/joplin": 3
         },
+        "cpe:2.3:a:lawouach:ws4py:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/python-ws4py": 1
+        },
         "cpe:2.3:a:ledgersmb:ledgersmb:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ledgersmb": 1
         },
@@ -23438,6 +23470,9 @@
         },
         "cpe:2.3:a:lenel:netbox:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/netbox": 1
+        },
+        "cpe:2.3:a:leptonica:leptonica:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/leptonlib": 1
         },
         "cpe:2.3:a:lepture:authlib:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/python-authlib": 1
@@ -23505,7 +23540,7 @@
         },
         "cpe:2.3:a:libical_project:libical:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libical": 1,
-            "pkg:deb/debian/libical3": 3
+            "pkg:deb/debian/libical3": 9
         },
         "cpe:2.3:a:libimobiledevice:libimobiledevice:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libimobiledevice": 5
@@ -24270,7 +24305,7 @@
             "pkg:deb/debian/collabtive": 3
         },
         "cpe:2.3:a:oauth2_proxy_project:oauth2_proxy:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/oauth2-proxy": 1
+            "pkg:deb/debian/oauth2-proxy": 2
         },
         "cpe:2.3:a:ocaml:ocaml:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ocaml": 2
@@ -24327,10 +24362,10 @@
             "pkg:deb/debian/dovecot": 1
         },
         "cpe:2.3:a:open5gs:open5gs:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/open5gs": 137
+            "pkg:deb/debian/open5gs": 138
         },
         "cpe:2.3:a:open62541:open62541:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/open62541": 6
+            "pkg:deb/debian/open62541": 7
         },
         "cpe:2.3:a:open_asset_import_library:open_asset_import_library:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/assimp": 1
@@ -24776,6 +24811,9 @@
         },
         "cpe:2.3:a:pocoproject:poco_c\\+\\+_libraries:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/poco": 2
+        },
+        "cpe:2.3:a:podofo_project:podofo:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/libpodofo": 1
         },
         "cpe:2.3:a:point_cloud_library:pcl:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/pcl": 1
@@ -25307,6 +25345,9 @@
             "pkg:deb/debian/ruby3.2": 1,
             "pkg:deb/debian/ruby3.3": 1
         },
+        "cpe:2.3:a:rubygems:json_gem:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/ruby-json": 2
+        },
         "cpe:2.3:a:rubyonrails:active_storage:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/rails": 1
         },
@@ -25362,7 +25403,7 @@
             "pkg:deb/debian/sane-backends": 1
         },
         "cpe:2.3:a:sangoma:asterisk:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/asterisk": 1
+            "pkg:deb/debian/asterisk": 2
         },
         "cpe:2.3:a:scapy:scapy:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/scapy": 3
@@ -25461,7 +25502,7 @@
             "pkg:deb/debian/libretro-snes9x": 1
         },
         "cpe:2.3:a:snipeitapp:snipe-it:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/snipe-it": 130
+            "pkg:deb/debian/snipe-it": 131
         },
         "cpe:2.3:a:sniproxy_project:sniproxy:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/sniproxy": 1
@@ -25594,6 +25635,9 @@
         },
         "cpe:2.3:a:technitium:dns_server:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/unbound": 1
+        },
+        "cpe:2.3:a:techsmith:mp4v2:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/mp4v2": 1
         },
         "cpe:2.3:a:tecnick:tcpdf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/tcpdf": 5
@@ -26095,7 +26139,7 @@
             "pkg:deb/debian/zabbix": 1
         },
         "cpe:2.3:a:zammad:zammad:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/zammad": 7
+            "pkg:deb/debian/zammad": 8
         },
         "cpe:2.3:a:zchunk:zchunk:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/zchunk": 1
@@ -26285,7 +26329,7 @@
             "pkg:deb/debian/linux": 6
         },
         "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/linux": 22218
+            "pkg:deb/debian/linux": 22217
         },
         "cpe:2.3:o:linux_mint:xreader:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/xreader": 2
@@ -26932,8 +26976,11 @@
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-server-spi\"": {
             "pkg:deb/debian/keycloak": 5
         },
+        "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-server-spi-private\"": {
+            "pkg:deb/debian/keycloak": 2
+        },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-services\"": {
-            "pkg:deb/debian/keycloak": 175
+            "pkg:deb/debian/keycloak": 182
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"keycloak-undertow-adapter\"": {
             "pkg:deb/debian/undertow": 1
@@ -27734,7 +27781,7 @@
             "pkg:deb/debian/resteasy": 3
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"resteasy-core\"": {
-            "pkg:deb/debian/resteasy": 4
+            "pkg:deb/debian/resteasy": 5
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"resteasy-jaxrs\"": {
             "pkg:deb/debian/resteasy": 2
@@ -28324,8 +28371,8 @@
             "pkg:deb/debian/keycloak": 1
         },
         "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"resteasy-core\"": {
-            "pkg:deb/debian/resteasy": 4,
-            "pkg:deb/debian/resteasy3.0": 4
+            "pkg:deb/debian/resteasy": 5,
+            "pkg:deb/debian/resteasy3.0": 5
         },
         "\"https://access.redhat.com/jbossnetwork/restricted/listSoftware.html\":\"resteasy-jaxrs\"": {
             "pkg:deb/debian/resteasy": 2,
@@ -29091,6 +29138,9 @@
         "\"https://cpan.org/modules\":\"Imager-File-PNG\"": {
             "pkg:deb/debian/libimager-perl": 1
         },
+        "\"https://cpan.org/modules\":\"JSON-PP\"": {
+            "pkg:deb/debian/libjson-pp-perl": 4
+        },
         "\"https://cpan.org/modules\":\"JSON-XS\"": {
             "pkg:deb/debian/libjson-xs-perl": 8
         },
@@ -29297,6 +29347,7 @@
         },
         "\"https://cpan.org/modules\":\"perl\"": {
             "pkg:deb/debian/libcpan-meta-yaml-perl": 1,
+            "pkg:deb/debian/libjson-pp-perl": 4,
             "pkg:deb/debian/perl": 15,
             "pkg:deb/debian/podlators-perl": 1
         },
@@ -31152,7 +31203,7 @@
             "pkg:deb/debian/django-allauth": 1
         },
         "\"https://pypi.org\":\"httpx2\"": {
-            "pkg:deb/debian/python-httpx2": 3
+            "pkg:deb/debian/python-httpx2": 6
         },
         "\"https://pypi.org\":\"logfire\"": {
             "pkg:deb/debian/python-logfire": 2
@@ -31498,6 +31549,9 @@
             "pkg:deb/debian/apache-jena": 2
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.jspwiki:jspwiki-main\"": {
+            "pkg:deb/debian/jspwiki": 2
+        },
+        "\"https://repo.maven.apache.org/maven2\":\"org.apache.jspwiki:jspwiki-markdown\"": {
             "pkg:deb/debian/jspwiki": 1
         },
         "\"https://repo.maven.apache.org/maven2\":\"org.apache.jspwiki:jspwiki-tika-searchprovider\"": {
@@ -32648,6 +32702,9 @@
         "pkg:cpan/Imager-File-PNG": {
             "pkg:deb/debian/libimager-perl": 1
         },
+        "pkg:cpan/JSON-PP": {
+            "pkg:deb/debian/libjson-pp-perl": 4
+        },
         "pkg:cpan/JSON-XS": {
             "pkg:deb/debian/libjson-xs-perl": 7
         },
@@ -32776,6 +32833,7 @@
         },
         "pkg:cpan/perl": {
             "pkg:deb/debian/libcpan-meta-yaml-perl": 1,
+            "pkg:deb/debian/libjson-pp-perl": 4,
             "pkg:deb/debian/perl": 12,
             "pkg:deb/debian/podlators-perl": 1
         },
@@ -32807,6 +32865,9 @@
         "pkg:gem/httparty": {
             "pkg:deb/debian/ruby-httparty": 1
         },
+        "pkg:gem/json": {
+            "pkg:deb/debian/ruby-json": 2
+        },
         "pkg:gem/nokogiri": {
             "pkg:deb/debian/ruby-nokogiri": 4
         },
@@ -32837,7 +32898,7 @@
             "pkg:deb/debian/3proxy": 1
         },
         "pkg:github/Alinto/sogo": {
-            "pkg:deb/debian/sogo": 13
+            "pkg:deb/debian/sogo": 14
         },
         "pkg:github/ArtifexSoftware/mupdf": {
             "pkg:deb/debian/mupdf": 2
@@ -32857,6 +32918,9 @@
         },
         "pkg:github/CZ-NIC/knot": {
             "pkg:deb/debian/knot": 3
+        },
+        "pkg:github/DanBloomberg/leptonica": {
+            "pkg:deb/debian/leptonlib": 1
         },
         "pkg:github/DentonW/DevIL": {
             "pkg:deb/debian/devil": 1
@@ -32978,6 +33042,9 @@
         "pkg:github/ansilove/libansilove": {
             "pkg:deb/debian/libansilove": 2
         },
+        "pkg:github/antirez/hping": {
+            "pkg:deb/debian/hping3": 1
+        },
         "pkg:github/apache/brpc": {
             "pkg:deb/debian/brpc": 35
         },
@@ -32991,7 +33058,10 @@
             "pkg:deb/debian/bluez-alsa": 1
         },
         "pkg:github/assimp/assimp": {
-            "pkg:deb/debian/assimp": 25
+            "pkg:deb/debian/assimp": 27
+        },
+        "pkg:github/asterisk/asterisk": {
+            "pkg:deb/debian/asterisk": 1
         },
         "pkg:github/avahi/avahi": {
             "pkg:deb/debian/avahi": 3
@@ -33013,6 +33083,14 @@
         },
         "pkg:github/book-readers/ebook-speaker": {
             "pkg:deb/debian/ebook-speaker": 1
+        },
+        "pkg:github/boostorg/json": {
+            "pkg:deb/debian/boost1.81": 1,
+            "pkg:deb/debian/boost1.83": 1,
+            "pkg:deb/debian/boost1.88": 2,
+            "pkg:deb/debian/boost1.90": 2,
+            "pkg:deb/debian/boost1.92": 2,
+            "pkg:deb/debian/boost1.93": 2
         },
         "pkg:github/c-icap/c-icap-server": {
             "pkg:deb/debian/c-icap": 1
@@ -33187,7 +33265,7 @@
             "pkg:deb/debian/gleam": 6
         },
         "pkg:github/glpi-project/glpi": {
-            "pkg:deb/debian/glpi": 5
+            "pkg:deb/debian/glpi": 6
         },
         "pkg:github/gnome/libxml2": {
             "pkg:deb/debian/libxml2": 5
@@ -33208,7 +33286,7 @@
             "pkg:deb/debian/antiword": 2
         },
         "pkg:github/grokability/snipe-it": {
-            "pkg:deb/debian/snipe-it": 1
+            "pkg:deb/debian/snipe-it": 2
         },
         "pkg:github/gwsw/less": {
             "pkg:deb/debian/less": 1
@@ -33314,7 +33392,7 @@
         },
         "pkg:github/libical/libical": {
             "pkg:deb/debian/libical": 1,
-            "pkg:deb/debian/libical3": 3
+            "pkg:deb/debian/libical3": 9
         },
         "pkg:github/libjxl/libjxl": {
             "pkg:deb/debian/jpeg-xl": 1
@@ -33494,7 +33572,7 @@
             "pkg:deb/debian/open5gs": 10
         },
         "pkg:github/open62541/open62541": {
-            "pkg:deb/debian/open62541": 1
+            "pkg:deb/debian/open62541": 2
         },
         "pkg:github/openbabel/openbabel": {
             "pkg:deb/debian/openbabel": 1
@@ -33653,6 +33731,9 @@
         "pkg:github/syslog-ng/syslog-ng": {
             "pkg:deb/debian/syslog-ng": 1
         },
+        "pkg:github/techsmith/mp4v2": {
+            "pkg:deb/debian/mp4v2": 1
+        },
         "pkg:github/telegramdesktop/tdesktop": {
             "pkg:deb/debian/telegram-desktop": 1
         },
@@ -33739,6 +33820,9 @@
         },
         "pkg:github/xiph/vorbis": {
             "pkg:deb/debian/libvorbis": 2
+        },
+        "pkg:github/zammad/zammad": {
+            "pkg:deb/debian/zammad": 1
         },
         "pkg:github/zaproxy/zap-extensions": {
             "pkg:deb/debian/zaproxy": 1
@@ -33829,7 +33913,7 @@
             "pkg:deb/debian/yq": 1
         },
         "pkg:golang/github.com/oauth2-proxy/oauth2-proxy/v7": {
-            "pkg:deb/debian/oauth2-proxy": 1
+            "pkg:deb/debian/oauth2-proxy": 2
         },
         "pkg:golang/github.com/ollama/ollama": {
             "pkg:deb/debian/ollama": 2
@@ -34051,6 +34135,9 @@
             "pkg:deb/debian/apache-jena": 2
         },
         "pkg:maven/org.apache.jspwiki/jspwiki-main": {
+            "pkg:deb/debian/jspwiki": 2
+        },
+        "pkg:maven/org.apache.jspwiki/jspwiki-markdown": {
             "pkg:deb/debian/jspwiki": 1
         },
         "pkg:maven/org.apache.jspwiki/jspwiki-tika-searchprovider": {
@@ -34768,7 +34855,7 @@
             "pkg:deb/debian/pdfminer": 2
         },
         "pkg:pypi/pdm": {
-            "pkg:deb/debian/pdm": 3
+            "pkg:deb/debian/pdm": 4
         },
         "pkg:pypi/pikepdf": {
             "pkg:deb/debian/pikepdf": 1
@@ -34839,6 +34926,9 @@
         },
         "pkg:pypi/tablib": {
             "pkg:deb/debian/python-tablib": 2
+        },
+        "pkg:pypi/textile": {
+            "pkg:deb/debian/python-textile": 1
         },
         "pkg:pypi/thrift": {
             "pkg:deb/debian/thrift": 6
