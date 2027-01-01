@@ -3585,8 +3585,11 @@
         "\"cyberelf\":\"nanoxml\"": {
             "pkg:deb/debian/libnanoxml2-java": 1
         },
+        "\"cyrus imap\":\"cyrusimap\"": {
+            "pkg:deb/debian/cyrus-imapd": 1
+        },
         "\"cyrusimap\":\"cyrus imap\"": {
-            "pkg:deb/debian/cyrus-imapd": 15
+            "pkg:deb/debian/cyrus-imapd": 18
         },
         "\"cyrusimap\":\"cyrus-sasl\"": {
             "pkg:deb/debian/cyrus-sasl2": 1
@@ -6902,7 +6905,7 @@
             "pkg:deb/debian/haproxy": 1
         },
         "\"haproxy\":\"haproxy aloha\"": {
-            "pkg:deb/debian/haproxy": 9
+            "pkg:deb/debian/haproxy": 10
         },
         "\"haproxy\":\"haproxy community edition kubernetes ingress controller\"": {
             "pkg:deb/debian/haproxy": 1
@@ -6914,7 +6917,7 @@
             "pkg:deb/debian/haproxy": 1
         },
         "\"haproxy\":\"haproxy enterprise\"": {
-            "pkg:deb/debian/haproxy": 7
+            "pkg:deb/debian/haproxy": 8
         },
         "\"haproxy\":\"haproxy kubernetes ingress controller\"": {
             "pkg:deb/debian/haproxy": 5
@@ -6923,7 +6926,7 @@
             "pkg:deb/debian/haproxy": 6
         },
         "\"haproxy\":\"haproxy\"": {
-            "pkg:deb/debian/haproxy": 22
+            "pkg:deb/debian/haproxy": 23
         },
         "\"haproxy\":\"kubernetes ingress controller enterprise\"": {
             "pkg:deb/debian/haproxy": 3
@@ -9140,7 +9143,7 @@
         },
         "\"mattermost\":\"mattermost\"": {
             "pkg:deb/debian/mattermost-desktop": 12,
-            "pkg:deb/debian/mattermost-server": 451
+            "pkg:deb/debian/mattermost-server": 453
         },
         "\"mattermost\":\"mattermost_server\"": {
             "pkg:deb/debian/mattermost-server": 2
@@ -20595,7 +20598,7 @@
             "pkg:deb/debian/vtk9": 6
         },
         "\"w1.fi\":\"hostapd\"": {
-            "pkg:deb/debian/wpa": 10
+            "pkg:deb/debian/wpa": 11
         },
         "\"w1.fi\":\"wpa_supplicant\"": {
             "pkg:deb/debian/wpa": 5
@@ -22205,7 +22208,7 @@
             "pkg:deb/debian/cyrus-sasl2": 1
         },
         "cpe:2.3:a:cyrusimap:cyrus_imap:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/cyrus-imapd": 15
+            "pkg:deb/debian/cyrus-imapd": 18
         },
         "cpe:2.3:a:dani-garcia:vaultwarden:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/vaultwarden": 1
@@ -25915,7 +25918,7 @@
             "pkg:deb/debian/vsftpd": 2
         },
         "cpe:2.3:a:w1.fi:hostapd:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/wpa": 10
+            "pkg:deb/debian/wpa": 11
         },
         "cpe:2.3:a:w1.fi:wpa_supplicant:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/wpa": 5
@@ -28981,7 +28984,7 @@
             "pkg:deb/debian/libconvert-asn1-perl": 8
         },
         "\"https://cpan.org/modules\":\"Cpanel-JSON-XS\"": {
-            "pkg:deb/debian/libcpanel-json-xs-perl": 29
+            "pkg:deb/debian/libcpanel-json-xs-perl": 41
         },
         "\"https://cpan.org/modules\":\"Crypt-Argon2\"": {
             "pkg:deb/debian/libcrypt-argon2-perl": 1
@@ -32638,7 +32641,7 @@
             "pkg:deb/debian/libconvert-asn1-perl": 8
         },
         "pkg:cpan/Cpanel-JSON-XS": {
-            "pkg:deb/debian/libcpanel-json-xs-perl": 26
+            "pkg:deb/debian/libcpanel-json-xs-perl": 38
         },
         "pkg:cpan/Crypt-JWT": {
             "pkg:deb/debian/libcrypt-jwt-perl": 4

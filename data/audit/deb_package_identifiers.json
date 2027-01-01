@@ -3983,6 +3983,7 @@
     },
     "pkg:deb/debian/cyrus-imapd": {
         "VendorProductIDs": [
+            "\"cyrus imap\":\"cyrusimap\"",
             "\"cyrusimap\":\"cyrus imap\""
         ],
         "CPEs": [
