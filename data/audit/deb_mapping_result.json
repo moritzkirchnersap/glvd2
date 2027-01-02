@@ -16,8 +16,8 @@
             "pkg:deb/debian/3proxy": 1
         },
         "\"7-zip\":\"7-zip\"": {
-            "pkg:deb/debian/7zip": 21,
-            "pkg:deb/debian/p7zip": 21
+            "pkg:deb/debian/7zip": 22,
+            "pkg:deb/debian/p7zip": 22
         },
         "\"7-zip\":\"7zip\"": {
             "pkg:deb/debian/7zip": 2,
@@ -1272,6 +1272,9 @@
         },
         "\"american megatrends incorporated (ami)\":\"bios\"": {
             "pkg:deb/debian/edk2": 2
+        },
+        "\"ammonia project\":\"ammonia\"": {
+            "pkg:deb/debian/rust-ammonia": 1
         },
         "\"amoffat\":\"sh\"": {
             "pkg:deb/debian/python-sh": 1
@@ -3094,7 +3097,7 @@
             "pkg:deb/debian/asterisk": 1
         },
         "\"cesanta\":\"mongoose\"": {
-            "pkg:deb/debian/mongoose": 32,
+            "pkg:deb/debian/mongoose": 65,
             "pkg:deb/debian/smplayer": 8,
             "pkg:deb/debian/swupdate": 9
         },
@@ -3810,7 +3813,7 @@
             "pkg:deb/debian/u-boot": 1
         },
         "\"denx\":\"u-boot\"": {
-            "pkg:deb/debian/u-boot": 7
+            "pkg:deb/debian/u-boot": 9
         },
         "\"deskflow\":\"deskflow\"": {
             "pkg:deb/debian/deskflow": 6
@@ -4192,7 +4195,7 @@
             "pkg:deb/debian/jgit": 1
         },
         "\"eclipse foundation\":\"eclipse mojarra\"": {
-            "pkg:deb/debian/mojarra": 3
+            "pkg:deb/debian/mojarra": 9
         },
         "\"eclipse foundation\":\"eclipse mosquitto\"": {
             "pkg:deb/debian/mosquitto": 7
@@ -4280,7 +4283,7 @@
             "pkg:deb/debian/eglibc": 1
         },
         "\"egroupware\":\"egroupware\"": {
-            "pkg:deb/debian/egroupware": 5
+            "pkg:deb/debian/egroupware": 14
         },
         "\"ehuels\":\"authen::sasl::perl::digest_md5\"": {
             "pkg:deb/debian/libauthen-sasl-perl": 1
@@ -5380,7 +5383,7 @@
             "pkg:deb/debian/evolution-data-server": 1
         },
         "\"gnome\":\"evolution\"": {
-            "pkg:deb/debian/evolution": 3
+            "pkg:deb/debian/evolution": 4
         },
         "\"gnome\":\"evolution-data-server\"": {
             "pkg:deb/debian/evolution-data-server": 2
@@ -8295,7 +8298,7 @@
             "pkg:deb/debian/kitty": 6
         },
         "\"kovidgoyal\":\"calibre\"": {
-            "pkg:deb/debian/calibre": 15
+            "pkg:deb/debian/calibre": 16
         },
         "\"kovidgoyal\":\"kitty\"": {
             "pkg:deb/debian/kitty": 10
@@ -8506,7 +8509,7 @@
         "\"libcoap\":\"libcoap\"": {
             "pkg:deb/debian/libcoap": 3,
             "pkg:deb/debian/libcoap2": 3,
-            "pkg:deb/debian/libcoap3": 6
+            "pkg:deb/debian/libcoap3": 7
         },
         "\"libcomps\":\"libcomps\"": {
             "pkg:deb/debian/libcomps": 1
@@ -10808,7 +10811,7 @@
             "pkg:deb/debian/gpac": 12
         },
         "\"n/a\":\"gpac\"": {
-            "pkg:deb/debian/gpac": 84
+            "pkg:deb/debian/gpac": 87
         },
         "\"n/a\":\"gpac\\\"\"": {
             "pkg:deb/debian/ccextractor": 1,
@@ -11353,7 +11356,7 @@
             "pkg:deb/debian/libpng1.6": 1
         },
         "\"n/a\":\"libraw\"": {
-            "pkg:deb/debian/libraw": 28
+            "pkg:deb/debian/libraw": 29
         },
         "\"n/a\":\"librecad\"": {
             "pkg:deb/debian/librecad": 3
@@ -15213,7 +15216,7 @@
             "pkg:deb/debian/address-standardizer": 1
         },
         "\"postgis\":\"postgis\"": {
-            "pkg:deb/debian/postgis": 4
+            "pkg:deb/debian/postgis": 5
         },
         "\"postgresql global development group\":\"postgresql\"": {
             "pkg:deb/debian/postgresql-10": 2,
@@ -16843,6 +16846,9 @@
         "\"rustls_project\":\"rustls\"": {
             "pkg:deb/debian/rust-rustls": 1
         },
+        "\"rvben\":\"rumdl\"": {
+            "pkg:deb/debian/rumdl": 1
+        },
         "\"rwf2\":\"cookie-rs\"": {
             "pkg:deb/debian/rust-cookie": 1
         },
@@ -16997,7 +17003,7 @@
             "pkg:deb/debian/python-protego": 1
         },
         "\"scrapy\":\"scrapy\"": {
-            "pkg:deb/debian/python-scrapy": 7
+            "pkg:deb/debian/python-scrapy": 9
         },
         "\"scrapy\":\"scrapy/scrapy\"": {
             "pkg:deb/debian/python-scrapy": 6
@@ -18389,6 +18395,9 @@
         },
         "\"sipwise\":\"rtpengine\"": {
             "pkg:deb/debian/rtpengine": 1
+        },
+        "\"sircmpwn\":\"hare\"": {
+            "pkg:deb/debian/hare": 1
         },
         "\"sitaramc\":\"gitolite\"": {
             "pkg:deb/debian/gitolite3": 2
@@ -20598,10 +20607,10 @@
             "pkg:deb/debian/vtk9": 6
         },
         "\"w1.fi\":\"hostapd\"": {
-            "pkg:deb/debian/wpa": 11
+            "pkg:deb/debian/wpa": 15
         },
         "\"w1.fi\":\"wpa_supplicant\"": {
-            "pkg:deb/debian/wpa": 5
+            "pkg:deb/debian/wpa": 6
         },
         "\"warmcat\":\"libwebsocket\"": {
             "pkg:deb/debian/libwebsockets": 1
@@ -21408,7 +21417,7 @@
             "pkg:deb/debian/libapache2-mod-auth-openidc": 7
         },
         "\"znc\":\"znc\"": {
-            "pkg:deb/debian/znc": 2
+            "pkg:deb/debian/znc": 4
         },
         "\"znuny\":\"lts\"": {
             "pkg:deb/debian/znuny": 1
@@ -21468,8 +21477,8 @@
             "pkg:deb/debian/3proxy": 1
         },
         "cpe:2.3:a:7-zip:7-zip:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/7zip": 15,
-            "pkg:deb/debian/p7zip": 15
+            "pkg:deb/debian/7zip": 16,
+            "pkg:deb/debian/p7zip": 16
         },
         "cpe:2.3:a:7-zip:7zip:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/7zip": 2,
@@ -21643,6 +21652,9 @@
         },
         "cpe:2.3:a:amd:ryzen_threadripper_pro_processors:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/amd64-microcode": 1
+        },
+        "cpe:2.3:a:ammonia_project:ammonia:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/rust-ammonia": 1
         },
         "cpe:2.3:a:ampache:ampache:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/ampache": 6
@@ -22046,6 +22058,9 @@
         "cpe:2.3:a:cakephp:cakephp:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/cakephp": 5
         },
+        "cpe:2.3:a:calibre-ebook:calibre:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/calibre": 1
+        },
         "cpe:2.3:a:calibre-web_project:calibre-web:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/calibre-web": 2
         },
@@ -22072,7 +22087,7 @@
             "pkg:deb/debian/celery": 1
         },
         "cpe:2.3:a:cesanta:mongoose:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/mongoose": 13,
+            "pkg:deb/debian/mongoose": 46,
             "pkg:deb/debian/swupdate": 8
         },
         "cpe:2.3:a:cesnet:libyang:*:*:*:*:*:*:*:*": {
@@ -22247,7 +22262,7 @@
             "pkg:deb/debian/deluge": 1
         },
         "cpe:2.3:a:denx:u-boot:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/u-boot": 22
+            "pkg:deb/debian/u-boot": 24
         },
         "cpe:2.3:a:dest-unreach:socat:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/socat": 2
@@ -22366,6 +22381,9 @@
         },
         "cpe:2.3:a:edneville:please:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/rust-pleaser": 1
+        },
+        "cpe:2.3:a:egroupware:egroupware:*:*:*:*:*:*:*:*": {
+            "pkg:deb/debian/egroupware": 9
         },
         "cpe:2.3:a:electrum:electrum:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/electrum": 4
@@ -22758,7 +22776,7 @@
             "pkg:deb/debian/evolution-data-server": 1
         },
         "cpe:2.3:a:gnome:evolution:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/evolution": 2
+            "pkg:deb/debian/evolution": 3
         },
         "cpe:2.3:a:gnome:gdkpixbuf:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/gdk-pixbuf": 1
@@ -22993,7 +23011,7 @@
             "pkg:deb/debian/ausweisapp2": 1
         },
         "cpe:2.3:a:gpac:gpac:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/gpac": 191
+            "pkg:deb/debian/gpac": 194
         },
         "cpe:2.3:a:gpsd_project:gpsd:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/gpsd": 2
@@ -23501,7 +23519,7 @@
         "cpe:2.3:a:libcoap:libcoap:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libcoap": 3,
             "pkg:deb/debian/libcoap2": 3,
-            "pkg:deb/debian/libcoap3": 6
+            "pkg:deb/debian/libcoap3": 7
         },
         "cpe:2.3:a:libcsp:libcsp:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libscp": 1
@@ -23576,7 +23594,7 @@
             "pkg:deb/debian/libpng1.6": 1
         },
         "cpe:2.3:a:libraw:libraw:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/libraw": 10
+            "pkg:deb/debian/libraw": 11
         },
         "cpe:2.3:a:librdf:raptor_rdf_syntax_library:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/raptor2": 3
@@ -24843,7 +24861,7 @@
             "pkg:deb/debian/postfixadmin": 1
         },
         "cpe:2.3:a:postgis:postgis:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/postgis": 4
+            "pkg:deb/debian/postgis": 5
         },
         "cpe:2.3:a:postgresql:pgadmin:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/pgadmin4": 2
@@ -25437,7 +25455,7 @@
             "pkg:deb/debian/dool": 2
         },
         "cpe:2.3:a:scrapy:scrapy:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/python-scrapy": 4
+            "pkg:deb/debian/python-scrapy": 6
         },
         "cpe:2.3:a:scylladb:scylladb:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/scylladb": 1
@@ -25918,10 +25936,10 @@
             "pkg:deb/debian/vsftpd": 2
         },
         "cpe:2.3:a:w1.fi:hostapd:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/wpa": 11
+            "pkg:deb/debian/wpa": 15
         },
         "cpe:2.3:a:w1.fi:wpa_supplicant:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/wpa": 5
+            "pkg:deb/debian/wpa": 6
         },
         "cpe:2.3:a:warmcat:libwebsockets:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/libwebsockets": 3
@@ -26173,7 +26191,7 @@
             "pkg:deb/debian/zlib": 4
         },
         "cpe:2.3:a:znc:znc:*:*:*:*:*:*:*:*": {
-            "pkg:deb/debian/znc": 1
+            "pkg:deb/debian/znc": 3
         },
         "cpe:2.3:a:znuny:lts:*:*:*:*:*:*:*:*": {
             "pkg:deb/debian/znuny": 1
@@ -26394,7 +26412,7 @@
             "pkg:deb/debian/aardvark-dns": 1
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"accountsservice\"": {
-            "pkg:deb/debian/accountsservice": 2
+            "pkg:deb/debian/accountsservice": 3
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"acl\"": {
             "pkg:deb/debian/acl": 1
@@ -26839,13 +26857,13 @@
             "pkg:deb/debian/gimp": 22
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"glib-networking\"": {
-            "pkg:deb/debian/glib-networking": 6
+            "pkg:deb/debian/glib-networking": 7
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"glibc\"": {
             "pkg:deb/debian/glibc": 9
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"gnome-remote-desktop\"": {
-            "pkg:deb/debian/gnome-remote-desktop": 6
+            "pkg:deb/debian/gnome-remote-desktop": 7
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"gnome-shell\"": {
             "pkg:deb/debian/gnome-shell": 1
@@ -27792,6 +27810,9 @@
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"redis:7\"": {
             "pkg:deb/debian/redis": 4
         },
+        "\"https://access.redhat.com/downloads/content/package-browser/\":\"resource-agents\"": {
+            "pkg:deb/debian/resource-agents": 1
+        },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"resteasy\"": {
             "pkg:deb/debian/resteasy": 3
         },
@@ -27868,10 +27889,10 @@
             "pkg:deb/debian/shim": 7
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"shim-unsigned-aarch64\"": {
-            "pkg:deb/debian/shim": 7
+            "pkg:deb/debian/shim": 8
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"shim-unsigned-x64\"": {
-            "pkg:deb/debian/shim": 6
+            "pkg:deb/debian/shim": 7
         },
         "\"https://access.redhat.com/downloads/content/package-browser/\":\"snappy-java\"": {
             "pkg:deb/debian/snappy-java": 1
@@ -30159,7 +30180,7 @@
             "pkg:deb/debian/glib2.0": 5
         },
         "\"https://gitlab.gnome.org/GNOME/glib-networking\":\"glib-networking\"": {
-            "pkg:deb/debian/glib-networking": 3
+            "pkg:deb/debian/glib-networking": 4
         },
         "\"https://gitlab.gnome.org/GNOME/glib/\":\"GLib\"": {
             "pkg:deb/debian/glib2.0": 7
@@ -31950,10 +31971,10 @@
             "pkg:deb/debian/jetty9": 1
         },
         "\"https://repo.maven.apache.org/maven2/\":\"org.glassfish.mojarra:mojarra\"": {
-            "pkg:deb/debian/mojarra": 1
+            "pkg:deb/debian/mojarra": 13
         },
         "\"https://repo.maven.apache.org/maven2/\":\"org.glassfish:jakarta.faces\"": {
-            "pkg:deb/debian/mojarra": 1
+            "pkg:deb/debian/mojarra": 13
         },
         "\"https://repo.maven.apache.org/maven2/org/apache/mina\":\"org.apache.mina:mina-core\"": {
             "pkg:deb/debian/mina": 1,
@@ -32355,6 +32376,9 @@
             "pkg:deb/debian/rust-actix-http": 1,
             "pkg:deb/debian/rust-actix-web": 1
         },
+        "pkg:cargo/ammonia": {
+            "pkg:deb/debian/rust-ammonia": 1
+        },
         "pkg:cargo/broot": {
             "pkg:deb/debian/rust-broot": 1
         },
@@ -32464,6 +32488,9 @@
         "pkg:cargo/quinn-udp": {
             "pkg:deb/debian/rust-quinn-udp": 1
         },
+        "pkg:cargo/rumdl": {
+            "pkg:deb/debian/rumdl": 1
+        },
         "pkg:cargo/russh": {
             "pkg:deb/debian/rust-russh": 1
         },
@@ -32508,6 +32535,9 @@
         },
         "pkg:composer/dolibarr/dolibarr": {
             "pkg:deb/debian/dolibarr": 2
+        },
+        "pkg:composer/egroupware/egroupware": {
+            "pkg:deb/debian/egroupware": 9
         },
         "pkg:composer/froxlor/froxlor": {
             "pkg:deb/debian/froxlor": 6
@@ -33359,8 +33389,8 @@
             "pkg:deb/debian/imagemagick": 1
         },
         "pkg:github/ip7z/7zip": {
-            "pkg:deb/debian/7zip": 7,
-            "pkg:deb/debian/p7zip": 7
+            "pkg:deb/debian/7zip": 8,
+            "pkg:deb/debian/p7zip": 8
         },
         "pkg:github/irontec/sngrep": {
             "pkg:deb/debian/sngrep": 2
@@ -33388,6 +33418,9 @@
         },
         "pkg:github/kisli/vmime": {
             "pkg:deb/debian/libvmime": 2
+        },
+        "pkg:github/kovidgoyal/calibre": {
+            "pkg:deb/debian/calibre": 1
         },
         "pkg:github/kovidgoyal/kitty": {
             "pkg:deb/debian/kitty": 2
@@ -33592,7 +33625,7 @@
             "pkg:deb/debian/gpsd": 2
         },
         "pkg:github/obgm/libcoap": {
-            "pkg:deb/debian/libcoap3": 2
+            "pkg:deb/debian/libcoap3": 3
         },
         "pkg:github/ollama/ollama": {
             "pkg:deb/debian/ollama": 1
@@ -33653,7 +33686,7 @@
             "pkg:deb/debian/address-standardizer": 1
         },
         "pkg:github/postgis/postgis": {
-            "pkg:deb/debian/postgis": 4
+            "pkg:deb/debian/postgis": 5
         },
         "pkg:github/potatosalad/erlang-jose": {
             "pkg:deb/debian/erlang-jose": 8
@@ -34405,6 +34438,12 @@
         "pkg:maven/org.freemarker/freemarker-gae": {
             "pkg:deb/debian/libfreemarker-java": 1
         },
+        "pkg:maven/org.glassfish.mojarra/mojarra": {
+            "pkg:deb/debian/mojarra": 10
+        },
+        "pkg:maven/org.glassfish/jakarta.faces": {
+            "pkg:deb/debian/mojarra": 10
+        },
         "pkg:maven/org.graylog/graylog-parent": {
             "pkg:deb/debian/graylog2": 1
         },
@@ -34946,6 +34985,9 @@
         },
         "pkg:pypi/scapy": {
             "pkg:deb/debian/scapy": 2
+        },
+        "pkg:pypi/scrapy": {
+            "pkg:deb/debian/python-scrapy": 2
         },
         "pkg:pypi/setuptools": {
             "pkg:deb/debian/setuptools": 1
